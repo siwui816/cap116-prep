@@ -673,7 +673,7 @@ function paper(s, box) {
   const all = sets(s.id);
   const si = Math.min(state._paper?.[s.id] ?? 0, all.length - 1);
   const set = all[si];
-  const list = exams(s.id).filter(ex => ex.set === set);
+  const list = exams(s.id).filter(ex => ex.set.key === set.key);
   const pchooser = all.length > 1 ? `<div class="row noprint" style="margin-bottom:16px">${all.map((x, i) => `<button class="${i === si ? '' : 'ghost'}" data-pp="${i}">${x.title}</button>`).join('')}</div>` : '';
   let body = '';
   list.forEach(ex => {
@@ -749,6 +749,12 @@ const topRO = new ResizeObserver(setTop); topRO.observe(topEl);
 
 function start(data) {
   state = Object.keys(data || {}).length ? data : load();
+  /* 正解位置重排後，把舊作答紀錄換到新位置（每一版只做一次） */
+  const R = window.REMAP;
+  if (R && (state._remap || 0) < R.version) {
+    Object.entries(R.map).forEach(([k, m]) => { const st = state[k]; if (!st || !st.ans) return; Object.entries(m).forEach(([i, p]) => { if (st.ans[i] != null) st.ans[i] = p[st.ans[i]]; }); });
+    state._remap = R.version; save();
+  }
   window.claude?.hot?.snapshot?.(() => state);
   addEventListener('hashchange', route);
   bindFlags();
