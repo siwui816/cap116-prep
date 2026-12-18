@@ -43,7 +43,7 @@
       return `<a class="cheer cheer-empty noprint" href="#home-cheer">${hand('cheerhand sm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
     }
     return `<div class="cheer noprint">
-      ${ps.length ? `<div class="cheerpics n${ps.length}">${ps.map(p => `<img src="${p}" alt="">`).join('')}</div>` : ''}
+      ${ps.length ? `<div class="cheerpics n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>` : ''}
       <div class="cheertext"><b>${title(c)}！</b><span class="small">今天也一起往前一步</span></div>
       ${hand('cheerhand')}
     </div>`;
@@ -58,7 +58,7 @@
     el.className = 'modal cheerpop';
     el.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="加油卡">
       <div class="popstage">
-        ${ps.length ? `<div class="cheerpics big n${ps.length}">${ps.map(p => `<img src="${p}" alt="">`).join('')}</div>` : ''}
+        ${ps.length ? `<div class="cheerpics big n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>` : ''}
         <div class="popwords"><b>${title(c)}</b><span>繼續努力！</span></div>
         ${hand('cheerhand pophand')}
         <div class="burst" aria-hidden="true">${Array.from({length: 12}, (_, i) => `<i style="--a:${i * 30}deg;--d:${(i % 3) * 0.12}s">♥</i>`).join('')}</div>
@@ -103,15 +103,23 @@
         <input id="cheerName" class="cheerin" maxlength="12" placeholder="例如：Siena" value="${esc(c.name || '')}">
 
         <h3 style="margin:16px 0 6px">去找照片</h3>
-        <p class="small mute" style="margin:0 0 8px">① 按「去找照片」開新分頁 → ② 把喜歡的照片存到手機或電腦 → ③ 回來按「放照片」一次選好幾張。</p>
+        <p class="small mute" style="margin:0 0 8px">最快的方法：按「去找照片」→ 長按喜歡的照片選「拷貝」→ 回來按下面的「貼上照片」。電腦也可以直接把照片拖進下面的框。</p>
         <div class="row" style="gap:8px;flex-wrap:wrap">
           <input id="cheerQ" class="cheerin" style="margin:0;flex:1;min-width:160px" maxlength="40" value="${esc(q)}" aria-label="要找的照片關鍵字">
           <a class="btn" id="cheerFind" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}">去找照片</a>
         </div>
 
         <div class="row" style="justify-content:space-between;margin:18px 0 8px"><h3 style="margin:0">我的照片</h3><span class="small mute">${ps.length} / ${MAXP} 張</span></div>
-        <div class="cheergrid">
-          ${ps.map((p, i) => `<div class="thumb"><img src="${p}" alt="照片 ${i + 1}"><button class="x" data-del="${i}" aria-label="移除照片 ${i + 1}">×</button></div>`).join('')}
+        <div class="pastebar">
+          <button id="cheerPasteBtn" type="button">貼上照片</button>
+          <div id="cheerPaste" class="pastezone" contenteditable="true" role="textbox" aria-label="長按這裡選貼上" inputmode="none">按不動時：長按這裡選「貼上」</div>
+        </div>
+        <div class="row" style="gap:8px;flex-wrap:wrap;margin:8px 0 12px">
+          <input id="cheerUrl" class="cheerin" style="margin:0;flex:1;min-width:160px" type="url" placeholder="或貼上圖片網址（https://…）" aria-label="圖片網址">
+          <button class="ghost" id="cheerUrlAdd" type="button">加入</button>
+        </div>
+        <div class="cheergrid" id="cheerDrop">
+          ${ps.map((p, i) => `<div class="thumb"><img src="${esc(p)}" referrerpolicy="no-referrer" alt="照片 ${i + 1}"><button class="x" data-del="${i}" aria-label="移除照片 ${i + 1}">×</button></div>`).join('')}
           ${ps.length < MAXP ? `<label class="addpic"><input type="file" accept="image/*" multiple id="cheerAdd" hidden><span>＋ 放照片<br><small>可一次選多張</small></span></label>` : ''}
         </div>
         ${ps.length ? `<button class="ghost small" id="cheerClear" style="margin-top:10px">全部移除</button>` : ''}
@@ -134,11 +142,12 @@
     root.querySelector('#cheerOff').onchange = e => { const c = get(); c.off = e.target.checked; put(c); refresh(); };
     root.querySelector('#cheerShuffle').onclick = refresh;
     root.querySelector('#cheerTry').onclick = () => pop('這是預覽：交卷或完成作文後就會看到這張卡。');
-    const add = root.querySelector('#cheerAdd');
-    if (add) add.onchange = async () => {
-      const files = [...(add.files || [])]; if (!files.length) return;
+    const addFiles = async (files, from) => {
+      files = files.filter(f => f && /^image\//.test(f.type));
+      if (!files.length) { msg(from === 'paste' ? '剪貼簿裡沒有照片：請先長按照片選「拷貝」或「複製圖片」。' : '沒有找到照片檔。'); return; }
       const c = get(); c.photos = photos(c);
       const room = MAXP - c.photos.length;
+      if (room <= 0) { msg(`已經放滿 ${MAXP} 張，先移除幾張再放。`); return; }
       let ok = 0, bad = 0, full = false;
       for (const f of files.slice(0, room)) {
         msg(`處理照片中…（${ok + bad + 1} / ${Math.min(files.length, room)}）`);
@@ -151,11 +160,69 @@
       }
       rerender();
       const notes = [`放進 ${ok} 張照片。`];
-      if (files.length > room) notes.push(`最多 ${MAXP} 張，多選的 ${files.length - room} 張沒有放進去。`);
+      if (files.length > room) notes.push(`最多 ${MAXP} 張，多出的 ${files.length - room} 張沒有放進去。`);
       if (full) notes.push('瀏覽器的空間滿了，先移除幾張再放。');
       if (bad) notes.push(`${bad} 個檔案打不開，請用 JPG 或 PNG。`);
       const m = document.getElementById('cheerMsg'); if (m) m.textContent = notes.join('');
     };
+    const add = root.querySelector('#cheerAdd');
+    if (add) add.onchange = () => addFiles([...(add.files || [])]);
+
+    /* 貼上：按鈕讀剪貼簿；讀不到時改用長按貼上的框 */
+    const zone = root.querySelector('#cheerPaste');
+    root.querySelector('#cheerPasteBtn').onclick = async () => {
+      try {
+        const items = await navigator.clipboard.read();
+        const files = [];
+        for (const it of items) { const t = it.types.find(x => x.startsWith('image/')); if (t) { const b = await it.getType(t); files.push(new File([b], 'paste', {type: t})); } }
+        if (files.length) return addFiles(files, 'paste');
+        msg('剪貼簿裡沒有照片：請先長按照片選「拷貝」或「複製圖片」。');
+      } catch (e) {
+        msg('這個瀏覽器不讓按鈕直接讀剪貼簿：請長按旁邊的框，選「貼上」。');
+        zone.focus();
+      }
+    };
+    zone.addEventListener('paste', e => {
+      e.preventDefault();
+      const files = [...(e.clipboardData?.files || [])];
+      if (files.length) return addFiles(files, 'paste');
+      const html = e.clipboardData?.getData('text/html') || '';
+      const src = (html.match(/<img[^>]+src=["']([^"']+)/i) || [])[1] || (e.clipboardData?.getData('text/plain') || '').trim();
+      if (/^https?:\/\//.test(src)) return addUrl(src);
+      msg('剪貼簿裡沒有照片：請先長按照片選「拷貝」或「複製圖片」。');
+    });
+    zone.addEventListener('beforeinput', e => { if (e.inputType !== 'insertFromPaste') e.preventDefault(); });
+
+    /* 拖曳照片進來（電腦） */
+    const drop = root.querySelector('#cheerDrop');
+    drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); });
+    drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+    drop.addEventListener('drop', e => {
+      e.preventDefault(); drop.classList.remove('over');
+      const files = [...(e.dataTransfer?.files || [])];
+      if (files.length) return addFiles(files);
+      const src = ((e.dataTransfer?.getData('text/html') || '').match(/<img[^>]+src=["']([^"']+)/i) || [])[1] || e.dataTransfer?.getData('text/uri-list');
+      if (src && /^https?:\/\//.test(src)) addUrl(src.trim()); else msg('沒有找到照片，請拖照片本身進來。');
+    });
+
+    /* 圖片網址：能下載就縮小存起來；別的網站不讓下載時，只記住網址，顯示時才去讀 */
+    const addUrl = src => new Promise(done => {
+      const c = get(); c.photos = photos(c);
+      if (c.photos.length >= MAXP) { msg(`已經放滿 ${MAXP} 張，先移除幾張再放。`); return done(); }
+      msg('讀取照片中…');
+      const keepUrl = () => {
+        const t = new Image();
+        t.onload = () => { c.photos.push(src); put(c); rerender(); const m = document.getElementById('cheerMsg'); if (m) m.textContent = '放進 1 張照片（用網址連過去的，如果那個網站把照片撤掉，這張就會不見）。'; done(); };
+        t.onerror = () => { msg('這個網址打不開照片。請在照片上長按選「拷貝圖片網址」，或改用「貼上照片」。'); done(); };
+        t.src = src;
+      };
+      fetch(src, {mode: 'cors'}).then(r => r.ok ? r.blob() : Promise.reject()).then(b => /^image\//.test(b.type) ? addFiles([new File([b], 'url', {type: b.type})]).then(done) : keepUrl()).catch(keepUrl);
+    });
+    const urlIn = root.querySelector('#cheerUrl');
+    const goUrl = () => { const v = urlIn.value.trim(); if (!/^https?:\/\//.test(v)) { msg('請貼上 https:// 開頭的圖片網址。'); return; } addUrl(v); };
+    root.querySelector('#cheerUrlAdd').onclick = goUrl;
+    urlIn.addEventListener('keydown', e => { if (e.key === 'Enter') goUrl(); });
+
     root.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
       const c = get(); c.photos = photos(c); c.photos.splice(+b.dataset.del, 1); put(c); rerender();
     });
