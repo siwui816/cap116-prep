@@ -141,7 +141,7 @@
       answer: 0,
       topic: "幾何",
       level: "中",
-      explain: "(B) 是 SAS（角夾在兩邊中間）、(C) 是 AAS、(D) 是 SSS，都能判定全等。(A) 的 ∠B 不是 <u>AB</u> 與 <u>AC</u> 的夾角，屬於 SSA，可能畫出兩種不同形狀的三角形，所以不能保證全等。記法：「SSA 倒過來念不好聽，也不能用」。"
+      explain: "(B) 是 SAS（角夾在兩邊中間）、(C) 是 AAS、(D) 是 SSS，都能判定全等。(A) 的 ∠B 不是 <u>AB</u> 與 <u>AC</u> 的夾角，屬於 SSA，可能畫出兩種不同形狀的三角形，所以不能保證全等。記法：兩邊一角的「角」一定要夾在兩邊中間（SAS）才行，SSA 不能用。"
     },
     {
       stem: "一塊長方形菜園的面積是 (2x<sup>2</sup> ＋ 7x − 15) 平方公尺，其中一邊長是 (x ＋ 5) 公尺。這塊菜園的周長是多少公尺？",
@@ -178,7 +178,7 @@
     },
     {
       stem: "如圖，△ABC 中，<u>AB</u> ＝ 10、<u>AC</u> ＝ 6。小安用尺規作 <u>BC</u> 的中垂線，交 <u>AB</u> 於 D 點，再連接 <u>DC</u>。△ADC 的周長是多少？",
-      fig: "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"190,30 30,170 230,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"185\" x2=\"130\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"82.5\" x2=\"230\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"130,160 140,160 140,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165\" x2=\"78\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"182\" y1=\"165\" x2=\"182\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"82.5\" r=\"2\" fill=\"currentColor\"/><text x=\"192\" y=\"24\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"14\" y=\"182\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"236\" y=\"182\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"114\" y=\"80\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"134\" y=\"190\" font-size=\"11\" fill=\"currentColor\">M</text></svg>",
+      fig: "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"194,55.5 30,170 230,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"185\" x2=\"130\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"100.2\" x2=\"230\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"130,160 140,160 140,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165\" x2=\"78\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"182\" y1=\"165\" x2=\"182\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"100.2\" r=\"2\" fill=\"currentColor\"/><text x=\"196\" y=\"50\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"14\" y=\"182\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"236\" y=\"182\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"114\" y=\"98\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"134\" y=\"190\" font-size=\"11\" fill=\"currentColor\">M</text></svg>",
       options: ["26", "16", "13", "20"],
       answer: 1,
       topic: "幾何",

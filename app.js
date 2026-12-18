@@ -128,6 +128,50 @@ function bindGo(root) {
   root.querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); const [id, i] = a.dataset.go.split(':'); goExam(id, +i); });
 }
 
+/* ---------- 「這題怪怪的」回報 ---------- */
+const FLAGR = ['答案好像錯了', '題目看不懂或有錯字', '圖表有問題', '其他'];
+function flagHTML(fk) {
+  const f = state._flags?.[fk];
+  return `<div class="flag noprint" data-fk="${esc(fk)}"><button type="button" class="flagbtn ${f ? 'on' : ''}" aria-expanded="false">${f ? '已回報 ✓' : '這題怪怪的'}</button></div>`;
+}
+function flagForm(box) {
+  const fk = box.dataset.fk, f = state._flags?.[fk] || {};
+  box.insertAdjacentHTML('beforeend', `<div class="flagform">
+    <p class="small" style="margin:0 0 8px">哪裡怪怪的？</p>
+    <div class="chips">${FLAGR.map(r => `<a href="#" role="button" data-fr="${r}" class="${f.r === r ? 'on' : ''}">${r}</a>`).join('')}</div>
+    <input class="flagnote" maxlength="120" placeholder="補一句說明（選填），例如：我算出來是 (C)" value="${esc(f.n || '')}">
+    <div class="row"><button type="button" class="flagsend" ${f.r ? '' : 'disabled'}>送出回報</button>${f.r ? '<button type="button" class="ghost flagdel">取消回報</button>' : ''}<button type="button" class="ghost flagclose">關閉</button></div>
+    <p class="small mute" style="margin:6px 0 0">回報只存在這台裝置。到「設定」可以複製全部回報傳給老師。</p></div>`);
+}
+function bindFlags() {
+  document.addEventListener('click', e => {
+    const box = e.target.closest('.flag'); if (!box) return;
+    const fk = box.dataset.fk, form = box.querySelector('.flagform');
+    const reset = () => { form?.remove(); box.outerHTML = flagHTML(fk); };
+    if (e.target.closest('.flagbtn')) { if (form) form.remove(); else flagForm(box); box.querySelector('.flagbtn').setAttribute('aria-expanded', !form); return; }
+    const r = e.target.closest('[data-fr]');
+    if (r) { e.preventDefault(); form.querySelectorAll('[data-fr]').forEach(a => a.classList.toggle('on', a === r)); form.dataset.r = r.dataset.fr; form.querySelector('.flagsend').disabled = false; return; }
+    if (e.target.closest('.flagsend')) {
+      const old = state._flags?.[fk] || {};
+      (state._flags ||= {})[fk] = {r: form.dataset.r || old.r, n: form.querySelector('.flagnote').value.trim(), t: Date.now()}; save(); reset(); return;
+    }
+    if (e.target.closest('.flagdel')) { delete state._flags[fk]; save(); reset(); return; }
+    if (e.target.closest('.flagclose')) { form.remove(); return; }
+  });
+}
+function flagList() {
+  const out = [];
+  Object.entries(state._flags || {}).forEach(([fk, f]) => {
+    const [ek, i] = [fk.slice(0, fk.lastIndexOf(':')), +fk.slice(fk.lastIndexOf(':') + 1)];
+    let hit = null;
+    ORDER.forEach(id => exams(id).forEach(ex => { if (ex.key === ek) hit = {id, ex}; }));
+    if (!hit || !hit.ex.qs[i]) return;
+    const q = hit.ex.qs[i], txt = (q.stem || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    out.push({fk, f, line: `${NAMES[hit.id]}・${hit.ex.title}・第 ${i + 1} 題`, stem: txt.length > 30 ? txt.slice(0, 30) + '…' : txt});
+  });
+  return out.sort((a, b) => a.f.t - b.f.t);
+}
+
 /* ---------- home：我的儀表板 ---------- */
 function home() {
   const target = new Date(2027, 4, 15);
@@ -274,6 +318,7 @@ function wrongBook() {
           <p class="small mute" style="margin:6px 0">當時選：${mine == null ? '沒作答' : `(${L[mine]})`}</p>
           <div class="opts" style="margin-left:0">${x.q.options.map((o, k) => `<button class="opt" data-k="${k}"><span class="bub">${L[k]}</span><span>${o}</span></button>`).join('')}</div>
           <div class="explain" hidden style="margin-left:0"></div>
+          ${flagHTML(x.k)}
         </article>`; }).join('')}
   </div></section>`;
   app.querySelectorAll('[data-f]').forEach(a => a.onclick = e => { e.preventDefault(); state._wf = a.dataset.f; save(); wrongBook(); });
@@ -294,8 +339,25 @@ function wrongBook() {
 function settingsPage() {
   app.innerHTML = `<section class="band shead"><div class="wrap"><h1>設定</h1><p class="mute">名字、加油卡照片和角色都只存在這台裝置。</p></div></section>
     ${window.CHEER ? CHEER.settings() : ''}
+    <section class="band" id="flags"><div class="wrap">
+      <h2>我回報的題目</h2>
+      ${(() => { const fl = flagList(); return fl.length ? `<p class="mute">覺得怪怪的題目都在這裡。複製後貼給老師（例如 LINE），老師確認後會修正網站。</p>
+        <ol class="flaglist">${fl.map(x => `<li><b>${esc(x.line)}</b><span class="small mute">${esc(x.stem)}</span><span>原因：${esc(x.f.r)}${x.f.n ? `・${esc(x.f.n)}` : ''}</span></li>`).join('')}</ol>
+        <div class="row"><button id="flagCopy">複製回報內容</button>${navigator.share ? '<button id="flagShare" class="ghost">分享給老師</button>' : ''}<span class="small mute" id="flagMsg" role="status"></span></div>`
+        : '<p class="mute">還沒有回報。寫題時如果覺得答案或題目怪怪的，按題目下方的「這題怪怪的」就會記在這裡。</p>'; })()}
+    </div></section>
     <section class="band"><div class="wrap"><h2>作答紀錄</h2><p class="mute">所有成績、錯題、連續天數都存在這台裝置的瀏覽器裡，清除瀏覽器資料就會不見。</p></div></section>`;
   if (window.CHEER) CHEER.bind(app, () => { const y = scrollY; settingsPage(); scrollTo(0, y); });
+  const text = () => '【會考衝刺站・題目回報】\n' + flagList().map((x, n) => `${n + 1}. ${x.line}\n   題目：${x.stem}\n   原因：${x.f.r}${x.f.n ? '\n   說明：' + x.f.n : ''}`).join('\n');
+  const msg = t => { const m = app.querySelector('#flagMsg'); if (m) m.textContent = t; };
+  const cp = app.querySelector('#flagCopy');
+  if (cp) cp.onclick = async () => {
+    try { await navigator.clipboard.writeText(text()); msg('已複製，可以貼給老師了'); }
+    catch (e) { const ta = document.createElement('textarea'); ta.value = text(); document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} ta.remove(); if (ok) msg('已複製，可以貼給老師了');
+      else { msg('這個瀏覽器不能自動複製，請長按下面的文字，全選後複製'); if (!app.querySelector('#flagText')) { cp.parentElement.insertAdjacentHTML('afterend', `<textarea id="flagText" readonly rows="8" style="width:100%;margin-top:10px">${esc(text())}</textarea>`); } const t = app.querySelector('#flagText'); t.focus(); t.select(); } }
+  };
+  const sh = app.querySelector('#flagShare');
+  if (sh) sh.onclick = () => navigator.share({title: '會考衝刺站題目回報', text: text()}).catch(() => {});
 }
 
 function cardArt() {
@@ -439,7 +501,7 @@ function examView(s, box) {
       html += `<div class="passage"><h4>${p.title || '閱讀下文，回答問題'}</h4>${p.html || ''}</div>`;
     }
     lastP = q.passage || null;
-    html += qHTML(q, i, st, done, ex.listening);
+    html += qHTML(q, i, st, done, ex.listening, ex.key);
   });
   (ex.open || []).forEach((o, i) => {
     html += `<div class="q open" id="o${i}"><h3 class="secthead">非選擇題 第 ${i + 1} 題</h3><div class="stem" style="margin-top:12px"><div>${o.stem}</div></div>${o.fig ? `<div class="fig" style="margin-left:0">${o.fig}</div>` : ''}
@@ -517,7 +579,7 @@ function bindPick(box, s) {
   box.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => { (state._pick ||= {})[s.id] = +b.dataset.pick; save(); clearInterval(timerId); examView(s, box); });
 }
 
-function qHTML(q, i, st, done, listening) {
+function qHTML(q, i, st, done, listening, exKey) {
   const a = st.ans[i];
   const ok = a === q.answer;
   return `<div class="q" id="q${i}" data-ok="${done && ok ? 1 : 0}">
@@ -529,6 +591,7 @@ function qHTML(q, i, st, done, listening) {
       return `<button class="opt ${cls}" data-q="${i}" data-k="${k}" ${done ? 'tabindex="-1"' : ''}><span class="bub">${L[k]}</span><span>${o}</span></button>`;
     }).join('')}</div>
     ${done ? `<div class="explain"><b class="tag">${ok ? '答對了' : a == null ? '沒作答' : `你選 (${L[a]})`}・正解 (${L[q.answer]})</b>　<span class="small mute">${q.topic || ''}・${q.level || ''}</span><div>${q.explain || ''}</div></div>` : ''}
+    ${exKey ? flagHTML(exKey + ':' + i) : ''}
   </div>`;
 }
 
@@ -688,6 +751,7 @@ function start(data) {
   state = Object.keys(data || {}).length ? data : load();
   window.claude?.hot?.snapshot?.(() => state);
   addEventListener('hashchange', route);
+  bindFlags();
   route();
 }
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});

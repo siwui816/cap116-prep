@@ -409,3 +409,17 @@ nav a.on[data-s]{background:var(--sc)}
 @media print{.tools,.readme,.readbar{display:none!important}}
 .cont .btn,body[data-s] .tabs a.on,nav a.on[data-s]{color:light-dark(#fff,#14161a)}
 body[data-s] #app button:not(.ghost):not(.opt):not([data-jump]),body[data-s] #app .btn:not(.ghost){color:light-dark(#fff,#14161a)}
+
+/* ===== 這題怪怪的 ===== */
+.flag{margin:10px 0 0 34px}
+.wq .flag{margin-left:0}
+.flagbtn{min-height:34px;padding:4px 10px;border:0;background:transparent;color:var(--mute);font-size:13px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.flagbtn:hover{color:var(--ink)}
+.flagbtn.on{color:light-dark(#a15c00,#ffc266);text-decoration:none;font-weight:700}
+.flagform{margin-top:6px;padding:12px 14px;border-radius:12px;background:var(--paper);border:1.5px dashed var(--line);max-width:560px}
+.flagform .chips a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.flagnote{width:100%;margin:10px 0;font-size:15px}
+.flagform .row button{min-height:38px;padding:4px 14px;font-size:14px}
+.flaglist{padding-left:1.4em;display:grid;gap:10px;max-width:760px}
+.flaglist li span{display:block}
+@media(max-width:600px){.flag{margin-left:0}}
