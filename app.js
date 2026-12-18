@@ -455,6 +455,7 @@ function ask(text, yes) {
 }
 
 /* ---------- router ---------- */
+let lastSubj = null;
 function route() {
   clearInterval(timerId);
   try { speechSynthesis.cancel(); } catch (e) {}
@@ -468,6 +469,10 @@ function route() {
   } else if (ORDER.includes(id)) subject(id, ['notes', 'exam', 'print'].includes(view) || (view === 'write' && sets(id).some(x => x.writing)) ? view : '');
   else home();
   scrollTo(0, 0);
+  /* 從別的地方進到某一科時，跳出進場加油卡（同一科切換分頁不跳） */
+  const now = ORDER.includes(id) ? id : null;
+  if (now && now !== lastSubj && window.CHEER) CHEER.enter(NAMES[now]);
+  lastSubj = now;
   if (h === 'home-cheer') document.getElementById('cheerset')?.scrollIntoView();
 }
 

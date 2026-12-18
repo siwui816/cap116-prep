@@ -258,3 +258,8 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 .pastezone{flex:1;min-width:160px;min-height:44px;display:flex;align-items:center;padding:8px 12px;border:2px dashed var(--line);border-radius:10px;color:var(--mute);font-size:14px;overflow:hidden;white-space:nowrap;caret-color:transparent}
 .pastezone:focus{border-color:var(--red);outline:none}
 .cheergrid.over{outline:3px dashed var(--red);outline-offset:4px;border-radius:12px}
+/* 進科目前的加油卡：藍黃配色 */
+.cheerpop.enter .box{border-color:var(--blue)}
+.cheerpop.enter .popwords{background:var(--blue);transform:rotate(2deg)}
+.cheerpop.enter .burst i{color:var(--yellow)}
+.cheerpop.enter .popclose{background:var(--blue);border-color:var(--blue)}

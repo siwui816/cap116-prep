@@ -50,24 +50,45 @@
   }
 
   /* 交卷或完成寫作後跳出的加油卡 */
-  function pop(line) {
+  /* 進科目前的加油卡：用藍黃配色，跟考完的紅色那張分開 */
+  const ENTER = [
+    ['今天的{s}交給你了！', '先讀重點，再上場'],
+    ['{s}衝一波！', '一題一題來，不急'],
+    ['你可以的！', '{s}，我們一起拆解它'],
+    ['今天也來變強一點', '{s}出發！'],
+    ['先深呼吸三秒', '{s}其實沒那麼可怕']
+  ];
+  let lastEnter = -1;
+  function enter(subjectName) {
+    const c = get();
+    if (c.off || c.noEnter) return;
+    let i; do { i = Math.floor(Math.random() * ENTER.length); } while (ENTER.length > 1 && i === lastEnter);
+    lastEnter = i;
+    const [a, b] = ENTER[i].map(t => t.replace('{s}', esc(subjectName)));
+    pop(b, {kind: 'enter', head: a, btn: `開始讀${esc(subjectName)}`});
+  }
+
+  function pop(line, o = {}) {
     const c = get();
     if (c.off) return;
+    document.querySelectorAll('.cheerpop').forEach(x => x.remove());
+    const isEnter = o.kind === 'enter';
     const ps = pick(c, 2);
     const el = document.createElement('div');
-    el.className = 'modal cheerpop';
+    el.className = 'modal cheerpop' + (isEnter ? ' enter' : '');
     el.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="加油卡">
       <div class="popstage">
         ${ps.length ? `<div class="cheerpics big n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>` : ''}
-        <div class="popwords"><b>${title(c)}</b><span>繼續努力！</span></div>
+        <div class="popwords"><b>${title(c)}</b><span>${isEnter ? o.head : '繼續努力！'}</span></div>
         ${hand('cheerhand pophand')}
         <div class="burst" aria-hidden="true">${Array.from({length: 12}, (_, i) => `<i style="--a:${i * 30}deg;--d:${(i % 3) * 0.12}s">♥</i>`).join('')}</div>
       </div>
       ${line ? `<p class="popline">${line}</p>` : ''}
+      ${isEnter ? `<label class="row small mute" style="justify-content:center;min-height:36px"><input type="checkbox" class="noenter" style="width:18px;height:18px"> 進科目時先不要跳出</label>` : ''}
       ${!ps.length ? `<p class="small mute">想換成自己喜歡的照片？到<a href="#home-cheer">首頁的「我的加油卡」</a>上傳。</p>` : ''}
-      <div class="row" style="justify-content:flex-end"><button class="popclose">收到，繼續衝！</button></div>
+      <div class="row" style="justify-content:flex-end"><button class="popclose">${isEnter ? o.btn : '收到，繼續衝！'}</button></div>
     </div>`;
-    const close = () => el.remove();
+    const close = () => { const ne = el.querySelector('.noenter'); if (ne && ne.checked) { const c2 = get(); c2.noEnter = true; put(c2); } el.remove(); };
     el.addEventListener('click', e => { if (e.target === el || e.target.closest('.popclose') || e.target.closest('a')) close(); });
     document.addEventListener('keydown', function k(e) { if (e.key === 'Escape') { close(); document.removeEventListener('keydown', k); } });
     document.body.appendChild(el);
@@ -97,7 +118,7 @@
     return `<section class="band cheerset noprint" id="cheerset"><div class="wrap grid2">
       <div>
         <h2>我的加油卡</h2>
-        <p>寫上自己的名字，再放進喜歡的照片（最多 ${MAXP} 張）。打開每一科、交卷、寫完作文時，都會隨機換一組照片幫你加油。</p>
+        <p>寫上自己的名字，再放進喜歡的照片（最多 ${MAXP} 張）。進入每一科時、交卷和寫完作文後，都會跳出加油卡，每次隨機換一組照片。</p>
         <p class="small mute">名字和照片只存在這台手機或電腦的瀏覽器裡，不會上傳到網站，別人看不到。換一台裝置要重新設定。</p>
         <label class="small" for="cheerName">我的名字</label>
         <input id="cheerName" class="cheerin" maxlength="12" placeholder="例如：Siena" value="${esc(c.name || '')}">
@@ -123,11 +144,12 @@
           ${ps.length < MAXP ? `<label class="addpic"><input type="file" accept="image/*" multiple id="cheerAdd" hidden><span>＋ 放照片<br><small>可一次選多張</small></span></label>` : ''}
         </div>
         ${ps.length ? `<button class="ghost small" id="cheerClear" style="margin-top:10px">全部移除</button>` : ''}
-        <label class="row small" style="min-height:40px;margin-top:8px"><input type="checkbox" id="cheerOff" ${c.off ? 'checked' : ''} style="width:20px;height:20px"> 先不要顯示加油卡</label>
+        <label class="row small" style="min-height:40px;margin-top:8px"><input type="checkbox" id="cheerEnter" ${c.noEnter ? '' : 'checked'} style="width:20px;height:20px"> 進入每一科時跳出加油卡</label>
+        <label class="row small" style="min-height:40px"><input type="checkbox" id="cheerOff" ${c.off ? 'checked' : ''} style="width:20px;height:20px"> 先不要顯示任何加油卡</label>
         <p class="small mute" id="cheerMsg" role="status"></p>
       </div>
       <div class="cheerprev"><div class="small mute" style="margin-bottom:8px">預覽（每次會換照片）</div><div id="cheerPrev">${banner() || '<p class="mute">（加油卡已關閉）</p>'}</div>
-        <div class="row" style="gap:8px;margin-top:12px"><button class="ghost" id="cheerShuffle">換一組看看</button><button class="ghost" id="cheerTry">試看看交卷後的樣子</button></div></div>
+        <div class="row" style="gap:8px;margin-top:12px"><button class="ghost" id="cheerShuffle">換一組看看</button><button class="ghost" id="cheerTryEnter">試看看進科目的樣子</button><button class="ghost" id="cheerTry">試看看交卷後的樣子</button></div></div>
     </div></section>`;
   }
 
@@ -139,8 +161,10 @@
     name.addEventListener('input', () => { const c = get(); c.name = name.value; put(c); refresh(); });
     const qi = root.querySelector('#cheerQ'), fa = root.querySelector('#cheerFind');
     qi.addEventListener('input', () => { const c = get(); c.q = qi.value; put(c); fa.href = 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(qi.value.trim() || DEFQ); });
+    root.querySelector('#cheerEnter').onchange = e => { const c = get(); c.noEnter = !e.target.checked; put(c); };
     root.querySelector('#cheerOff').onchange = e => { const c = get(); c.off = e.target.checked; put(c); refresh(); };
     root.querySelector('#cheerShuffle').onclick = refresh;
+    root.querySelector('#cheerTryEnter').onclick = () => enter('數學');
     root.querySelector('#cheerTry').onclick = () => pop('這是預覽：交卷或完成作文後就會看到這張卡。');
     const addFiles = async (files, from) => {
       files = files.filter(f => f && /^image\//.test(f.type));
@@ -231,5 +255,5 @@
   }
   const confirmClear = () => { try { return window.confirm('確定要移除全部照片嗎？'); } catch (e) { return true; } };
 
-  window.CHEER = {banner, pop, settings, bind};
+  window.CHEER = {banner, pop, enter, settings, bind};
 })();
