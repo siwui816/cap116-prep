@@ -249,10 +249,11 @@ function examView(s, box) {
   box.innerHTML = `${done ? '' : `<div class="exambar"><span class="timer" id="timer">${st.timed ? '' : '練習模式'}</span><span class="prog"><i id="prog"></i></span><span id="cnt" class="small mute"></span><button id="submit">交卷</button></div>`}
   <section class="band"><div class="wrap">${chooser}${result}
     <div class="examlayout"><div id="qs">${html}</div>
-    <aside class="sheet"><h4>答案卡</h4><div class="sheetgrid">${ex.qs.map((q, i) => `<button data-jump="${i}" class="${done ? (st.ans[i] === q.answer ? 'good' : 'bad') : (st.ans[i] != null ? 'done' : '')}" aria-label="第 ${i + 1} 題">${i + 1}</button>`).join('')}</div>
+    <aside class="sheet" id="sheet"><div class="row sheethead"><h4>答案卡</h4><button class="ghost sheetclose" id="sheetClose" aria-label="關閉答案卡">關閉</button></div><div class="sheetgrid">${ex.qs.map((q, i) => `<button data-jump="${i}" class="${done ? (st.ans[i] === q.answer ? 'good' : 'bad') : (st.ans[i] != null ? 'done' : '')}" aria-label="第 ${i + 1} 題">${i + 1}</button>`).join('')}</div>
     ${done ? `<p class="small mute">綠色答對、紅色答錯</p><button class="ghost" id="redo" style="width:100%;margin-top:8px">重新作答</button>` : ''}</aside></div>
-  </div></section>`;
+  </div></section><button class="fab" id="sheetBtn">答案卡</button>`;
   bindPick(box, s);
+  box.querySelector('#sheetBtn').onclick = () => box.querySelector('#sheet').classList.toggle('open');
   const update = () => {
     const n = Object.keys(st.ans).length;
     const p = box.querySelector('#prog'); if (p) p.style.width = n / ex.qs.length * 100 + '%';
@@ -280,7 +281,8 @@ function examView(s, box) {
     if (e.target.dataset.os != null) { st.oscore[e.target.dataset.os] = +e.target.value; save(); examView(s, box); }
   });
   box.querySelector('.sheet').addEventListener('click', e => {
-    const j = e.target.closest('[data-jump]'); if (j) document.getElementById('q' + j.dataset.jump).scrollIntoView({behavior:'smooth'});
+    const j = e.target.closest('[data-jump]'); if (j) { box.querySelector('#sheet').classList.remove('open'); document.getElementById('q' + j.dataset.jump).scrollIntoView({behavior:'smooth'}); }
+    if (e.target.id === 'sheetClose') box.querySelector('#sheet').classList.remove('open');
   });
   const finish = () => { st.done = true; clearInterval(timerId); try { speechSynthesis.cancel(); } catch (e) {} save(); examView(s, box); scrollTo(0, 0); };
   const sub = box.querySelector('#submit');
@@ -452,10 +454,14 @@ function route() {
     const i = exams(id).findIndex(ex => ex.set.key === 'r14');
     if (i >= 0) { (state._pick ||= {})[id] = i; save(); }
     subject(id, 'exam');
-  } else if (ORDER.includes(id)) subject(id, ['notes', 'exam', 'write', 'print'].includes(view) ? view : '');
+  } else if (ORDER.includes(id)) subject(id, ['notes', 'exam', 'print'].includes(view) || (view === 'write' && sets(id).some(x => x.writing)) ? view : '');
   else home();
   scrollTo(0, 0);
 }
+
+const topEl = document.querySelector('.top');
+const setTop = () => document.documentElement.style.setProperty('--toph', topEl.offsetHeight + 'px');
+const topRO = new ResizeObserver(setTop); topRO.observe(topEl);
 
 function start(data) {
   state = Object.keys(data || {}).length ? data : load();
