@@ -86,17 +86,17 @@
     },
     {
       "part": "reading",
-      "stem": "Your brother can swim very well, ______?",
+      "stem": "My brother usually ______ his bike to school. It takes him about ten minutes.",
       "options": [
-        "can he",
-        "doesn't he",
-        "can't he",
-        "isn't he"
+        "ride",
+        "riding",
+        "rides",
+        "is ride"
       ],
       "answer": 2,
       "topic": "文法字彙單題",
       "level": "中",
-      "explain": "附加問句：前句肯定、後句否定，助動詞要一致。前面是 can，所以接 can't he。doesn't、isn't 助動詞不對；can he 是肯定，不合規則。"
+      "explain": "usually（通常）表示習慣，用現在簡單式；主詞 my brother 是第三人稱單數，動詞要加 s：rides。ride 少了 s；riding 前面缺 be 動詞，而且習慣不用進行式；is ride 是錯誤寫法。"
     },
     {
       "part": "reading",
@@ -184,31 +184,31 @@
     },
     {
       "part": "reading",
-      "stem": "______ beautiful flowers they are! Did you grow them yourself?",
+      "stem": "There ______ some milk in the bottle. You can drink it.",
       "options": [
-        "How",
-        "What a",
-        "How a",
-        "What"
+        "are",
+        "be",
+        "have",
+        "is"
       ],
       "answer": 3,
       "topic": "文法字彙單題",
       "level": "中",
-      "explain": "感嘆句：What + (a/an) + 形容詞 + 名詞 + 主詞 + 動詞。flowers 是複數名詞，不能加 a，所以用 What。How 後面直接接形容詞或副詞（How beautiful they are!）。"
+      "explain": "milk 是不可數名詞，There is/are 句型要看後面的名詞：不可數名詞用 is。are 用在複數名詞；be 是原形，前面沒有助動詞不能用；表示「有」的 There 句型不用 have。"
     },
     {
       "part": "reading",
-      "stem": "If it ______ tomorrow, we will stay home and play board games.",
+      "stem": "Look at those dark clouds. It ______ rain soon. Let's go home now.",
       "options": [
-        "will rain",
-        "rains",
-        "rained",
-        "raining"
+        "will going to",
+        "is going to",
+        "are going to",
+        "going to"
       ],
       "answer": 1,
       "topic": "文法字彙單題",
       "level": "中",
-      "explain": "if 引導的條件句講未來的事，要用現在式代替未來式，主詞 it 是第三人稱單數，所以是 rains。will rain 是常見錯誤。"
+      "explain": "看到烏雲，判斷「快要下雨」，用 be going to + 原形動詞。主詞 it 搭配 is：It is going to rain。will 和 be going to 不能同時用；are 搭配複數主詞；going to 前面少了 be 動詞。"
     },
     {
       "part": "reading",
@@ -801,16 +801,16 @@
     {
       "part": "listening",
       "stem": "聽力第 10 題：請選出最適當的回應。",
-      "listen": "W: You finished your homework, didn't you?",
+      "listen": "W: Did you finish your homework?",
       "options": [
-        "Yes, I didn't.",
+        "Yes, I do.",
         "Not yet. I still have math to do.",
         "No, I did."
       ],
       "answer": 1,
       "topic": "聽力基本問答",
       "level": "中",
-      "explain": "附加問句的回答看事實：還沒寫完就說 Not yet。Yes 要配 I did、No 要配 I didn't，(A)(C) 前後矛盾。"
+      "explain": "Did you…? 問「做完了沒」，還沒寫完就回答 Not yet（還沒）。(A) Did 開頭的問句要用 Yes, I did 回答，不能用 do；(C) No 後面要接否定 I didn't，前後矛盾。"
     },
     {
       "part": "listening",
