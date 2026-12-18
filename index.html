@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會考衝刺站</title>
+<meta name="claude:search" content="國中教育會考五科衝刺網站，包含近五年出題趨勢、幽默版重點整理、仿真模擬考與詳解。學生可以限時線上作答、自動計分並估算等級，英語聽力用語音播放，也能切換成紙本試卷列印。外觀像會考的紅色答案卡與鉛筆塗卡。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="dot"></span>會考衝刺站</a>
+  <nav class="scroll" id="nav">
+    <a href="#home">總覽</a>
+    <a href="#chinese">國文</a>
+    <a href="#english">英語</a>
+    <a href="#math">數學</a>
+    <a href="#social">社會</a>
+    <a href="#science">自然</a>
+  </nav>
+</header>
+<main id="app"><p class="band">載入中…</p></main>
+<div class="modal" id="modal" hidden><div class="box" role="dialog" aria-modal="true"><p id="modalText"></p><div class="row"><button id="modalNo" class="ghost">再檢查一下</button><button id="modalYes">確定交卷</button></div></div></div>
+<script src="data/chinese.js"></script>
+<script src="data/english.js"></script>
+<script src="data/math.js"></script>
+<script src="data/social.js"></script>
+<script src="data/science.js"></script>
+<script src="data/chinese-2.js"></script>
+<script src="data/english-2.js"></script>
+<script src="data/math-2.js"></script>
+<script src="data/social-2.js"></script>
+<script src="data/science-2.js"></script>
+<script src="data/chinese-r14.js"></script>
+<script src="data/english-r14.js"></script>
+<script src="data/math-r14.js"></script>
+<script src="data/social-r14.js"></script>
+<script src="data/science-r14.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
