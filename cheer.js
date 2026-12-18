@@ -251,9 +251,13 @@
       const c = get(); c.photos = photos(c); c.photos.splice(+b.dataset.del, 1); put(c); rerender();
     });
     const clr = root.querySelector('#cheerClear');
-    if (clr) clr.onclick = () => { if (confirmClear()) { const c = get(); c.photos = []; put(c); rerender(); } };
+    /* 按兩次才刪：Claude 網頁會擋掉瀏覽器的確認視窗，所以不用 confirm() */
+    if (clr) clr.onclick = () => {
+      if (clr.dataset.armed) { const c = get(); c.photos = []; put(c); rerender(); return; }
+      clr.dataset.armed = '1'; clr.textContent = '確定全部移除？再按一次';
+      setTimeout(() => { if (clr.isConnected) { delete clr.dataset.armed; clr.textContent = '全部移除'; } }, 4000);
+    };
   }
-  const confirmClear = () => { try { return window.confirm('確定要移除全部照片嗎？'); } catch (e) { return true; } };
 
   window.CHEER = {banner, pop, enter, settings, bind};
 })();
