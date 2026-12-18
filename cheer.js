@@ -44,7 +44,7 @@
     if (c.off) return '';
     const ps = pick(c, 2);
     if (!ps.length && !(c.name || '').trim()) {
-      return `<a class="cheer cheer-empty noprint" href="#home-cheer">${duo('msm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
+      return `<a class="cheer cheer-empty noprint" href="#settings">${duo('msm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
     }
     const ch = useChars(c, ps);
     return `<div class="cheer noprint">
@@ -91,7 +91,7 @@
       </div>
       ${line ? `<p class="popline">${line}</p>` : ''}
       ${isEnter ? `<label class="row small mute" style="justify-content:center;min-height:36px"><input type="checkbox" class="noenter" style="width:18px;height:18px"> 進科目時先不要跳出</label>` : ''}
-      ${!ps.length && !isEnter ? `<p class="small mute">也可以換成自己喜歡的照片：到<a href="#home-cheer">首頁的「我的加油卡」</a>放照片。</p>` : ''}
+      ${!ps.length && !isEnter ? `<p class="small mute">也可以換成自己喜歡的照片：到<a href="#settings">設定裡的「我的加油卡」</a>放照片。</p>` : ''}
       <div class="row" style="justify-content:flex-end"><button class="popclose">${isEnter ? o.btn : '收到，繼續衝！'}</button></div>
     </div>`;
     const close = () => { const ne = el.querySelector('.noenter'); if (ne && ne.checked) { const c2 = get(); c2.noEnter = true; put(c2); } el.remove(); };
@@ -270,5 +270,6 @@
     };
   }
 
-  window.CHEER = {banner, pop, enter, settings, bind};
+  const name = () => get().name || "";
+  window.CHEER = {banner, pop, enter, settings, bind, name};
 })();
