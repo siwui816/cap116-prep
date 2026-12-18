@@ -34,18 +34,23 @@
   };
   const title = c => `${esc((c.name || '').trim() || '同學')}加油`;
 
+  /* 這次要用照片還是原創角色：auto＝有照片用照片；chars＝只用角色；mix＝輪流 */
+  const useChars = (c, ps) => !ps.length || c.mode === 'chars' || (c.mode === 'mix' && Math.random() < .5);
+  const duo = cls => window.MASCOTS ? MASCOTS.duo(cls) : '';
+
   /* 科目頁上方的加油橫幅 */
   function banner() {
     const c = get();
     if (c.off) return '';
     const ps = pick(c, 2);
     if (!ps.length && !(c.name || '').trim()) {
-      return `<a class="cheer cheer-empty noprint" href="#home-cheer">${hand('cheerhand sm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
+      return `<a class="cheer cheer-empty noprint" href="#home-cheer">${duo('msm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
     }
+    const ch = useChars(c, ps);
     return `<div class="cheer noprint">
-      ${ps.length ? `<div class="cheerpics n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>` : ''}
+      ${ch ? duo('msm') : `<div class="cheerpics n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>`}
       <div class="cheertext"><b>${title(c)}！</b><span class="small">今天也一起往前一步</span></div>
-      ${hand('cheerhand')}
+      ${ch ? '' : hand('cheerhand')}
     </div>`;
   }
 
@@ -74,18 +79,19 @@
     document.querySelectorAll('.cheerpop').forEach(x => x.remove());
     const isEnter = o.kind === 'enter';
     const ps = pick(c, 2);
+    const ch = useChars(c, ps);
     const el = document.createElement('div');
     el.className = 'modal cheerpop' + (isEnter ? ' enter' : '');
     el.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="加油卡">
       <div class="popstage">
-        ${ps.length ? `<div class="cheerpics big n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>` : ''}
+        ${ch ? duo('mbig') : `<div class="cheerpics big n${ps.length}">${ps.map(p => `<img src="${esc(p)}" referrerpolicy="no-referrer" alt="">`).join('')}</div>`}
         <div class="popwords"><b>${title(c)}</b><span>${isEnter ? o.head : '繼續努力！'}</span></div>
-        ${hand('cheerhand pophand')}
+        ${ch ? '' : hand('cheerhand pophand')}
         <div class="burst" aria-hidden="true">${Array.from({length: 12}, (_, i) => `<i style="--a:${i * 30}deg;--d:${(i % 3) * 0.12}s">♥</i>`).join('')}</div>
       </div>
       ${line ? `<p class="popline">${line}</p>` : ''}
       ${isEnter ? `<label class="row small mute" style="justify-content:center;min-height:36px"><input type="checkbox" class="noenter" style="width:18px;height:18px"> 進科目時先不要跳出</label>` : ''}
-      ${!ps.length ? `<p class="small mute">想換成自己喜歡的照片？到<a href="#home-cheer">首頁的「我的加油卡」</a>上傳。</p>` : ''}
+      ${!ps.length && !isEnter ? `<p class="small mute">也可以換成自己喜歡的照片：到<a href="#home-cheer">首頁的「我的加油卡」</a>放照片。</p>` : ''}
       <div class="row" style="justify-content:flex-end"><button class="popclose">${isEnter ? o.btn : '收到，繼續衝！'}</button></div>
     </div>`;
     const close = () => { const ne = el.querySelector('.noenter'); if (ne && ne.checked) { const c2 = get(); c2.noEnter = true; put(c2); } el.remove(); };
@@ -118,7 +124,7 @@
     return `<section class="band cheerset noprint" id="cheerset"><div class="wrap grid2">
       <div>
         <h2>我的加油卡</h2>
-        <p>寫上自己的名字，再放進喜歡的照片（最多 ${MAXP} 張）。進入每一科時、交卷和寫完作文後，都會跳出加油卡，每次隨機換一組照片。</p>
+        <p>寫上自己的名字，再放進喜歡的照片（最多 ${MAXP} 張）。沒放照片也沒關係，原創加油角色「阿澄」和「莓莓」會幫你加油。進入每一科時、交卷和寫完作文後，都會跳出加油卡，每次隨機換一組照片。</p>
         <p class="small mute">名字和照片只存在這台手機或電腦的瀏覽器裡，不會上傳到網站，別人看不到。換一台裝置要重新設定。</p>
         <label class="small" for="cheerName">我的名字</label>
         <input id="cheerName" class="cheerin" maxlength="12" placeholder="例如：Siena" value="${esc(c.name || '')}">
@@ -144,6 +150,10 @@
           ${ps.length < MAXP ? `<label class="addpic"><input type="file" accept="image/*" multiple id="cheerAdd" hidden><span>＋ 放照片<br><small>可一次選多張</small></span></label>` : ''}
         </div>
         ${ps.length ? `<button class="ghost small" id="cheerClear" style="margin-top:10px">全部移除</button>` : ''}
+        <h3 style="margin:18px 0 6px">加油卡上出現誰</h3>
+        <div class="cheermode" role="radiogroup" aria-label="加油卡上出現誰">
+          ${[['auto', '有照片就用照片', '沒放照片時由阿澄和莓莓出場'], ['chars', '只用阿澄和莓莓', '原創加油角色，會換動作'], ['mix', '照片和角色輪流', '每次隨機其中一種']].map(([v, t, d]) => `<label class="mopt"><input type="radio" name="cheerMode" value="${v}" ${(c.mode || 'auto') === v ? 'checked' : ''}><span><b>${t}</b><small>${d}</small></span></label>`).join('')}
+        </div>
         <label class="row small" style="min-height:40px;margin-top:8px"><input type="checkbox" id="cheerEnter" ${c.noEnter ? '' : 'checked'} style="width:20px;height:20px"> 進入每一科時跳出加油卡</label>
         <label class="row small" style="min-height:40px"><input type="checkbox" id="cheerOff" ${c.off ? 'checked' : ''} style="width:20px;height:20px"> 先不要顯示任何加油卡</label>
         <p class="small mute" id="cheerMsg" role="status"></p>
@@ -161,6 +171,7 @@
     name.addEventListener('input', () => { const c = get(); c.name = name.value; put(c); refresh(); });
     const qi = root.querySelector('#cheerQ'), fa = root.querySelector('#cheerFind');
     qi.addEventListener('input', () => { const c = get(); c.q = qi.value; put(c); fa.href = 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(qi.value.trim() || DEFQ); });
+    root.querySelectorAll('[name=cheerMode]').forEach(r => r.onchange = () => { const c = get(); c.mode = r.value; put(c); refresh(); });
     root.querySelector('#cheerEnter').onchange = e => { const c = get(); c.noEnter = !e.target.checked; put(c); };
     root.querySelector('#cheerOff').onchange = e => { const c = get(); c.off = e.target.checked; put(c); refresh(); };
     root.querySelector('#cheerShuffle').onclick = refresh;

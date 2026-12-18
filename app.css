@@ -263,3 +263,23 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 .cheerpop.enter .popwords{background:var(--blue);transform:rotate(2deg)}
 .cheerpop.enter .burst i{color:var(--yellow)}
 .cheerpop.enter .popclose{background:var(--blue);border-color:var(--blue)}
+/* 原創加油角色 */
+.mascots{display:block;overflow:visible;flex:none}
+.mascots.msm{width:112px;height:auto}
+.mascots.mbig{width:min(320px,78vw);height:auto;margin:0 auto}
+.cheer-empty .mascots.msm{width:96px}
+.mbob{animation:mbob 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.mbob.d2{animation-delay:.8s}
+@keyframes mbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.mfly{transform-box:fill-box;transform-origin:center;animation:heartfly 2.4s ease-in-out infinite}
+.mfly.f2{animation-delay:.6s}.mfly.f3{animation-delay:1.2s}
+.mglow{animation:mglow 1.2s ease-in-out infinite alternate}
+@keyframes mglow{from{opacity:.25}to{opacity:.75}}
+.cheermode{display:grid;gap:8px}
+.mopt{display:flex;gap:10px;align-items:center;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;min-height:44px}
+.mopt:has(input:checked){border-color:var(--red);background:var(--redsoft)}
+.mopt input{width:20px;height:20px;flex:none;accent-color:var(--red)}
+.mopt span{display:flex;flex-direction:column}.mopt small{color:var(--mute)}
+@media(max-width:600px){.mascots.msm{width:92px}}
+@media(prefers-reduced-motion:reduce){.mbob,.mfly,.mglow{animation:none}}
+.mascots.mbig + .popwords{margin-top:-10px}
