@@ -208,3 +208,43 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
   .score b{font-size:44px}
 }
 @media(prefers-reduced-motion:reduce){.sheet{transition:none}}
+
+/* ---------- 我的加油卡 ---------- */
+.cheer{display:flex;align-items:center;gap:14px;margin:14px 0 6px;padding:12px 14px;border-radius:18px;background:linear-gradient(120deg,var(--redsoft,#fde8ec),var(--yellowsoft));border:2px solid var(--red);color:var(--ink);text-decoration:none;position:relative;overflow:hidden}
+.cheer-empty{border-style:dashed;background:var(--bg)}
+.cheer-empty > span{display:flex;flex-direction:column;gap:2px}
+.cheerpics{display:flex;flex:none}
+.cheerpics img{width:76px;height:76px;object-fit:cover;border-radius:14px;border:3px solid #fff;box-shadow:0 3px 10px #0002}
+.cheerpics.n2 img+img{margin-left:-14px;transform:rotate(4deg)}
+.cheerpics.n2 img:first-child{transform:rotate(-4deg)}
+.cheertext{display:flex;flex-direction:column;flex:1;min-width:0}
+.cheertext b{font-family:"LXGW WenKai TC",var(--font,inherit);font-size:clamp(22px,4vw,30px);color:var(--red);line-height:1.2}
+.cheerhand{width:72px;height:72px;flex:none;overflow:visible}
+.cheerhand.sm{width:52px;height:52px}
+.flyhearts path{transform-box:fill-box;transform-origin:center;animation:heartfly 2.4s ease-in-out infinite}
+.flyhearts .h2{animation-delay:.4s}.flyhearts .h3{animation-delay:.8s}
+@keyframes heartfly{0%{transform:translateY(8px) scale(.6);opacity:0}25%{opacity:1}70%{transform:translateY(-10px) scale(1.1);opacity:1}100%{transform:translateY(-18px) scale(.9);opacity:0}}
+.cheerpop .box{max-width:440px;width:100%;text-align:center;overflow:hidden}
+.popstage{position:relative;padding:8px 0 4px}
+.cheerpics.big{justify-content:center}
+.cheerpics.big img{width:min(180px,40vw);height:min(220px,50vw);border-radius:18px}
+.cheerpics.big.n1 img{width:min(240px,62vw);height:min(260px,66vw)}
+.popwords{position:relative;margin-top:-30px;display:inline-flex;flex-direction:column;align-items:center;background:var(--red);color:#fff;border-radius:16px;padding:8px 22px;transform:rotate(-2deg);box-shadow:0 6px 16px #0003}
+.cheerpop .popwords:first-child{margin-top:8px}
+.popwords b{font-family:"LXGW WenKai TC",var(--font,inherit);font-size:clamp(28px,7vw,38px);line-height:1.15}
+.popwords span{font-size:18px}
+.pophand{position:absolute;right:4px;bottom:-6px;width:84px;height:84px}
+.burst{position:absolute;inset:0;pointer-events:none}
+.burst i{position:absolute;left:50%;top:45%;color:var(--red);font-style:normal;font-size:22px;opacity:0;animation:burst 1.4s ease-out var(--d) 2 forwards}
+@keyframes burst{0%{transform:translate(-50%,-50%) rotate(var(--a)) translateY(0) scale(.4);opacity:1}100%{transform:translate(-50%,-50%) rotate(var(--a)) translateY(-150px) scale(1.2);opacity:0}}
+.popline{font-weight:700;margin:14px 0 4px}
+.cheerset{background:var(--paper)}
+.cheerin{width:100%;max-width:320px;font-size:18px;padding:10px 12px;border:2px solid var(--line,#ccc);border-radius:12px;background:var(--bg);color:var(--ink);margin:4px 0 12px;display:block}
+.cheerslots{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.slot{display:flex;flex-direction:column;gap:6px;align-items:center}
+.slot img{width:110px;height:110px;object-fit:cover;border-radius:14px}
+.addpic{width:110px;height:110px;border:2px dashed var(--red);border-radius:14px;display:grid;place-items:center;cursor:pointer;color:var(--red);font-weight:700;text-align:center;font-size:14px}
+.addpic:focus-within{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:600px){.cheer{gap:10px;padding:10px}.cheerpics img{width:58px;height:58px}.cheerhand{width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){.flyhearts path,.burst i{animation:none}.burst{display:none}}
+@media print{.cheer,.cheerpop,.cheerset{display:none!important}}

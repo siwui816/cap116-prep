@@ -105,11 +105,13 @@ function home() {
     </div>
   </div></section>
 
+  ${window.CHEER ? CHEER.settings() : ''}
   <section class="band dark"><div class="wrap">
     <h2>選一科開始</h2>
     <div class="subjgrid">${ORDER.map(id => { const s = SUB[id]; return `<a class="subjcard" href="#${id}"><b>${NAMES[id]}</b><span class="mute">${s ? esc(s.format || '') : '題庫準備中'}</span><div class="best">我的成績：${best(id)}</div></a>`; }).join('')}</div>
   </div></section>
   <footer>所有模擬題皆為依近年會考風格原創，非歷屆原題。等級換算為約略估計，僅供練習參考。作答紀錄只存在這台裝置的瀏覽器裡。</footer>`;
+  if (window.CHEER) CHEER.bind(app, () => { const y = scrollY; home(); scrollTo(0, y); });
 }
 
 function cardArt() {
@@ -154,6 +156,7 @@ function subject(id, view) {
   <section class="band shead"><div class="wrap">
     <h1>${esc(s.name)}</h1>
     <p class="mute">${esc(s.format || '')}${/分鐘/.test(s.format || '') ? '' : `・作答 ${s.minutes} 分鐘${s.listenMinutes ? `＋聽力 ${s.listenMinutes} 分鐘` : ''}`}</p>
+    ${window.CHEER ? CHEER.banner() : ''}
     <nav class="tabs scroll">${tabs.map(([v, t]) => `<a href="#${id}${v ? '-' + v : ''}" class="${(view || '') === v ? 'on' : ''}">${t}</a>`).join('')}</nav>
   </div></section><div class="tabline"></div>
   <div id="view"></div>`;
@@ -284,7 +287,8 @@ function examView(s, box) {
     const j = e.target.closest('[data-jump]'); if (j) { box.querySelector('#sheet').classList.remove('open'); document.getElementById('q' + j.dataset.jump).scrollIntoView({behavior:'smooth'}); }
     if (e.target.id === 'sheetClose') box.querySelector('#sheet').classList.remove('open');
   });
-  const finish = () => { st.done = true; clearInterval(timerId); try { speechSynthesis.cancel(); } catch (e) {} save(); examView(s, box); scrollTo(0, 0); };
+  const finish = () => { st.done = true; clearInterval(timerId); try { speechSynthesis.cancel(); } catch (e) {} save(); examView(s, box); scrollTo(0, 0);
+    if (window.CHEER) { const g = grade(ex); CHEER.pop(`${esc(ex.title)}：答對 ${g.right} / ${g.total} 題，約 ${esc(g.level)}。`); } };
   const sub = box.querySelector('#submit');
   if (sub) sub.onclick = () => {
     const left = ex.qs.length - Object.keys(st.ans).length;
@@ -386,6 +390,7 @@ function writing(s, box) {
       <textarea id="wtext" placeholder="會考寫作 50 分鐘，建議 600 字以上。在這裡打草稿，會自動存在這台裝置。">${esc(st.text)}</textarea>
       <h3 style="margin-top:18px">交卷前自我檢查</h3>
       ${checks.map((c, i) => `<label class="row" style="min-height:40px"><input type="checkbox" id="wchk${i}" data-c="${i}" ${st.checks[i] ? 'checked' : ''} style="width:22px;height:22px"> ${c}</label>`).join('')}
+      <button id="wdone" style="margin-top:14px">完成寫作</button>
     </div></div></section>`;
   const t = box.querySelector('#wtext'), wc = box.querySelector('#wc');
   const count = () => wc.textContent = `${t.value.replace(/\s/g, '').length} 字`;
@@ -393,6 +398,12 @@ function writing(s, box) {
   t.addEventListener('input', () => { st.text = t.value; save(); count(); });
   box.addEventListener('change', e => { if (e.target.dataset.c != null) { st.checks[e.target.dataset.c] = e.target.checked; save(); } });
   box.querySelectorAll('[data-wp]').forEach(b => b.onclick = () => { (state._wpick ||= {})[s.id] = +b.dataset.wp; save(); writing(s, box); });
+  box.querySelector('#wdone').onclick = () => {
+    const n = t.value.replace(/\s/g, '').length, k = Object.values(st.checks).filter(Boolean).length;
+    if (!n) { ask('稿紙還是空的，要先寫一點嗎？', () => {}); return; }
+    st.finished = Date.now(); save();
+    if (window.CHEER) CHEER.pop(`寫了 ${n} 字，自我檢查勾了 ${k} / ${checks.length} 項。`);
+  };
 }
 
 /* ---------- paper ---------- */
@@ -457,6 +468,7 @@ function route() {
   } else if (ORDER.includes(id)) subject(id, ['notes', 'exam', 'print'].includes(view) || (view === 'write' && sets(id).some(x => x.writing)) ? view : '');
   else home();
   scrollTo(0, 0);
+  if (h === 'home-cheer') document.getElementById('cheerset')?.scrollIntoView();
 }
 
 const topEl = document.querySelector('.top');
