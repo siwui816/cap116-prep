@@ -1,7 +1,8 @@
 /* 我的加油卡：名字和照片只存在這台裝置（localStorage），不會上傳到網站。 */
 (function () {
   const KEY = 'cap116-cheer';
-  const MAXP = 2;
+  const MAXP = 20;
+  const DEFQ = '丁潤浩 張員瑛';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const get = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const put = c => { try { localStorage.setItem(KEY, JSON.stringify(c)); return true; } catch (e) { return false; } };
@@ -22,13 +23,22 @@
   </svg>`;
 
   const photos = c => (c.photos || []).filter(Boolean);
+  /* 每次隨機挑 n 張，盡量不跟上一次一樣 */
+  let last = [];
+  const pick = (c, n) => {
+    const all = photos(c); if (all.length <= n) return all;
+    let pool = all.filter(p => !last.includes(p)); if (pool.length < n) pool = all.slice();
+    const out = [];
+    while (out.length < n) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+    last = out; return out;
+  };
   const title = c => `${esc((c.name || '').trim() || '同學')}加油`;
 
   /* 科目頁上方的加油橫幅 */
   function banner() {
     const c = get();
     if (c.off) return '';
-    const ps = photos(c);
+    const ps = pick(c, 2);
     if (!ps.length && !(c.name || '').trim()) {
       return `<a class="cheer cheer-empty noprint" href="#home-cheer">${hand('cheerhand sm')}<span><b>做一張自己的加油卡</b><span class="small mute">放上喜歡的照片和名字，每次打開科目都幫你打氣</span></span></a>`;
     }
@@ -43,7 +53,7 @@
   function pop(line) {
     const c = get();
     if (c.off) return;
-    const ps = photos(c);
+    const ps = pick(c, 2);
     const el = document.createElement('div');
     el.className = 'modal cheerpop';
     el.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="加油卡">
@@ -64,16 +74,16 @@
     el.querySelector('.popclose').focus();
   }
 
-  /* 把照片縮成最長邊 640px，才放得進瀏覽器的儲存空間 */
+  /* 把照片縮成最長邊 560px，才放得進瀏覽器的儲存空間 */
   const shrink = file => new Promise((ok, bad) => {
     const img = new Image();
     img.onload = () => {
-      const k = Math.min(1, 640 / Math.max(img.width, img.height));
+      const k = Math.min(1, 560 / Math.max(img.width, img.height));
       const cv = document.createElement('canvas');
       cv.width = Math.round(img.width * k); cv.height = Math.round(img.height * k);
       cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
       URL.revokeObjectURL(img.src);
-      ok(cv.toDataURL('image/jpeg', 0.82));
+      ok(cv.toDataURL('image/jpeg', 0.78));
     };
     img.onerror = bad;
     img.src = URL.createObjectURL(file);
@@ -82,23 +92,34 @@
   /* 首頁的設定區 */
   function settings() {
     const c = get();
-    const ps = c.photos || [];
+    const ps = photos(c);
+    const q = c.q || DEFQ;
     return `<section class="band cheerset noprint" id="cheerset"><div class="wrap grid2">
       <div>
         <h2>我的加油卡</h2>
-        <p>寫上自己的名字，再放一兩張喜歡的照片（偶像、家人、寵物都可以）。打開每一科時會在上方幫你加油，交卷和寫完作文後也會跳出來。</p>
+        <p>寫上自己的名字，再放進喜歡的照片（最多 ${MAXP} 張）。打開每一科、交卷、寫完作文時，都會隨機換一組照片幫你加油。</p>
         <p class="small mute">名字和照片只存在這台手機或電腦的瀏覽器裡，不會上傳到網站，別人看不到。換一台裝置要重新設定。</p>
         <label class="small" for="cheerName">我的名字</label>
         <input id="cheerName" class="cheerin" maxlength="12" placeholder="例如：Siena" value="${esc(c.name || '')}">
-        <div class="cheerslots">${Array.from({length: MAXP}, (_, i) => `
-          <div class="slot">${ps[i] ? `<img src="${ps[i]}" alt="照片 ${i + 1}"><button class="ghost" data-del="${i}">移除</button>`
-            : `<label class="addpic"><input type="file" accept="image/*" data-add="${i}" hidden><span>＋ 放照片 ${i + 1}</span></label>`}</div>`).join('')}
+
+        <h3 style="margin:16px 0 6px">去找照片</h3>
+        <p class="small mute" style="margin:0 0 8px">① 按「去找照片」開新分頁 → ② 把喜歡的照片存到手機或電腦 → ③ 回來按「放照片」一次選好幾張。</p>
+        <div class="row" style="gap:8px;flex-wrap:wrap">
+          <input id="cheerQ" class="cheerin" style="margin:0;flex:1;min-width:160px" maxlength="40" value="${esc(q)}" aria-label="要找的照片關鍵字">
+          <a class="btn" id="cheerFind" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}">去找照片</a>
         </div>
-        <label class="row small" style="min-height:40px"><input type="checkbox" id="cheerOff" ${c.off ? 'checked' : ''} style="width:20px;height:20px"> 先不要顯示加油卡</label>
+
+        <div class="row" style="justify-content:space-between;margin:18px 0 8px"><h3 style="margin:0">我的照片</h3><span class="small mute">${ps.length} / ${MAXP} 張</span></div>
+        <div class="cheergrid">
+          ${ps.map((p, i) => `<div class="thumb"><img src="${p}" alt="照片 ${i + 1}"><button class="x" data-del="${i}" aria-label="移除照片 ${i + 1}">×</button></div>`).join('')}
+          ${ps.length < MAXP ? `<label class="addpic"><input type="file" accept="image/*" multiple id="cheerAdd" hidden><span>＋ 放照片<br><small>可一次選多張</small></span></label>` : ''}
+        </div>
+        ${ps.length ? `<button class="ghost small" id="cheerClear" style="margin-top:10px">全部移除</button>` : ''}
+        <label class="row small" style="min-height:40px;margin-top:8px"><input type="checkbox" id="cheerOff" ${c.off ? 'checked' : ''} style="width:20px;height:20px"> 先不要顯示加油卡</label>
         <p class="small mute" id="cheerMsg" role="status"></p>
       </div>
-      <div class="cheerprev"><div class="small mute" style="margin-bottom:8px">預覽</div><div id="cheerPrev">${banner() || '<p class="mute">（加油卡已關閉）</p>'}</div>
-        <button class="ghost" id="cheerTry" style="margin-top:12px">試看看交卷後的樣子</button></div>
+      <div class="cheerprev"><div class="small mute" style="margin-bottom:8px">預覽（每次會換照片）</div><div id="cheerPrev">${banner() || '<p class="mute">（加油卡已關閉）</p>'}</div>
+        <div class="row" style="gap:8px;margin-top:12px"><button class="ghost" id="cheerShuffle">換一組看看</button><button class="ghost" id="cheerTry">試看看交卷後的樣子</button></div></div>
     </div></section>`;
   }
 
@@ -108,22 +129,40 @@
     const name = root.querySelector('#cheerName');
     if (!name) return;
     name.addEventListener('input', () => { const c = get(); c.name = name.value; put(c); refresh(); });
+    const qi = root.querySelector('#cheerQ'), fa = root.querySelector('#cheerFind');
+    qi.addEventListener('input', () => { const c = get(); c.q = qi.value; put(c); fa.href = 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(qi.value.trim() || DEFQ); });
     root.querySelector('#cheerOff').onchange = e => { const c = get(); c.off = e.target.checked; put(c); refresh(); };
+    root.querySelector('#cheerShuffle').onclick = refresh;
     root.querySelector('#cheerTry').onclick = () => pop('這是預覽：交卷或完成作文後就會看到這張卡。');
-    root.querySelectorAll('[data-add]').forEach(inp => inp.onchange = async () => {
-      const f = inp.files && inp.files[0]; if (!f) return;
-      msg('處理照片中…');
-      try {
-        const url = await shrink(f);
-        const c = get(); c.photos = c.photos || []; c.photos[+inp.dataset.add] = url;
-        if (!put(c)) { msg('照片太大存不下，換一張小一點的試試。'); return; }
-        rerender();
-      } catch (e) { msg('這個檔案打不開，請換一張 JPG 或 PNG 照片。'); }
-    });
+    const add = root.querySelector('#cheerAdd');
+    if (add) add.onchange = async () => {
+      const files = [...(add.files || [])]; if (!files.length) return;
+      const c = get(); c.photos = photos(c);
+      const room = MAXP - c.photos.length;
+      let ok = 0, bad = 0, full = false;
+      for (const f of files.slice(0, room)) {
+        msg(`處理照片中…（${ok + bad + 1} / ${Math.min(files.length, room)}）`);
+        try {
+          const url = await shrink(f);
+          c.photos.push(url);
+          if (!put(c)) { c.photos.pop(); full = true; break; }
+          ok++;
+        } catch (e) { bad++; }
+      }
+      rerender();
+      const notes = [`放進 ${ok} 張照片。`];
+      if (files.length > room) notes.push(`最多 ${MAXP} 張，多選的 ${files.length - room} 張沒有放進去。`);
+      if (full) notes.push('瀏覽器的空間滿了，先移除幾張再放。');
+      if (bad) notes.push(`${bad} 個檔案打不開，請用 JPG 或 PNG。`);
+      const m = document.getElementById('cheerMsg'); if (m) m.textContent = notes.join('');
+    };
     root.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
-      const c = get(); (c.photos || [])[+b.dataset.del] = null; c.photos = (c.photos || []).filter(Boolean); put(c); rerender();
+      const c = get(); c.photos = photos(c); c.photos.splice(+b.dataset.del, 1); put(c); rerender();
     });
+    const clr = root.querySelector('#cheerClear');
+    if (clr) clr.onclick = () => { if (confirmClear()) { const c = get(); c.photos = []; put(c); rerender(); } };
   }
+  const confirmClear = () => { try { return window.confirm('確定要移除全部照片嗎？'); } catch (e) { return true; } };
 
   window.CHEER = {banner, pop, settings, bind};
 })();
