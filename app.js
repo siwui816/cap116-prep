@@ -562,6 +562,7 @@ function examView(s, box) {
     box.querySelectorAll('#qs .q[data-ok="1"]').forEach(q => q.hidden = on);
     box.querySelectorAll('#qs .passage').forEach(p => p.hidden = on);
   });
+  tidyTables(box);
   clearInterval(timerId);
   if (!done && st.timed) {
     const tick = () => {
@@ -573,6 +574,15 @@ function examView(s, box) {
     };
     tick(); timerId = setInterval(tick, 1000);
   }
+}
+
+/* 手機上表格第一欄的短詞（代號、項目、週五）不要拆成直排；會讓表格超出畫面的話就維持原樣 */
+function tidyTables(box) {
+  box.querySelectorAll('table').forEach(t => {
+    const cells = [...t.querySelectorAll('tr > :first-child')].filter(c => c.textContent.trim().length <= 5);
+    cells.forEach(c => c.style.whiteSpace = 'nowrap');
+    if (t.offsetWidth > t.parentElement.clientWidth) cells.forEach(c => c.style.whiteSpace = '');
+  });
 }
 
 function bindPick(box, s) {
@@ -621,7 +631,7 @@ function play(ex, st, i, btn, done) {
   const voices = synth.getVoices().filter(v => /^en[-_]/i.test(v.lang));
   const pickV = re => voices.find(v => re.test(v.name)) || null;
   const female = pickV(/samantha|female|zira|susan|karen|moira|google us english/i) || voices[0] || null;
-  const male = pickV(/daniel|alex|male|david|fred|google uk english male|aaron|tom/i) || voices[1] || female;
+  const male = pickV(/daniel|\balex\b|\bmale\b|david|fred|aaron|\btom\b/i) || voices[1] || female;
   (q.listen || '').split('\n').map(x => x.trim()).filter(Boolean).forEach(line => {
     const m = line.match(/^(M|W|Man|Woman|Boy|Girl|Q|Narrator)\s*[:：]\s*(.*)$/i);
     const who = m ? m[1].toUpperCase() : '';
@@ -676,9 +686,9 @@ function paper(s, box) {
   const list = exams(s.id).filter(ex => ex.set.key === set.key);
   const pchooser = all.length > 1 ? `<div class="row noprint" style="margin-bottom:16px">${all.map((x, i) => `<button class="${i === si ? '' : 'ghost'}" data-pp="${i}">${x.title}</button>`).join('')}</div>` : '';
   let body = '';
-  list.forEach(ex => {
+  list.forEach((ex, xi) => {
     let lastP = null;
-    body += `<h2 class="pagebreak">${s.name}・${ex.title}<span class="mute small">　作答時間 ${ex.minutes} 分鐘</span></h2>`;
+    body += `<h2 class="${xi ? 'pagebreak' : ''}">${s.name}・${ex.title}<span class="mute small">　作答時間 ${ex.minutes} 分鐘</span></h2>`;
     ex.qs.forEach((q, i) => {
       if (q.passage && q.passage !== lastP && ex.passages[q.passage]) { const p = ex.passages[q.passage]; body += `<div class="passage"><h4>${p.title || ''}</h4>${p.html || ''}</div>`; }
       lastP = q.passage || null;

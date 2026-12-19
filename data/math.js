@@ -383,7 +383,7 @@
       "explain": "設飲料 x 元、鬆餅 y 元：3x ＋ 2y ＝ 310，x ＋ 3y ＝ 290。由第二式 x ＝ 290 − 3y 代入第一式：870 − 9y ＋ 2y ＝ 310，7y ＝ 560，y ＝ 80，x ＝ 290 − 240 ＝ 50。驗算：3 × 50 ＋ 2 × 80 ＝ 310。"
     },
     {
-      "stem": "△ABC 中，∠A ＝ 40°，延長 BC 到 D 點，若 ∠ACD ＝ 115°，則 ∠B ＝ ？",
+      "stem": "△ABC 中，∠A ＝ 40°，延長 <span class='seg'>BC</span> 到 D 點，若 ∠ACD ＝ 115°，則 ∠B ＝ ？",
       "options": [
         "65°",
         "70°",
@@ -462,7 +462,7 @@
     },
     {
       "stem": "一支長 2.5 公尺的梯子斜靠在垂直的牆上，梯腳距離牆角 0.7 公尺。若梯腳沿地面向外滑動，使梯腳距離牆角變為 1.5 公尺，則梯子頂端沿牆面下降了多少公尺？",
-      "fig": "<svg viewBox=\"0 0 240 210\" width=\"240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"190\" x2=\"220\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"46\" x2=\"82\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"40\" y1=\"70\" x2=\"130\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><text x=\"66\" y=\"110\" font-size=\"12\" fill=\"currentColor\">2.5 m</text><text x=\"50\" y=\"205\" font-size=\"11\" fill=\"currentColor\">0.7 m</text><text x=\"100\" y=\"176\" font-size=\"11\" fill=\"currentColor\">滑動後</text><text x=\"10\" y=\"50\" font-size=\"11\" fill=\"currentColor\">牆</text><text x=\"196\" y=\"184\" font-size=\"11\" fill=\"currentColor\">地面</text><text x=\"140\" y=\"205\" font-size=\"11\" fill=\"currentColor\">距牆 1.5 m</text></svg>",
+      "fig": "<svg viewBox=\"0 0 240 230\" width=\"240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"190\" x2=\"220\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"46\" x2=\"82\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><line x1=\"40\" y1=\"70\" x2=\"130\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" fill=\"none\"/><text x=\"52\" y=\"62\" font-size=\"12\" fill=\"currentColor\">2.5 m</text><text x=\"61\" y=\"204\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">0.7 m</text><text x=\"108\" y=\"150\" font-size=\"11\" fill=\"currentColor\">滑動後</text><text x=\"10\" y=\"50\" font-size=\"11\" fill=\"currentColor\">牆</text><text x=\"196\" y=\"184\" font-size=\"11\" fill=\"currentColor\">地面</text><line x1=\"40\" y1=\"212\" x2=\"130\" y2=\"212\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"208\" x2=\"40\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"130\" y1=\"208\" x2=\"130\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"85\" y=\"226\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1.5 m（滑動後）</text></svg>",
       "options": [
         "0.3 公尺",
         "0.4 公尺",
@@ -501,8 +501,8 @@
       "explain": "a ＝ −2 ＜ 0，開口向下，(C) 錯。頂點 (3, 8)，(B) 錯。對稱軸 x ＝ 3，(A) 對。令 y ＝ 0：(x − 3)<sup>2</sup> ＝ 4，x ＝ 1 或 5，與 x 軸有兩個交點，(D) 錯。"
     },
     {
-      "stem": "如圖，A、B、C、D 四點依序在圓 O 上，且 <u>AB</u> 為圓 O 的直徑。若 ∠BAC ＝ 28°，則 ∠ADC 的度數為何？",
-      "fig": "<svg viewBox=\"0 0 260 218\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"130\" cy=\"120\" r=\"90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"180.3\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"180.3\" y1=\"45.4\" x2=\"72.1\" y2=\"51.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"72.1\" y1=\"51.1\" x2=\"40\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"180.3\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"120\" r=\"2\" fill=\"currentColor\"/><text x=\"126\" y=\"136\" font-size=\"12\" fill=\"currentColor\">O</text><text x=\"24\" y=\"124\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"226\" y=\"124\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"184\" y=\"40\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"60\" y=\"46\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"58\" y=\"114\" font-size=\"10\" fill=\"currentColor\">28°</text></svg>",
+      "stem": "如圖，A、B、C、D 四點依序在圓 O 上，且 <span class='seg'>AB</span> 為圓 O 的直徑。若 ∠BAC ＝ 28°，則 ∠ADC 的度數為何？",
+      "fig": "<svg viewBox=\"0 0 260 218\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"130\" cy=\"120\" r=\"90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"120\" x2=\"180.3\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"180.3\" y1=\"45.4\" x2=\"72.1\" y2=\"51.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"72.1\" y1=\"51.1\" x2=\"40\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"180.3\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"120\" r=\"2\" fill=\"currentColor\"/><text x=\"126\" y=\"136\" font-size=\"12\" fill=\"currentColor\">O</text><text x=\"24\" y=\"124\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"226\" y=\"124\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"184\" y=\"40\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"60\" y=\"46\" font-size=\"13\" fill=\"currentColor\">D</text><path d=\"M 66 120 A 26 26 0 0 0 63 107.8\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1\"/><text x=\"71\" y=\"116\" font-size=\"10\" fill=\"currentColor\">28°</text></svg>",
       "options": [
         "62°",
         "128°",
@@ -512,11 +512,11 @@
       "answer": 3,
       "topic": "幾何",
       "level": "中",
-      "explain": "AB 為直徑，所以 ∠ACB ＝ 90°。△ABC 中 ∠ABC ＝ 180° − 90° − 28° ＝ 62°。ABCD 是圓內接四邊形，對角互補：∠ADC ＝ 180° − 62° ＝ 118°。(A) 62° 是 ∠ABC 本身。"
+      "explain": "<span class='seg'>AB</span> 為直徑，所以 ∠ACB ＝ 90°。△ABC 中 ∠ABC ＝ 180° − 90° − 28° ＝ 62°。ABCD 是圓內接四邊形，對角互補：∠ADC ＝ 180° − 62° ＝ 118°。(A) 62° 是 ∠ABC 本身。"
     },
     {
       "stem": "晚上，一盞路燈的燈泡距離地面 6 公尺。身高 1.5 公尺的小安站在距離燈柱底部 9 公尺的地方，燈光照出小安在地面上的影子。小安的影子長多少公尺？",
-      "fig": "<svg viewBox=\"0 0 260 200\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"10\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"82\" x2=\"20\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"20\" cy=\"82\" r=\"4\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"182\" y1=\"163\" x2=\"182\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"82\" x2=\"236\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"26\" y=\"140\" font-size=\"11\" fill=\"currentColor\">6 m</text><text x=\"150\" y=\"180\" font-size=\"11\" fill=\"currentColor\">1.5 m</text><text x=\"90\" y=\"182\" font-size=\"11\" fill=\"currentColor\">9 m</text><text x=\"196\" y=\"182\" font-size=\"11\" fill=\"currentColor\">影子</text><text x=\"20\" y=\"74\" font-size=\"11\" fill=\"currentColor\">路燈</text></svg>",
+      "fig": "<svg viewBox=\"0 0 260 212\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"10\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"82\" x2=\"20\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"20\" cy=\"82\" r=\"4\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"182\" y1=\"163\" x2=\"182\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"82\" x2=\"236\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"26\" y=\"140\" font-size=\"11\" fill=\"currentColor\">6 m</text><text x=\"150\" y=\"180\" font-size=\"11\" fill=\"currentColor\">1.5 m</text><text x=\"92\" y=\"206\" font-size=\"11\" fill=\"currentColor\">9 m</text><text x=\"198\" y=\"206\" font-size=\"11\" fill=\"currentColor\">影子</text><text x=\"20\" y=\"74\" font-size=\"11\" fill=\"currentColor\">路燈</text><line x1=\"182\" y1=\"190\" x2=\"182\" y2=\"198\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"236\" y1=\"190\" x2=\"236\" y2=\"198\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"20\" y1=\"190\" x2=\"20\" y2=\"198\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>",
       "options": [
         "3 公尺",
         "3.6 公尺",
@@ -529,7 +529,7 @@
       "explain": "設影長 s 公尺。人與影子形成的小三角形和路燈形成的大三角形相似：1.5 / 6 ＝ s / (9 ＋ s)。6s ＝ 1.5(9 ＋ s)，6s ＝ 13.5 ＋ 1.5s，4.5s ＝ 13.5，s ＝ 3。若把大三角形的底只寫成 9，會得到 2.25 的錯誤答案。"
     },
     {
-      "stem": "直角三角形 ABC 中，∠C ＝ 90°，<u>AC</u> ＝ 6、<u>BC</u> ＝ 8。若 O 為 △ABC 的外心、G 為 △ABC 的重心，則 <u>OG</u> 的長度為何？",
+      "stem": "直角三角形 ABC 中，∠C ＝ 90°，<span class='seg'>AC</span> ＝ 6、<span class='seg'>BC</span> ＝ 8。若 O 為 △ABC 的外心、G 為 △ABC 的重心，則 <span class='seg'>OG</span> 的長度為何？",
       "options": [
         "1",
         "4/3",
@@ -539,7 +539,7 @@
       "answer": 2,
       "topic": "幾何",
       "level": "中",
-      "explain": "斜邊 AB ＝ √(6<sup>2</sup> ＋ 8<sup>2</sup>) ＝ 10。直角三角形的外心 O 在斜邊中點，所以 CO 是斜邊上的中線，長 ＝ 10 ÷ 2 ＝ 5。重心 G 在中線 CO 上，且 CG : GO ＝ 2 : 1，所以 OG ＝ 5 × 1/3 ＝ 5/3。"
+      "explain": "斜邊 <span class='seg'>AB</span> ＝ √(6<sup>2</sup> ＋ 8<sup>2</sup>) ＝ 10。直角三角形的外心 O 在斜邊中點，所以 <span class='seg'>CO</span> 是斜邊上的中線，長 ＝ 10 ÷ 2 ＝ 5。重心 G 在中線 <span class='seg'>CO</span> 上，且 <span class='seg'>CG</span> : <span class='seg'>GO</span> ＝ 2 : 1，所以 <span class='seg'>OG</span> ＝ 5 × 1/3 ＝ 5/3。"
     },
     {
       "stem": "同時投擲兩顆公正的骰子，兩顆骰子的點數和為質數的機率為何？",
@@ -581,7 +581,7 @@
       "explain": "10 公分 ＝ 100 毫米。對折 n 次厚度 ＝ 0.1 × 2<sup>n</sup> 毫米，需 0.1 × 2<sup>n</sup> ＞ 100，即 2<sup>n</sup> ＞ 1000。2<sup>9</sup> ＝ 512（厚 51.2 毫米，不夠），2<sup>10</sup> ＝ 1024（厚 102.4 毫米，超過），所以至少 10 次。"
     },
     {
-      "stem": "△ABC 中，<u>AB</u> ＝ 6、<u>AC</u> ＝ 9、<u>BC</u> ＝ 10。小真依下列步驟作圖：<br>(1) 以 A 為圓心、適當長為半徑畫弧，分別交 <u>AB</u>、<u>AC</u> 於 D、E 兩點。<br>(2) 分別以 D、E 為圓心、相同的適當長為半徑畫弧，兩弧交於 F 點（F 在 ∠BAC 內部）。<br>(3) 畫直線 AF，交 <u>BC</u> 於 P 點。<br>則 <u>BP</u> 的長度為何？",
+      "stem": "△ABC 中，<span class='seg'>AB</span> ＝ 6、<span class='seg'>AC</span> ＝ 9、<span class='seg'>BC</span> ＝ 10。小真依下列步驟作圖：<br>(1) 以 A 為圓心、適當長為半徑畫弧，分別交 <span class='seg'>AB</span>、<span class='seg'>AC</span> 於 D、E 兩點。<br>(2) 分別以 D、E 為圓心、相同的適當長為半徑畫弧，兩弧交於 F 點（F 在 ∠BAC 內部）。<br>(3) 畫直線 AF，交 <span class='seg'>BC</span> 於 P 點。<br>則 <span class='seg'>BP</span> 的長度為何？",
       "options": [
         "4",
         "4.5",
@@ -591,7 +591,7 @@
       "answer": 0,
       "topic": "幾何",
       "level": "難",
-      "explain": "步驟 (1)–(3) 是角平分線作圖，AP 平分 ∠BAC。由三角形內角平分線性質：BP : PC ＝ AB : AC ＝ 6 : 9 ＝ 2 : 3。（沒學過這個性質也能推：角平分線上的點 P 到 AB、AC 等距，所以 △ABP 和 △ACP 的面積比＝AB : AC；兩個三角形又同高（以 BP、PC 為底），面積比也＝BP : PC。）BP ＝ 10 × 2/5 ＝ 4。(C) 5 是誤以為 P 是 BC 中點（那是中線，不是角平分線）。"
+      "explain": "步驟 (1)–(3) 是角平分線作圖，<span class='seg'>AP</span> 平分 ∠BAC。由三角形內角平分線性質：<span class='seg'>BP</span> : <span class='seg'>PC</span> ＝ <span class='seg'>AB</span> : <span class='seg'>AC</span> ＝ 6 : 9 ＝ 2 : 3。（沒學過這個性質也能推：角平分線上的點 P 到 <span class='seg'>AB</span>、<span class='seg'>AC</span> 等距，所以 △ABP 和 △ACP 的面積比＝<span class='seg'>AB</span> : <span class='seg'>AC</span>；兩個三角形又同高（以 <span class='seg'>BP</span>、<span class='seg'>PC</span> 為底），面積比也＝<span class='seg'>BP</span> : <span class='seg'>PC</span>。）<span class='seg'>BP</span> ＝ 10 × 2/5 ＝ 4。(C) 5 是誤以為 P 是 <span class='seg'>BC</span> 中點（那是中線，不是角平分線）。"
     },
     {
       "stem": "公園噴泉的水柱可視為拋物線的一部分。以噴頭所在位置的地面為原點，水平距離 x 公尺時，水柱距地面的高度 y 公尺滿足 y ＝ −(1/2)x<sup>2</sup> ＋ 2x ＋ 1.5（x ≥ 0）。水柱落到地面的位置，與噴頭的水平距離是多少公尺？",
@@ -607,7 +607,7 @@
       "explain": "令 y ＝ 0：−(1/2)x<sup>2</sup> ＋ 2x ＋ 1.5 ＝ 0，兩邊乘 −2：x<sup>2</sup> − 4x − 3 ＝ 0。公式解 x ＝ [4 ± √(16 ＋ 12)] / 2 ＝ 2 ± √7。x ≥ 0，取 x ＝ 2 ＋ √7（約 4.65 公尺）。另外，配方得 y ＝ −(1/2)(x − 2)<sup>2</sup> ＋ 3.5，最高點離地 3.5 公尺，可用來檢查。"
     },
     {
-      "stem": "如圖，圓 O 的半徑為 5，P 為圓外一點，<u>PO</u> ＝ 13。過 P 作圓 O 的兩條切線，切點分別為 A、B。四邊形 PAOB 的面積為何？",
+      "stem": "如圖，圓 O 的半徑為 5，P 為圓外一點，<span class='seg'>PO</span> ＝ 13。過 P 作圓 O 的兩條切線，切點分別為 A、B。四邊形 PAOB 的面積為何？",
       "fig": "<svg viewBox=\"0 0 250 220\" width=\"250\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"90\" cy=\"110\" r=\"50\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"110\" x2=\"220\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"220\" y1=\"110\" x2=\"109.2\" y2=\"63.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"110\" x2=\"109.2\" y2=\"156.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"110\" x2=\"109.2\" y2=\"63.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"110\" x2=\"109.2\" y2=\"156.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"110\" r=\"2\" fill=\"currentColor\"/><text x=\"74\" y=\"114\" font-size=\"13\" fill=\"currentColor\">O</text><text x=\"226\" y=\"114\" font-size=\"13\" fill=\"currentColor\">P</text><text x=\"102\" y=\"56\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"102\" y=\"174\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"84\" y=\"86\" font-size=\"11\" fill=\"currentColor\">5</text><text x=\"150\" y=\"124\" font-size=\"11\" fill=\"currentColor\">13</text></svg>",
       "options": [
         "30",
@@ -618,7 +618,7 @@
       "answer": 1,
       "topic": "幾何",
       "level": "難",
-      "explain": "切線垂直於過切點的半徑，∠OAP ＝ 90°。PA ＝ √(13<sup>2</sup> − 5<sup>2</sup>) ＝ √144 ＝ 12。△OAP 面積 ＝ (1/2) × 5 × 12 ＝ 30，△OBP 與它全等（RHS），所以四邊形 PAOB 面積 ＝ 2 × 30 ＝ 60。(A) 只算了一個三角形；(C) 誤用 (1/2) × 5 × 13 × 2。"
+      "explain": "切線垂直於過切點的半徑，∠OAP ＝ 90°。<span class='seg'>PA</span> ＝ √(13<sup>2</sup> − 5<sup>2</sup>) ＝ √144 ＝ 12。△OAP 面積 ＝ (1/2) × 5 × 12 ＝ 30，△OBP 與它全等（RHS），所以四邊形 PAOB 面積 ＝ 2 × 30 ＝ 60。(A) 只算了一個三角形；(C) 誤用 (1/2) × 5 × 13 × 2。"
     },
     {
       "passage": "p1",
@@ -661,15 +661,15 @@
       "sample": "(1) 不正確。三串燈同時閃的時間間隔必須是 12、18、30 的公倍數，而「再一次」同時閃要找最小的公倍數。12 ＝ 2<sup>2</sup> × 3、18 ＝ 2 × 3<sup>2</sup>、30 ＝ 2 × 3 × 5，最小公倍數 ＝ 2<sup>2</sup> × 3<sup>2</sup> × 5 ＝ 180 秒。6480 是公倍數但不是最小的（6480 ＝ 180 × 36），所以小翊說錯了，其實每 180 秒（3 分鐘）就會同時閃一次。<br>(2) 同時閃的時刻為 7:00、7:03、7:06、…、7:30，也就是 0、3、6、…、30 分。30 ÷ 3 ＝ 10，含 7:00 那一次共 10 ＋ 1 ＝ 11 次。"
     },
     {
-      "stem": "如圖，ABCD 為平行四邊形，E 為 <u>AD</u> 的中點。連接 <u>BE</u> 並延長，與 <u>CD</u> 的延長線交於 F 點。<br>(1) 請說明 <u>DF</u> ＝ <u>CD</u> 的理由。<br>(2) 若平行四邊形 ABCD 的面積為 48 平方公分，求 △BCF 的面積，並寫出理由。",
+      "stem": "如圖，ABCD 為平行四邊形，E 為 <span class='seg'>AD</span> 的中點。連接 <span class='seg'>BE</span> 並延長，與 <span class='seg'>CD</span> 的延長線交於 F 點。<br>(1) 請說明 <span class='seg'>DF</span> ＝ <span class='seg'>CD</span> 的理由。<br>(2) 若平行四邊形 ABCD 的面積為 48 平方公分，求 △BCF 的面積，並寫出理由。",
       "fig": "<svg viewBox=\"0 0 260 220\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"70,110 40,200 180,200 210,110\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"200\" x2=\"240\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"110\" x2=\"240\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"140\" cy=\"110\" r=\"2\" fill=\"currentColor\"/><text x=\"56\" y=\"106\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"26\" y=\"212\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"182\" y=\"214\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"216\" y=\"116\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"132\" y=\"104\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"244\" y=\"22\" font-size=\"13\" fill=\"currentColor\">F</text></svg>",
       "rubric": [
-        "3 分：(1) 用全等（ASA 或 AAS）正確說明 △ABE ≅ △DFE，得 DF ＝ AB ＝ CD；(2) 正確求出 △BCF 面積 48 平方公分且理由完整。",
-        "2 分：(1) 全等說明正確但 (2) 面積推理有誤或未說明；或 (1) 理由不完整但 (2) 用 CF ＝ 2CD 正確求出 48。",
-        "1 分：能指出 AB ∥ CF 的內錯角相等、對頂角相等或 AE ＝ DE 等部分條件，但無法完成全等或面積推論。",
+        "3 分：(1) 用全等（ASA 或 AAS）正確說明 △ABE <span class='cong'>≅</span> △DFE，得 <span class='seg'>DF</span> ＝ <span class='seg'>AB</span> ＝ <span class='seg'>CD</span>；(2) 正確求出 △BCF 面積 48 平方公分且理由完整。",
+        "2 分：(1) 全等說明正確但 (2) 面積推理有誤或未說明；或 (1) 理由不完整但 (2) 用 <span class='seg'>CF</span> ＝ <span style='white-space:nowrap'>2<span class='seg'>CD</span></span> 正確求出 48。",
+        "1 分：能指出 <span class='seg'>AB</span> ∥ <span class='seg'>CF</span> 的內錯角相等、對頂角相等或 <span class='seg'>AE</span> ＝ <span class='seg'>DE</span> 等部分條件，但無法完成全等或面積推論。",
         "0 分：空白、只寫答案，或理由錯誤。"
       ],
-      "sample": "(1) 因為 ABCD 是平行四邊形，AB ∥ CD，所以 AB ∥ CF。在 △ABE 與 △DFE 中：AE ＝ DE（E 為 AD 中點）；∠AEB ＝ ∠DEF（對頂角）；∠BAE ＝ ∠FDE（AB ∥ CF 的內錯角）。由 ASA 全等，△ABE ≅ △DFE，所以 DF ＝ AB。又平行四邊形對邊相等，AB ＝ CD，故 DF ＝ CD。<br>(2) 由 (1)，CF ＝ CD ＋ DF ＝ 2CD。設平行四邊形以 CD 為底的高為 h，則 CD × h ＝ 48。△BCF 以 CF 為底，B 到直線 CF 的距離也是 h，所以 △BCF 面積 ＝ (1/2) × 2CD × h ＝ CD × h ＝ 48 平方公分。"
+      "sample": "(1) 因為 ABCD 是平行四邊形，<span class='seg'>AB</span> ∥ <span class='seg'>CD</span>，所以 <span class='seg'>AB</span> ∥ <span class='seg'>CF</span>。在 △ABE 與 △DFE 中：<span class='seg'>AE</span> ＝ <span class='seg'>DE</span>（E 為 <span class='seg'>AD</span> 中點）；∠AEB ＝ ∠DEF（對頂角）；∠BAE ＝ ∠FDE（<span class='seg'>AB</span> ∥ <span class='seg'>CF</span> 的內錯角）。由 ASA 全等，△ABE <span class='cong'>≅</span> △DFE，所以 <span class='seg'>DF</span> ＝ <span class='seg'>AB</span>。又平行四邊形對邊相等，<span class='seg'>AB</span> ＝ <span class='seg'>CD</span>，故 <span class='seg'>DF</span> ＝ <span class='seg'>CD</span>。<br>(2) 由 (1)，<span class='seg'>CF</span> ＝ <span class='seg'>CD</span> ＋ <span class='seg'>DF</span> ＝ <span style='white-space:nowrap'>2<span class='seg'>CD</span></span>。設平行四邊形以 <span class='seg'>CD</span> 為底的高為 h，則 <span class='seg'>CD</span> × h ＝ 48。△BCF 以 <span class='seg'>CF</span> 為底，B 到直線 CF 的距離也是 h，所以 △BCF 面積 ＝ (1/2) × <span style='white-space:nowrap'>2<span class='seg'>CD</span></span> × h ＝ <span class='seg'>CD</span> × h ＝ 48 平方公分。"
     }
   ]
 };

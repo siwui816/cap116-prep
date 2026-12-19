@@ -26,7 +26,7 @@
     },
     "p6": {
       "title": "閱讀下文，回答第 32–34 題",
-      "html": "<p>Every morning on her way to school, Yuting saw old Mr. Ko watering the flowers in front of his house. He always waved and said, “Study hard!” Mr. Ko lived alone; his children worked in other cities.</p><p>One Monday, Yuting noticed that his flowers looked dry, and three newspapers were lying at his door. She felt something was wrong. She knocked, but no one answered. Then she heard a weak voice from inside: “Help...” She called 119 right away and ran to get the building manager, who had a key.</p><p>Mr. Ko had fallen in the bathroom three days before and couldn't get up. The doctor said he was lucky. “One more day, and things could be very different.”</p><p>A month later, Mr. Ko was back home, watering his flowers again. This time, he gave Yuting a small pot of flowers. “You noticed what others didn't,” he said. “That's the best kind of smart.”</p>"
+      "html": "<p>Every morning on her way to school, Yuting saw old Mr. Ko watering the flowers in front of his house. He always waved and said, “Study hard!” Mr. Ko lived alone; his children worked in other cities.</p><p>One Monday, Yuting noticed that his flowers looked dry, and three newspapers were lying at his door. She felt something was wrong. She knocked, but no one answered. Then she heard a weak voice from inside: “Help...” She called 119 right away and ran to get the building manager, who had a key.</p><p>Mr. Ko had fallen in the bathroom three days before and couldn't get up. The doctor said he was lucky. “One more day, and things could have been very different.”</p><p>A month later, Mr. Ko was back home, watering his flowers again. This time, he gave Yuting a small pot of flowers. “You noticed what others didn't,” he said. “That's the best kind of smart.”</p>"
     },
     "p7": {
       "title": "閱讀下文，回答第 35–37 題",
@@ -430,7 +430,7 @@
       "answer": 2,
       "topic": "圖表資訊",
       "level": "中",
-      "explain": "65 歲以上免費，70 歲奶奶免費。(A) 週一休館；(B) 最後入場 4:30；(D) 3D 劇場只限 6 歲以上，未滿 6 歲不能看。"
+      "explain": "超過 65 歲（Over 65）免費，70 歲奶奶免費。(A) 週一休館；(B) 最後入場 4:30；(D) 3D 劇場只限 6 歲以上，未滿 6 歲不能看。"
     },
     {
       "part": "reading",
@@ -674,7 +674,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "The girl is sitting under a tree and reading a book, and her dog is sleeping next to her.",
       "options": [
         "(圖) 女孩坐在樹下吃便當，狗在旁邊跑來跑去",
@@ -688,7 +688,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "It's a quarter to eight, and Mike is brushing his teeth.",
       "options": [
         "(圖) 時鐘顯示 7:45，男孩在刷牙",
@@ -702,7 +702,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "Two of the five students are wearing glasses, and the tallest one is holding a basketball.",
       "options": [
         "(圖) 五個學生中三人戴眼鏡，最高的人拿著籃球",
@@ -829,7 +829,7 @@
     {
       "part": "listening",
       "stem": "聽力第 12 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Hi, I'd like to borrow this book. M: Sure. You can keep it for two weeks. W: Can I keep it longer? I read slowly. M: You can renew it online once, for one more week. Question: How long can the woman keep the book at most?",
+      "listen": "W: Hi, I'd like to borrow this book.\nM: Sure. You can keep it for two weeks.\nW: Can I keep it longer? I read slowly.\nM: You can renew it online once, for one more week.\nQuestion: How long can the woman keep the book at most?",
       "options": [
         "One week.",
         "Two weeks.",
@@ -843,7 +843,7 @@
     {
       "part": "listening",
       "stem": "聽力第 13 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Mom, I'm going to the park with Jason. W: OK, but take your jacket. It's getting cold. M: I'm not cold at all. W: You will be after the sun goes down. M: Fine, fine. Question: What will the boy probably do?",
+      "listen": "M: Mom, I'm going to the park with Jason.\nW: OK, but take your jacket. It's getting cold.\nM: I'm not cold at all.\nW: You will be after the sun goes down.\nM: Fine, fine.\nQuestion: What will the boy probably do?",
       "options": [
         "Stay at home.",
         "Go to the park without a jacket.",
@@ -857,7 +857,7 @@
     {
       "part": "listening",
       "stem": "聽力第 14 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Excuse me, where is the restroom? M: Go down this hall and turn left. It's next to the elevator. W: Next to the stairs? M: No, the elevator. The stairs are on the right. Question: Where is the restroom?",
+      "listen": "W: Excuse me, where is the restroom?\nM: Go down this hall and turn left. It's next to the elevator.\nW: Next to the stairs?\nM: No, the elevator. The stairs are on the right.\nQuestion: Where is the restroom?",
       "options": [
         "Next to the stairs.",
         "Next to the elevator.",
@@ -871,7 +871,7 @@
     {
       "part": "listening",
       "stem": "聽力第 15 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: How was your trip to Japan? W: Great! The food was delicious, but it was crowded everywhere. M: Did you see the snow? W: No. We went in April, so we saw cherry blossoms instead. Question: What did the woman see in Japan?",
+      "listen": "M: How was your trip to Japan?\nW: Great! The food was delicious, but it was crowded everywhere.\nM: Did you see the snow?\nW: No. We went in April, so we saw cherry blossoms instead.\nQuestion: What did the woman see in Japan?",
       "options": [
         "Snow.",
         "Cherry blossoms.",
@@ -885,7 +885,7 @@
     {
       "part": "listening",
       "stem": "聽力第 16 題：請聆聽廣播與問題，選出最適當的答案。",
-      "listen": "W: Attention, shoppers. Today only, all T-shirts are buy one, get one free. Shoes are thirty percent off. The store will close at nine thirty tonight. Thank you for shopping with us. Question: If you buy two T-shirts today, how many do you pay for?",
+      "listen": "W: Attention, shoppers. Today only, all T-shirts are buy one, get one free. Shoes are thirty percent off. The store will close at nine thirty tonight. Thank you for shopping with us.\nQuestion: If you buy two T-shirts today, how many do you pay for?",
       "options": [
         "One.",
         "Two.",
@@ -899,7 +899,7 @@
     {
       "part": "listening",
       "stem": "聽力第 17 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Hey, Sarah, do you want to join the school band? W: I'd love to, but I can't play any instruments. M: That's OK. We need a singer, and I've heard you sing. You're great! W: Really? Then I'll give it a try. Question: What will Sarah do in the band?",
+      "listen": "M: Hey, Sarah, do you want to join the school band?\nW: I'd love to, but I can't play any instruments.\nM: That's OK. We need a singer, and I've heard you sing. You're great!\nW: Really? Then I'll give it a try.\nQuestion: What will Sarah do in the band?",
       "options": [
         "Play the guitar.",
         "Play the drums.",
@@ -913,7 +913,7 @@
     {
       "part": "listening",
       "stem": "聽力第 18 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Dad, can we get a cat? M: Cats make your brother sick, remember? He sneezes all day when one is around. W: Oh, right. What about a fish? M: That's fine. Fish are quiet, and they won't make him sneeze. Question: Why can't they get a cat?",
+      "listen": "W: Dad, can we get a cat?\nM: Cats make your brother sick, remember? He sneezes all day when one is around.\nW: Oh, right. What about a fish?\nM: That's fine. Fish are quiet, and they won't make him sneeze.\nQuestion: Why can't they get a cat?",
       "options": [
         "Cats make the girl's brother sick.",
         "Cats are too noisy.",
@@ -927,7 +927,7 @@
     {
       "part": "listening",
       "stem": "聽力第 19 題：請聆聽氣象報告與問題，選出最適當的答案。",
-      "listen": "M: Good morning. Here's today's weather. Taipei will be cloudy in the morning, with rain in the afternoon. Bring an umbrella if you go out after lunch. In the south, it will be sunny and hot all day, with a high of thirty-three degrees. Question: What should people in Taipei do today?",
+      "listen": "M: Good morning. Here's today's weather. Taipei will be cloudy in the morning, with rain in the afternoon. Bring an umbrella if you go out after lunch. In the south, it will be sunny and hot all day, with a high of thirty-three degrees.\nQuestion: What should people in Taipei do today?",
       "options": [
         "Wear shorts because it will be very hot.",
         "Take an umbrella if they go out in the afternoon.",
@@ -941,7 +941,7 @@
     {
       "part": "listening",
       "stem": "聽力第 20 題：請聆聽廣播街訪與問題，選出最適當的答案。",
-      "listen": "W: Hi, I'm Amy Lin from Teen Radio. Today's question is: Should junior high students wear school uniforms every day? M: I'm a ninth grader. Uniforms are a little boring, but they save me time in the morning. So I don't mind them. W: I'm a parent. I really like uniforms. My daughter doesn't need to buy lots of new clothes. M: I own a clothing store. To be honest, I'd rather see students wear what they like. Clothes show who you are. Question: Who is against school uniforms?",
+      "listen": "W: Hi, I'm Amy Lin from Teen Radio. Today's question is: Should junior high students wear school uniforms every day?\nM: I'm a ninth grader. Uniforms are a little boring, but they save me time in the morning. So I don't mind them.\nW: I'm a parent. I really like uniforms. My daughter doesn't need to buy lots of new clothes.\nM: I own a clothing store. To be honest, I'd rather see students wear what they like. Clothes show who you are.\nQuestion: Who is against school uniforms?",
       "options": [
         "The ninth grader.",
         "The parent.",
@@ -950,12 +950,12 @@
       "answer": 2,
       "topic": "聽力言談理解",
       "level": "難",
-      "explain": "四人街訪：九年級生雖然覺得無聊，但 I don't mind them（不介意）；家長很喜歡制服；服飾店老闆說 I'd rather see students wear what they like，寧願學生穿自己喜歡的，所以反對制服。"
+      "explain": "街訪訪問三人：九年級生雖然覺得無聊，但 I don't mind them（不介意）；家長很喜歡制服；服飾店老闆說 I'd rather see students wear what they like，寧願學生穿自己喜歡的，所以反對制服。"
     },
     {
       "part": "listening",
       "stem": "聽力第 21 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Did you finish the science report? M: Almost. I still need to add the photos. W: Our teacher wants it by Thursday, right? M: No, she changed it to Wednesday because Thursday is sports day. W: Oh no! I'd better start tonight. Question: When do they need to hand in the science report?",
+      "listen": "W: Did you finish the science report?\nM: Almost. I still need to add the photos.\nW: Our teacher wants it by Thursday, right?\nM: No, she changed it to Wednesday because Thursday is sports day.\nW: Oh no! I'd better start tonight.\nQuestion: When do they need to hand in the science report?",
       "options": [
         "On Wednesday.",
         "On Thursday.",

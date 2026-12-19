@@ -1015,7 +1015,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "Tom is wearing a raincoat and riding his bike in the rain.",
       "options": [
         "(圖) 男孩撐著雨傘走路",
@@ -1029,7 +1029,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "There are three apples and one banana on the table, but the basket next to them is empty.",
       "options": [
         "(圖) 桌上有三顆蘋果和一根香蕉，旁邊的籃子是空的",
@@ -1043,7 +1043,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "The library closes at five thirty on Saturdays.",
       "options": [
         "(圖) 圖書館告示：週日 17:30 閉館",
@@ -1170,7 +1170,7 @@
     {
       "part": "listening",
       "stem": "聽力第 12 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Excuse me, does this bus go to the train station? M: No, it doesn't. You need to take Bus 20. It stops across the street. W: Thanks a lot. Question: What will the woman probably do next?",
+      "listen": "W: Excuse me, does this bus go to the train station?\nM: No, it doesn't. You need to take Bus 20. It stops across the street.\nW: Thanks a lot.\nQuestion: What will the woman probably do next?",
       "options": [
         "Get on this bus.",
         "Walk to the train station.",
@@ -1184,7 +1184,7 @@
     {
       "part": "listening",
       "stem": "聽力第 13 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Mom, can I go to Leo's house to play video games? W: Have you finished your homework? M: Not yet, but I only have English left. W: Then finish it first. And be home by six for dinner. Question: What does the mother want the boy to do first?",
+      "listen": "M: Mom, can I go to Leo's house to play video games?\nW: Have you finished your homework?\nM: Not yet, but I only have English left.\nW: Then finish it first. And be home by six for dinner.\nQuestion: What does the mother want the boy to do first?",
       "options": [
         "Finish his English homework.",
         "Cook dinner.",
@@ -1198,7 +1198,7 @@
     {
       "part": "listening",
       "stem": "聽力第 14 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: How much are these socks? M: One pair is one hundred and twenty dollars, but if you buy three pairs, it's only three hundred. W: Great. I'll take three pairs. Question: How much will the woman pay?",
+      "listen": "W: How much are these socks?\nM: One pair is one hundred and twenty dollars, but if you buy three pairs, it's only three hundred.\nW: Great. I'll take three pairs.\nQuestion: How much will the woman pay?",
       "options": [
         "120 dollars.",
         "360 dollars.",
@@ -1212,7 +1212,7 @@
     {
       "part": "listening",
       "stem": "聽力第 15 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Did you watch the baseball game last night? W: I wanted to, but my brother was watching a cooking show on TV. So I just checked the score on my phone. M: Taiwan won five to three! Question: How did the woman learn about the game?",
+      "listen": "M: Did you watch the baseball game last night?\nW: I wanted to, but my brother was watching a cooking show on TV. So I just checked the score on my phone.\nM: Taiwan won five to three!\nQuestion: How did the woman learn about the game?",
       "options": [
         "She watched it on TV.",
         "She looked at her phone.",
@@ -1221,12 +1221,12 @@
       "answer": 1,
       "topic": "聽力言談理解",
       "level": "中",
-      "explain": "電視被弟弟拿去看料理節目，她 checked the score on my phone。but 之後是關鍵。"
+      "explain": "電視被弟弟拿去看料理節目，她說 I just checked the score on my phone。but 之後是關鍵。"
     },
     {
       "part": "listening",
       "stem": "聽力第 16 題：請聆聽廣播與問題，選出最適當的答案。",
-      "listen": "W: Good morning, passengers. Because of the heavy rain, the ten fifteen train to Taitung will leave thirty minutes late. We are sorry for the trouble. Question: When will the train to Taitung leave?",
+      "listen": "W: Good morning, passengers. Because of the heavy rain, the ten fifteen train to Taitung will leave thirty minutes late. We are sorry for the trouble.\nQuestion: When will the train to Taitung leave?",
       "options": [
         "At 10:15.",
         "At 10:30.",
@@ -1240,7 +1240,7 @@
     {
       "part": "listening",
       "stem": "聽力第 17 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: You look tired, Ken. M: I stayed up until two last night. W: Were you studying for the test? M: No, I was watching videos about space. I just couldn't stop. W: Well, the test is today, you know. Question: Why is Ken tired?",
+      "listen": "W: You look tired, Ken.\nM: I stayed up until two last night.\nW: Were you studying for the test?\nM: No, I was watching videos about space. I just couldn't stop.\nW: Well, the test is today, you know.\nQuestion: Why is Ken tired?",
       "options": [
         "He studied for the test all night.",
         "He watched videos late at night.",
@@ -1254,7 +1254,7 @@
     {
       "part": "listening",
       "stem": "聽力第 18 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Hello, this is Happy Pizza. W: Hi, I'd like to order a large seafood pizza. M: Sorry, we've run out of seafood today. How about chicken? W: Hmm, my son doesn't eat chicken. I'll have a large cheese pizza, then. Question: What will the woman get?",
+      "listen": "M: Hello, this is Happy Pizza.\nW: Hi, I'd like to order a large seafood pizza.\nM: Sorry, we've run out of seafood today. How about chicken?\nW: Hmm, my son doesn't eat chicken. I'll have a large cheese pizza, then.\nQuestion: What will the woman get?",
       "options": [
         "A cheese pizza.",
         "A seafood pizza.",
@@ -1268,7 +1268,7 @@
     {
       "part": "listening",
       "stem": "聽力第 19 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Dad, I want to adopt a dog from the animal shelter. M: A dog needs a lot of care. Who will walk it every day? W: I will! Every morning before school. M: OK, let's try it for a month. If you can really do it, we'll talk again. Question: What does the father mean?",
+      "listen": "W: Dad, I want to adopt a dog from the animal shelter.\nM: A dog needs a lot of care. Who will walk it every day?\nW: I will! Every morning before school.\nM: OK, let's try it for a month. If you can really do it, we'll talk again.\nQuestion: What does the father mean?",
       "options": [
         "He wants to see if the girl can keep her promise.",
         "He will walk the dog himself.",
@@ -1282,7 +1282,7 @@
     {
       "part": "listening",
       "stem": "聽力第 20 題：請聆聽廣播節目與問題，選出最適當的答案。",
-      "listen": "M: Welcome to Science Minute. Did you know that an octopus has three hearts? Two of them send blood to the gills, and one sends blood to the rest of the body. Interestingly, when an octopus swims, that third heart stops beating. That's why octopuses prefer crawling to swimming. Swimming makes them tired very quickly. Question: Why do octopuses prefer crawling?",
+      "listen": "M: Welcome to Science Minute. Did you know that an octopus has three hearts? Two of them send blood to the gills, and one sends blood to the rest of the body. Interestingly, when an octopus swims, that third heart stops beating. That's why octopuses prefer crawling to swimming. Swimming makes them tired very quickly.\nQuestion: Why do octopuses prefer crawling?",
       "options": [
         "They can't see well in the water.",
         "They don't have enough hearts.",
@@ -1296,7 +1296,7 @@
     {
       "part": "listening",
       "stem": "聽力第 21 題：請聆聽新聞街訪與問題，選出最適當的答案。",
-      "listen": "W: This is Lisa Wang reporting from Taipei. Today we're asking people: Should schools start at nine o'clock instead of eight? M: I'm a high school student. I'd love that! I could get more sleep and feel better in class. W: I'm a mother of two. I'm not sure about it. I have to be at work at eight, so who will take my kids to school? M: I'm a teacher. Starting later is fine with me, but then school would end later, too, and students would have less time for after-school clubs. Question: Who completely agrees with the idea?",
+      "listen": "W: This is Lisa Wang reporting from Taipei. Today we're asking people: Should schools start at nine o'clock instead of eight?\nM: I'm a high school student. I'd love that! I could get more sleep and feel better in class.\nW: I'm a mother of two. I'm not sure about it. I have to be at work at eight, so who will take my kids to school?\nM: I'm a teacher. Starting later is fine with me, but then school would end later, too, and students would have less time for after-school clubs.\nQuestion: Who completely agrees with the idea?",
       "options": [
         "The mother.",
         "The student.",
@@ -1305,7 +1305,7 @@
       "answer": 1,
       "topic": "聽力言談理解",
       "level": "難",
-      "explain": "四人街訪：只有學生完全贊成（I'd love that）。媽媽擔心沒人送小孩上學；老師說 fine 但接著用 but 提出缺點，不是完全贊成。"
+      "explain": "街訪訪問三人：只有學生完全贊成（I'd love that）。媽媽擔心沒人送小孩上學；老師說 fine 但接著用 but 提出缺點，不是完全贊成。"
     }
   ]
 };

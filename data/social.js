@@ -542,7 +542,7 @@
     },
     {
       "stem": "下圖為某山區的等高線圖（單位：公尺）。關於圖中甲、乙兩處的敘述，何者正確？",
-      "fig": "<svg viewBox='0 0 300 180' width='300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor'><ellipse cx='160' cy='90' rx='130' ry='75' stroke-width='1.5'/><ellipse cx='193' cy='90' rx='85' ry='50' stroke-width='1.5'/><ellipse cx='221' cy='90' rx='45' ry='28' stroke-width='1.5'/><g fill='currentColor' stroke='none' font-size='10'><text x='60' y='40'>100</text><text x='120' y='60'>200</text><text x='190' y='78'>300</text><polygon points='236,96 242,86 248,96'/><text x='232' y='108'>325</text><text x='66' y='95' font-size='13'>甲</text><text x='282' y='28' font-size='13'>乙</text></g><line x1='286' y1='32' x2='272' y2='88' stroke-width='1'/></svg>",
+      "fig": "<svg viewBox='0 0 300 180' width='300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor'><ellipse cx='160' cy='90' rx='130' ry='75' stroke-width='1.5'/><ellipse cx='193' cy='90' rx='85' ry='50' stroke-width='1.5'/><ellipse cx='221' cy='90' rx='45' ry='28' stroke-width='1.5'/><g fill='currentColor' stroke='none' font-size='10'><text x='85' y='43'>100</text><text x='142' y='64'>200</text><text x='192' y='83'>300</text><polygon points='236,96 242,86 248,96'/><text x='232' y='108'>325</text><text x='66' y='95' font-size='13'>甲</text><text x='282' y='28' font-size='13'>乙</text></g><line x1='286' y1='32' x2='272' y2='88' stroke-width='1'/></svg>",
       "options": [
         "甲處等高線較疏，坡度較陡",
         "甲、乙兩處都介於兩條等高線之間，所以坡度相同",
@@ -690,12 +690,12 @@
       "explain": "19 世紀末帝國主義時期，歐洲列強在會議中直接於地圖上瓜分非洲，常以經緯線或直線劃界，未考慮當地民族分布，導致獨立後族群衝突頻繁。直線國界正是因為沒有依照自然界線或民族分布。"
     },
     {
-      "stem": "小林收到國稅局的補稅處分，他認為處分不合理，依下圖流程已提出訴願，但仍遭駁回。若他想繼續爭取權益，圖中「？」應填入哪一項？",
+      "stem": "小林經營的餐館收到衛生局的罰鍰處分，他認為處分不合理，依下圖流程已提出訴願，但仍遭駁回。若他想繼續爭取權益，圖中「？」應填入哪一項？",
       "fig": "<svg viewBox='0 0 300 60' width='300' xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor'><rect x='4' y='15' width='76' height='30' rx='4' stroke-width='1.5'/><rect x='112' y='15' width='76' height='30' rx='4' stroke-width='1.5'/><rect x='220' y='15' width='76' height='30' rx='4' stroke-width='1.5'/><line x1='80' y1='30' x2='108' y2='30' stroke-width='1.5'/><polyline points='102,25 108,30 102,35' stroke-width='1.5'/><line x1='188' y1='30' x2='216' y2='30' stroke-width='1.5'/><polyline points='210,25 216,30 210,35' stroke-width='1.5'/><g fill='currentColor' stroke='none' font-size='11' text-anchor='middle'><text x='42' y='34'>行政處分</text><text x='150' y='34'>訴願</text><text x='258' y='35' font-size='14'>？</text></g></svg>",
       "options": [
         "向地方法院民事庭提起民事訴訟",
         "向行政法院提起行政訴訟",
-        "請檢察官對國稅局提起公訴",
+        "請檢察官對衛生局提起公訴",
         "向監察院申請撤銷處分"
       ],
       "answer": 1,

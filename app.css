@@ -423,3 +423,19 @@ body[data-s] #app button:not(.ghost):not(.opt):not([data-jump]),body[data-s] #ap
 .flaglist{padding-left:1.4em;display:grid;gap:10px;max-width:760px}
 .flaglist li span{display:block}
 @media(max-width:600px){.flag{margin-left:0}}
+
+/* 作答結果的顏色固定：對＝綠、錯＝紅，不跟著科目色變 */
+:root{--bad:light-dark(#c62840,#ff7d90);--badbg:light-dark(#fde3e8,#43202a);--okfill:light-dark(#1f7a4a,#6fd69a)}
+.opt.right.sel .bub{background:var(--okfill);border-color:var(--okfill);color:light-dark(#fff,#14161a)}
+.opt.wrong{background:var(--badbg)}
+.opt.wrong .bub,.opt.wrong.sel .bub{background:var(--bad);border-color:var(--bad);color:light-dark(#fff,#14161a)}
+body[data-s] #app .sheetgrid button.bad{background:var(--bad);border-color:var(--bad);color:light-dark(#fff,#14161a)}
+/* 線段記號：字母上方一條橫線 */
+.seg{display:inline-block;line-height:1.05;border-top:1.5px solid currentColor;padding-top:1px;margin:0 1px}
+
+/* 英語科先用英文字型，彎引號才不會變成全形大空格 */
+body[data-s=english] #app,.wq[data-s=english],[data-s=english] .wq{font-family:"Helvetica Neue",Arial,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+
+.cong{font-family:"Times New Roman","STIX Two Math",serif;font-size:1.35em;line-height:1;margin:0 .1em}
+
+@media print{.paper .passage{break-after:avoid}.paper h2,.paper h3{break-after:avoid}}

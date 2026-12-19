@@ -235,8 +235,8 @@
       "explain": "憲法增修條文規定行政院院長由總統任命，不需立法院同意（原憲法須經立法院同意，已修改）。司法院、考試院、監察院的院長才是由總統提名、經立法院同意任命。"
     },
     {
-      "stem": "小宇拿到一張學校平面圖（如下圖）。他從校門出發，要前往圖書館，圖書館位於校門的哪一個方位？",
-      "fig": "<svg viewBox='0 0 300 160' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><rect x='2' y='2' width='296' height='156' fill='none' stroke-width='1'/><g stroke-width='1.5'><line x1='272' y1='48' x2='272' y2='16'/><polyline points='266,24 272,14 278,24' fill='none'/></g><text x='272' y='60' font-size='11' text-anchor='middle' stroke='none'>北</text><g fill='none' stroke-width='1'><rect x='120' y='65' width='50' height='24'/><rect x='35' y='20' width='60' height='26'/><rect x='195' y='18' width='50' height='26'/><rect x='35' y='112' width='60' height='26'/><rect x='200' y='112' width='60' height='26'/></g><g stroke='none' font-size='11' text-anchor='middle'><text x='145' y='81'>校門</text><text x='65' y='37'>操場</text><text x='220' y='35'>體育館</text><text x='65' y='129'>餐廳</text><text x='230' y='129'>圖書館</text></g></svg>",
+      "stem": "小宇拿到一張學校平面圖（如下圖）。他從中庭出發，要前往圖書館，圖書館位於中庭的哪一個方位？",
+      "fig": "<svg viewBox='0 0 300 160' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><rect x='2' y='2' width='296' height='156' fill='none' stroke-width='1'/><g stroke-width='1.5'><line x1='272' y1='48' x2='272' y2='16'/><polyline points='266,24 272,14 278,24' fill='none'/></g><text x='272' y='60' font-size='11' text-anchor='middle' stroke='none'>北</text><g fill='none' stroke-width='1'><rect x='120' y='65' width='50' height='24'/><rect x='35' y='20' width='60' height='26'/><rect x='195' y='18' width='50' height='26'/><rect x='35' y='112' width='60' height='26'/><rect x='200' y='112' width='60' height='26'/></g><g stroke='none' font-size='11' text-anchor='middle'><text x='145' y='81'>中庭</text><text x='65' y='37'>操場</text><text x='220' y='35'>體育館</text><text x='65' y='129'>餐廳</text><text x='230' y='129'>圖書館</text></g></svg>",
       "options": [
         "東南方",
         "東北方",
@@ -246,7 +246,7 @@
       "answer": 0,
       "topic": "地理技能與圖表",
       "level": "易",
-      "explain": "圖中指北箭頭朝上，所以上北、下南、右東、左西。圖書館在校門的右下方，即東南方。"
+      "explain": "圖中指北箭頭朝上，所以上北、下南、右東、左西。圖書館在中庭的右下方，即東南方。"
     },
     {
       "stem": "15 世紀初，中國派出規模龐大的船隊七次遠航，最遠抵達非洲東岸，沿途宣揚國威並進行朝貢貿易，比歐洲的大航海時代還早數十年。這件事發生在哪一個朝代？",
@@ -263,7 +263,7 @@
     },
     {
       "stem": "1980 年，政府在新竹設立我國第一個科學工業園區，吸引半導體、電腦等高科技產業進駐。下表為新竹園區周邊的區位條件，政府選址最主要的考量為何？",
-      "fig": "<table><tr><th>周邊條件</th><th>內容</th></tr><tr><td>學術機構</td><td>鄰近清華大學、陽明交通大學</td></tr><tr><td>研究機構</td><td>工業技術研究院</td></tr><tr><td>交通</td><td>鄰近中山高速公路</td></tr></table>",
+      "fig": "<table><tr><th>周邊條件</th><th>內容</th></tr><tr><td>學術機構</td><td>鄰近清華大學、交通大學（今陽明交通大學）</td></tr><tr><td>研究機構</td><td>工業技術研究院</td></tr><tr><td>交通</td><td>鄰近中山高速公路</td></tr></table>",
       "options": [
         "接近礦產等原料產地",
         "接近大學與研究機構，便於取得人才與技術",
@@ -578,7 +578,7 @@
     },
     {
       "stem": "下圖為人口轉型的示意圖。某國近年出生率與死亡率都很低，人口自然增加率接近零，甚至出現負成長。這個國家最可能處於圖中哪一個階段？",
-      "fig": "<svg viewBox='0 0 300 185' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><line x1='40' y1='160' x2='295' y2='160' stroke-width='1.5'/><line x1='40' y1='20' x2='40' y2='160' stroke-width='1'/><g stroke-width='0.8' stroke-dasharray='3 3'><line x1='105' y1='20' x2='105' y2='160'/><line x1='170' y1='20' x2='170' y2='160'/><line x1='235' y1='20' x2='235' y2='160'/></g><polyline points='40,40 105,40 125,48 150,90 170,115 200,122 235,124 295,128' fill='none' stroke-width='2'/><polyline points='40,44 55,52 70,38 85,50 105,46 125,80 150,105 170,112 200,120 235,125 295,124' fill='none' stroke-width='2' stroke-dasharray='6 3'/><g stroke='none' font-size='13' text-anchor='middle'><text x='72' y='16'>甲</text><text x='137' y='16'>乙</text><text x='202' y='16'>丙</text><text x='265' y='16'>丁</text></g><g stroke='none' font-size='9'><text x='4' y='30'>(‰)</text><text x='252' y='174'>時間→</text></g><g font-size='10'><line x1='50' y1='176' x2='72' y2='176' stroke-width='2'/><text x='76' y='180' stroke='none'>出生率</text><line x1='130' y1='176' x2='152' y2='176' stroke-width='2' stroke-dasharray='6 3'/><text x='156' y='180' stroke='none'>死亡率</text></g></svg>",
+      "fig": "<svg viewBox='0 0 300 185' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><line x1='40' y1='160' x2='295' y2='160' stroke-width='1.5'/><line x1='40' y1='20' x2='40' y2='160' stroke-width='1'/><g stroke-width='0.8' stroke-dasharray='3 3'><line x1='105' y1='20' x2='105' y2='160'/><line x1='170' y1='20' x2='170' y2='160'/><line x1='235' y1='20' x2='235' y2='160'/></g><polyline points='40,40 105,40 140,41 170,46 190,68 212,98 235,117 265,125 295,128' fill='none' stroke-width='2'/><polyline points='40,44 55,52 70,38 85,50 105,46 125,76 148,99 170,110 200,117 235,121 265,121 295,120' fill='none' stroke-width='2' stroke-dasharray='6 3'/><g stroke='none' font-size='13' text-anchor='middle'><text x='72' y='16'>甲</text><text x='137' y='16'>乙</text><text x='202' y='16'>丙</text><text x='265' y='16'>丁</text></g><g stroke='none' font-size='9'><text x='4' y='30'>(‰)</text><text x='252' y='174'>時間→</text></g><g font-size='10'><line x1='50' y1='176' x2='72' y2='176' stroke-width='2'/><text x='76' y='180' stroke='none'>出生率</text><line x1='130' y1='176' x2='152' y2='176' stroke-width='2' stroke-dasharray='6 3'/><text x='156' y='180' stroke='none'>死亡率</text></g></svg>",
       "options": [
         "甲",
         "乙",
@@ -591,7 +591,7 @@
       "explain": "丁階段出生率與死亡率都低，兩線幾乎重疊，自然增加率接近零（甚至死亡率略高於出生率），符合題意。甲是高出生、高死亡；乙是死亡率快速下降、人口快速增加；丙是出生率開始下降。"
     },
     {
-      "stem": "依勞動部公告，2027 年起每小時最低工資為 205 元。國三畢業的小安今年暑假打算打工，下表為四家店提供的時薪。哪些店家的時薪符合最低工資規定？",
+      "stem": "依勞動部公告，2027 年起每小時最低工資為 205 元。國三畢業的小安打算在 2027 年暑假打工，下表為四家店提供的時薪。哪些店家的時薪符合最低工資規定？",
       "fig": "<table><tr><th>店家</th><th>時薪</th></tr><tr><td>甲</td><td>200 元</td></tr><tr><td>乙</td><td>210 元</td></tr><tr><td>丙</td><td>205 元</td></tr><tr><td>丁</td><td>195 元</td></tr></table>",
       "options": [
         "甲乙",
@@ -662,7 +662,7 @@
     },
     {
       "passage": "p2",
-      "stem": "文中提到 17 世紀「最早在淡水築城、不久被驅逐」的歐洲國家是：",
+      "stem": "文中提到 17 世紀在淡水築城，「不久被另一個歐洲國家驅逐」的是哪一個國家？",
       "options": [
         "荷蘭",
         "葡萄牙",

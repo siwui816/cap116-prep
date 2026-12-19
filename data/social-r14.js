@@ -287,7 +287,7 @@
     },
     {
       "stem": "某次立法委員選舉，各政黨在全國不分區政黨票的得票率如下表。依我國規定，哪些政黨能依得票比例分配全國不分區立委席次？",
-      "fig": "<table><tr><th>政黨</th><th>政黨票得票率</th></tr><tr><td>甲黨</td><td>40%</td></tr><tr><td>乙黨</td><td>35%</td></tr><tr><td>丙黨</td><td>6%</td></tr><tr><td>丁黨</td><td>4.5%</td></tr><tr><td>其他政黨合計</td><td>14.5%</td></tr></table><p>（示意資料）</p>",
+      "fig": "<table><tr><th>政黨</th><th>政黨票得票率</th></tr><tr><td>甲黨</td><td>40%</td></tr><tr><td>乙黨</td><td>35%</td></tr><tr><td>丙黨</td><td>6%</td></tr><tr><td>丁黨</td><td>4.5%</td></tr><tr><td>其他政黨合計（各黨都不到 3%）</td><td>14.5%</td></tr></table><p>（示意資料）</p>",
       "options": [
         "只有甲、乙",
         "甲、乙、丙",
@@ -423,7 +423,7 @@
     },
     {
       "stem": "下圖為某條登山路線的地形剖面圖。沿線甲→乙→丙→丁→戊四段中，哪一段的坡度最陡？",
-      "fig": "<svg viewBox='0 0 300 180' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><line x1='40' y1='150' x2='285' y2='150' stroke-width='1'/><line x1='40' y1='12' x2='40' y2='150' stroke-width='1'/><g stroke='none' font-size='9'><text x='36' y='153' text-anchor='end'>0</text><text x='36' y='109' text-anchor='end'>400</text><text x='36' y='65' text-anchor='end'>800</text><text x='36' y='21' text-anchor='end'>1200</text><text x='6' y='9'>海拔(m)</text><text x='40' y='164' text-anchor='middle'>0</text><text x='100' y='164' text-anchor='middle'>2</text><text x='160' y='164' text-anchor='middle'>4</text><text x='220' y='164' text-anchor='middle'>6</text><text x='280' y='164' text-anchor='middle'>8</text><text x='160' y='177' text-anchor='middle'>水平距離(km)</text></g><polyline fill='none' stroke-width='2' points='40,128 100,106 160,95 190,29 280,51'/><g stroke='none'><circle cx='40' cy='128' r='3'/><circle cx='100' cy='106' r='3'/><circle cx='160' cy='95' r='3'/><circle cx='190' cy='29' r='3'/><circle cx='280' cy='51' r='3'/></g><g stroke='none' font-size='12'><text x='46' y='122'>甲</text><text x='98' y='98'>乙</text><text x='158' y='112'>丙</text><text x='196' y='26'>丁</text><text x='266' y='44'>戊</text></g></svg>",
+      "fig": "<svg viewBox='0 0 300 180' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><line x1='40' y1='150' x2='285' y2='150' stroke-width='1'/><line x1='40' y1='12' x2='40' y2='150' stroke-width='1'/><g stroke='none' font-size='9'><text x='36' y='153' text-anchor='end'>0</text><text x='36' y='109' text-anchor='end'>400</text><text x='36' y='65' text-anchor='end'>800</text><text x='36' y='21' text-anchor='end'>1200</text><text x='6' y='9'>海拔(m)</text><text x='40' y='164' text-anchor='middle'>0</text><text x='100' y='164' text-anchor='middle'>2</text><text x='160' y='164' text-anchor='middle'>4</text><text x='220' y='164' text-anchor='middle'>6</text><text x='280' y='164' text-anchor='middle'>8</text><text x='160' y='177' text-anchor='middle'>水平距離(km)</text></g><polyline fill='none' stroke-width='2' points='40,128 100,106 160,95 190,29 280,51'/><g stroke='none'><circle cx='40' cy='128' r='3'/><circle cx='100' cy='106' r='3'/><circle cx='160' cy='95' r='3'/><circle cx='190' cy='29' r='3'/><circle cx='280' cy='51' r='3'/></g><g stroke='none' font-size='12'><text x='44' y='113'>甲</text><text x='98' y='98'>乙</text><text x='158' y='112'>丙</text><text x='196' y='26'>丁</text><text x='266' y='44'>戊</text></g></svg>",
       "options": [
         "甲→乙",
         "乙→丙",
@@ -555,7 +555,7 @@
       "answer": 2,
       "topic": "地理技能與圖表",
       "level": "中",
-      "explain": "人口密度＝人口÷面積。甲約 1136 人／平方公里，乙約 1951，丙約 4327，丁約 43。丙人口最少之一，但面積很小，所以密度最高；人口最多的乙不一定最密。"
+      "explain": "人口密度＝人口÷面積。甲約 1136 人／平方公里，乙約 1951，丙約 4327，丁約 43。丙的人口雖然不多，但面積很小，所以密度最高；人口最多的乙不一定最密。"
     },
     {
       "stem": "下圖為某國 2006 年與 2019 年男女每日平均做家務的時數（示意資料）。根據圖中資料，下列敘述何者最適當？",
@@ -723,7 +723,7 @@
     },
     {
       "stem": "小明想租屋，條件是「距離捷運站 500 公尺以內」且「不在淹水潛勢區內」。他用地理資訊系統把相關圖層疊合，得到下圖。圖中哪一間房子符合他的條件？",
-      "fig": "<svg viewBox='0 0 300 185' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><rect x='5' y='5' width='290' height='175' fill='none' stroke-width='1'/><polygon points='20,105 150,115 170,175 20,175' fill-opacity='0.2' stroke='none'/><circle cx='150' cy='90' r='60' fill='none' stroke-width='1.5' stroke-dasharray='5 3'/><rect x='144' y='84' width='12' height='12' fill='none' stroke-width='2'/><g stroke='none'><circle cx='180' cy='60' r='4'/><circle cx='120' cy='125' r='4'/><circle cx='250' cy='40' r='4'/><circle cx='60' cy='150' r='4'/></g><g stroke='none' font-size='12'><text x='186' y='58'>甲</text><text x='126' y='140'>乙</text><text x='256' y='38'>丙</text><text x='66' y='148'>丁</text></g><g stroke='none' font-size='9'><text x='162' y='104'>捷運站</text><rect x='12' y='12' width='12' height='8' fill-opacity='0.2'/><text x='28' y='20'>淹水潛勢區</text><line x1='12' y1='32' x2='24' y2='32' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 2'/><text x='28' y='35'>500 公尺範圍</text></g></svg>",
+      "fig": "<svg viewBox='0 0 300 185' width='300' xmlns='http://www.w3.org/2000/svg' fill='currentColor' stroke='currentColor'><rect x='5' y='5' width='290' height='175' fill='none' stroke-width='1'/><polygon points='20,105 150,115 170,175 20,175' fill-opacity='0.2' stroke='none'/><circle cx='150' cy='90' r='60' fill='none' stroke-width='1.5' stroke-dasharray='5 3'/><rect x='144' y='84' width='12' height='12' fill='none' stroke-width='2'/><g stroke='none'><circle cx='180' cy='60' r='4'/><circle cx='120' cy='125' r='4'/><circle cx='250' cy='40' r='4'/><circle cx='60' cy='150' r='4'/></g><g stroke='none' font-size='12'><text x='162' y='56'>甲</text><text x='126' y='140'>乙</text><text x='256' y='38'>丙</text><text x='66' y='148'>丁</text></g><g stroke='none' font-size='9'><text x='162' y='104'>捷運站</text><rect x='12' y='12' width='12' height='8' fill-opacity='0.2'/><text x='28' y='20'>淹水潛勢區</text><line x1='12' y1='32' x2='24' y2='32' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 2'/><text x='28' y='35'>500 公尺範圍</text></g></svg>",
       "options": [
         "甲",
         "乙",

@@ -50,7 +50,7 @@
       "explain": "3x − 6 ＝ x ＋ 8，移項得 2x ＝ 14，x ＝ 7。(B) 5 是把 3(x − 2) 展開成 3x − 2 的錯誤：3x − 2 ＝ x ＋ 8 → x ＝ 5。"
     },
     {
-      "stem": "小晴調製奶茶，紅茶與牛奶的體積比是 3 : 4，牛奶與糖漿的體積比是 6 : 5。紅茶與糖漿的體積比為何？",
+      "stem": "小晴調製奶茶，紅茶與牛奶的體積比是 <span style='white-space:nowrap'>3 : 4</span>，牛奶與糖漿的體積比是 <span style='white-space:nowrap'>6 : 5</span>。紅茶與糖漿的體積比為何？",
       "options": [
         "9 : 10",
         "9 : 8",
@@ -89,7 +89,7 @@
       "explain": "平方差公式：a<sup>2</sup> − b<sup>2</sup> ＝ (a ＋ b)(a − b)。201<sup>2</sup> − 199<sup>2</sup> ＝ (201 ＋ 199)(201 − 199) ＝ 400 × 2 ＝ 800。(D) 4 是誤以為等於 (201 − 199)<sup>2</sup>。"
     },
     {
-      "stem": "班上把一桶固定總量的運動飲料平均倒入 x 杯，每杯的量為 y 公升，則 y 與 x 成反比。已知倒成 4 杯時每杯 6 公升，若改倒成 8 杯，每杯是多少公升？",
+      "stem": "學校把固定總量的運動飲料平均裝入 x 個水桶，每桶的量為 y 公升，則 y 與 x 成反比。已知裝成 4 桶時每桶 6 公升，若改裝成 8 桶，每桶是多少公升？",
       "options": [
         "12",
         "48",
@@ -116,8 +116,8 @@
       "explain": "20 筆資料由小到大排，中位數是第 10、11 筆的平均。累積人數：22 號到第 2 人、23 號到第 8 人、24 號到第 12 人，所以第 10、11 筆都是 24，中位數 ＝ 24 號。(A) 25 號是眾數（人數最多），不是中位數。"
     },
     {
-      "stem": "如圖，直線 L<sub>1</sub> ∥ L<sub>2</sub>，一條直線與 L<sub>1</sub>、L<sub>2</sub> 相交。圖中標示的兩個角分別是 (2x ＋ 15)° 與 (3x − 10)°，則 (2x ＋ 15)° 的角是多少度？",
-      "fig": "<svg viewBox=\"0 0 240 170\" width=\"240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"50\" x2=\"210\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"120\" x2=\"210\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"158.7\" y1=\"150\" x2=\"148.3\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"214\" y=\"54\" font-size=\"12\" fill=\"currentColor\">L₁</text><text x=\"214\" y=\"124\" font-size=\"12\" fill=\"currentColor\">L₂</text><path d=\"M 164 50 A 14 14 0 0 1 151.2 63.9\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M 170.1 120 A 14 14 0 0 0 154.9 106.1\" stroke=\"currentColor\" fill=\"none\"/><text x=\"166\" y=\"72\" font-size=\"11\" fill=\"currentColor\">(2x＋15)°</text><text x=\"168\" y=\"112\" font-size=\"11\" fill=\"currentColor\">(3x−10)°</text></svg>",
+      "stem": "如圖，直線 L<sub>1</sub> ∥ L<sub>2</sub>，一條直線與 L<sub>1</sub>、L<sub>2</sub> 相交。圖中標示的兩個角分別是 <span style='white-space:nowrap'>(2x ＋ 15)°</span> 與 <span style='white-space:nowrap'>(3x − 10)°</span>，則 <span style='white-space:nowrap'>(2x ＋ 15)°</span> 的角是多少度？",
+      "fig": "<svg viewBox=\"0 0 240 170\" width=\"240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"50\" x2=\"210\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"120\" x2=\"210\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"158.7\" y1=\"150\" x2=\"148.3\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"214\" y=\"54\" font-size=\"12\" fill=\"currentColor\">L₁</text><text x=\"214\" y=\"124\" font-size=\"12\" fill=\"currentColor\">L₂</text><path d=\"M 164 50 A 14 14 0 0 1 151.2 63.9\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M 170.1 120 A 14 14 0 0 0 154.9 106.1\" stroke=\"currentColor\" fill=\"none\"/><text x=\"166\" y=\"72\" font-size=\"11\" fill=\"currentColor\">(2x＋15)°</text><text x=\"175\" y=\"112\" font-size=\"11\" fill=\"currentColor\">(3x−10)°</text></svg>",
       "options": [
         "35°",
         "95°",
@@ -169,8 +169,8 @@
       "explain": "公比 r ＝ 6 ÷ 2 ＝ 3，第 n 項 ＝ 2 × 3<sup>n−1</sup>，第 6 項 ＝ 2 × 3<sup>5</sup> ＝ 2 × 243 ＝ 486。(A) 162 是第 5 項（少乘一次）；(D) 22 是誤當成公差 4 的等差數列。"
     },
     {
-      "stem": "如圖，△ABC 中，D、E 分別在 <u>AB</u>、<u>AC</u> 上，且 <u>DE</u> ∥ <u>BC</u>。若 <u>AD</u> ＝ 4、<u>DB</u> ＝ 6、<u>DE</u> ＝ 6，則 <u>BC</u> 的長度為何？",
-      "fig": "<svg viewBox=\"0 0 250 200\" width=\"250\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"120,20 30,180 220,180\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"84\" y1=\"84\" x2=\"160\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"115\" y=\"15\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"16\" y=\"192\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"224\" y=\"192\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"70\" y=\"86\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"164\" y=\"86\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"92\" y=\"52\" font-size=\"11\" fill=\"currentColor\">4</text><text x=\"46\" y=\"136\" font-size=\"11\" fill=\"currentColor\">6</text><text x=\"118\" y=\"80\" font-size=\"11\" fill=\"currentColor\">6</text></svg>",
+      "stem": "如圖，△ABC 中，D、E 分別在 <span class='seg'>AB</span>、<span class='seg'>AC</span> 上，且 <span class='seg'>DE</span> ∥ <span class='seg'>BC</span>。若 <span class='seg'>AD</span> ＝ 4、<span class='seg'>DB</span> ＝ 6、<span class='seg'>DE</span> ＝ 6，則 <span class='seg'>BC</span> 的長度為何？",
+      "fig": "<svg viewBox=\"0 0 260 160\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"100,22 25,140.2 235,140.2\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"69.3\" x2=\"154\" y2=\"69.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"96\" y=\"16\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"11\" y=\"152\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"239\" y=\"152\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"55\" y=\"71\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"159\" y=\"71\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"74\" y=\"44\" font-size=\"11\" fill=\"currentColor\">4</text><text x=\"36\" y=\"104\" font-size=\"11\" fill=\"currentColor\">6</text><text x=\"108\" y=\"64\" font-size=\"11\" fill=\"currentColor\">6</text></svg>",
       "options": [
         "9",
         "15",
@@ -180,7 +180,7 @@
       "answer": 1,
       "topic": "幾何",
       "level": "中",
-      "explain": "DE ∥ BC，所以 △ADE ∼ △ABC（AA 相似），AD : AB ＝ DE : BC。AB ＝ 4 ＋ 6 ＝ 10，4 : 10 ＝ 6 : BC，BC ＝ 15。(A) 9 是誤用 AD : DB ＝ DE : BC（4 : 6 ＝ 6 : 9），對應邊要用 AB 而不是 DB。"
+      "explain": "<span class='seg'>DE</span> ∥ <span class='seg'>BC</span>，所以 △ADE ∼ △ABC（AA 相似），<span class='seg'>AD</span> : <span class='seg'>AB</span> ＝ <span class='seg'>DE</span> : <span class='seg'>BC</span>。<span class='seg'>AB</span> ＝ 4 ＋ 6 ＝ 10，4 : 10 ＝ 6 : <span class='seg'>BC</span>，<span class='seg'>BC</span> ＝ 15。(A) 9 是誤用 <span class='seg'>AD</span> : <span class='seg'>DB</span> ＝ <span class='seg'>DE</span> : <span class='seg'>BC</span>（4 : 6 ＝ 6 : 9），對應邊要用 <span class='seg'>AB</span> 而不是 <span class='seg'>DB</span>。"
     },
     {
       "stem": "桌上有 3 張卡片，分別寫著 1、2、3。小宇從中依序抽出 2 張（不放回），第一張當十位數字、第二張當個位數字，組成一個二位數。這個二位數是偶數的機率為何？",
@@ -196,7 +196,7 @@
       "explain": "所有可能：12、13、21、23、31、32，共 6 種且機會相同。偶數（個位是 2）：12、32，共 2 種。機率 ＝ 2/6 ＝ 1/3。(A) 1/2 是以為「奇偶各半」，但卡片只有一張偶數。"
     },
     {
-      "stem": "△ABC 中，<u>AB</u> ＝ <u>AC</u>，∠A ＝ 40°。若 <u>BD</u> 平分 ∠ABC，且與 <u>AC</u> 交於 D 點，則 ∠BDC 的度數為何？",
+      "stem": "△ABC 中，<span class='seg'>AB</span> ＝ <span class='seg'>AC</span>，∠A ＝ 40°。若 <span class='seg'>BD</span> 平分 ∠ABC，且與 <span class='seg'>AC</span> 交於 D 點，則 ∠BDC 的度數為何？",
       "options": [
         "75°",
         "70°",
@@ -206,7 +206,7 @@
       "answer": 0,
       "topic": "幾何",
       "level": "中",
-      "explain": "等腰三角形兩底角相等：∠ABC ＝ ∠C ＝ (180° − 40°) ÷ 2 ＝ 70°。BD 平分 ∠ABC，∠ABD ＝ 35°。∠BDC 是 △ABD 的外角，∠BDC ＝ ∠A ＋ ∠ABD ＝ 40° ＋ 35° ＝ 75°。(C) 105° 是 ∠ADB（與 ∠BDC 互補）。"
+      "explain": "等腰三角形兩底角相等：∠ABC ＝ ∠C ＝ (180° − 40°) ÷ 2 ＝ 70°。<span class='seg'>BD</span> 平分 ∠ABC，∠ABD ＝ 35°。∠BDC 是 △ABD 的外角，∠BDC ＝ ∠A ＋ ∠ABD ＝ 40° ＋ 35° ＝ 75°。(C) 105° 是 ∠ADB（與 ∠BDC 互補）。"
     },
     {
       "stem": "若二次函數 y ＝ 2x<sup>2</sup> − 8x ＋ k 的最小值為 3，則 k 的值為何？",
@@ -222,7 +222,7 @@
       "explain": "配方：y ＝ 2(x<sup>2</sup> − 4x) ＋ k ＝ 2(x − 2)<sup>2</sup> − 8 ＋ k。最小值 k − 8 ＝ 3，k ＝ 11。(B) 7 是配方時忘了乘 2，寫成 2(x − 2)<sup>2</sup> − 4 ＋ k。"
     },
     {
-      "stem": "如圖，圓 O 的半徑為 10，<u>AB</u>、<u>CD</u> 是兩條互相平行的弦，且圓心 O 在兩弦之間。若 <u>AB</u> ＝ 16、<u>CD</u> ＝ 12，則兩弦之間的距離為何？",
+      "stem": "如圖，圓 O 的半徑為 10，<span class='seg'>AB</span>、<span class='seg'>CD</span> 是兩條互相平行的弦，且圓心 O 在兩弦之間。若 <span class='seg'>AB</span> ＝ 16、<span class='seg'>CD</span> ＝ 12，則兩弦之間的距離為何？",
       "fig": "<svg viewBox=\"0 0 260 210\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"130\" cy=\"110\" r=\"90\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"56\" x2=\"202\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"182\" x2=\"184\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"110\" r=\"2\" fill=\"currentColor\"/><text x=\"134\" y=\"114\" font-size=\"12\" fill=\"currentColor\">O</text><text x=\"42\" y=\"56\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"206\" y=\"56\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"60\" y=\"194\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"188\" y=\"194\" font-size=\"13\" fill=\"currentColor\">D</text></svg>",
       "options": [
         "14",
@@ -233,7 +233,7 @@
       "answer": 0,
       "topic": "幾何",
       "level": "中",
-      "explain": "圓心到弦的垂線會平分弦。O 到 AB 的距離 ＝ √(10<sup>2</sup> − 8<sup>2</sup>) ＝ 6；O 到 CD 的距離 ＝ √(10<sup>2</sup> − 6<sup>2</sup>) ＝ 8。O 在兩弦之間，距離 ＝ 6 ＋ 8 ＝ 14。(B) 2 是兩弦在圓心同側的情形，與題意不符。"
+      "explain": "圓心到弦的垂線會平分弦。O 到 <span class='seg'>AB</span> 的距離 ＝ √(10<sup>2</sup> − 8<sup>2</sup>) ＝ 6；O 到 <span class='seg'>CD</span> 的距離 ＝ √(10<sup>2</sup> − 6<sup>2</sup>) ＝ 8。O 在兩弦之間，距離 ＝ 6 ＋ 8 ＝ 14。(B) 2 是兩弦在圓心同側的情形，與題意不符。"
     },
     {
       "stem": "一元二次方程式 2x<sup>2</sup> − 4x − 3 ＝ 0 的兩根中，較大的根為何？",
@@ -302,7 +302,7 @@
       "explain": "每多一個正方形多用 3 根，n 個正方形需要 3n ＋ 1 根。3n ＋ 1 ≤ 100，n ≤ 33，最多 33 個（用 100 根，剛好用完）。(A) 25 是以為每個正方形都要 4 根；(B) 34 需要 103 根，不夠。"
     },
     {
-      "stem": "如圖，長方形 ABCD 中，<u>AB</u> ＝ 8、<u>BC</u> ＝ 10。E 點在 <u>CD</u> 上，沿 <u>AE</u> 摺疊，使 D 點恰好落在 <u>BC</u> 上的 F 點。<u>CE</u> 的長度為何？",
+      "stem": "如圖，長方形 ABCD 中，<span class='seg'>AB</span> ＝ 8、<span class='seg'>BC</span> ＝ 10。E 點在 <span class='seg'>CD</span> 上，沿 <span class='seg'>AE</span> 摺疊，使 D 點恰好落在 <span class='seg'>BC</span> 上的 F 點。<span class='seg'>CE</span> 的長度為何？",
       "fig": "<svg viewBox=\"0 0 240 190\" width=\"240\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,20 30,164 210,164 210,20\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"20\" x2=\"210\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"20\" x2=\"138\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"138\" y1=\"164\" x2=\"210\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"16\" y=\"20\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"16\" y=\"176\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"214\" y=\"176\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"214\" y=\"20\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"214\" y=\"114\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"134\" y=\"180\" font-size=\"13\" fill=\"currentColor\">F</text></svg>",
       "options": [
         "4",
@@ -313,7 +313,7 @@
       "answer": 2,
       "topic": "幾何",
       "level": "難",
-      "explain": "摺疊後 AF ＝ AD ＝ BC ＝ 10。直角 △ABF 中，BF ＝ √(10<sup>2</sup> − 8<sup>2</sup>) ＝ 6，FC ＝ 10 − 6 ＝ 4。設 CE ＝ x，則 EF ＝ DE ＝ 8 − x。直角 △ECF 中，x<sup>2</sup> ＋ 4<sup>2</sup> ＝ (8 − x)<sup>2</sup>，16 ＝ 64 − 16x，x ＝ 3。(B) 5 是 DE 的長；(A) 4 是 FC 的長。"
+      "explain": "摺疊後 <span class='seg'>AF</span> ＝ <span class='seg'>AD</span> ＝ <span class='seg'>BC</span> ＝ 10。直角 △ABF 中，<span class='seg'>BF</span> ＝ √(10<sup>2</sup> − 8<sup>2</sup>) ＝ 6，<span class='seg'>FC</span> ＝ 10 − 6 ＝ 4。設 <span class='seg'>CE</span> ＝ x，則 <span class='seg'>EF</span> ＝ <span class='seg'>DE</span> ＝ 8 − x。直角 △ECF 中，x<sup>2</sup> ＋ 4<sup>2</sup> ＝ (8 − x)<sup>2</sup>，16 ＝ 64 − 16x，x ＝ 3。(B) 5 是 <span class='seg'>DE</span> 的長；(A) 4 是 <span class='seg'>FC</span> 的長。"
     },
     {
       "passage": "p1",
@@ -356,15 +356,15 @@
       "sample": "(1) 售價 36 元比 30 元高 6 元，少賣 6 × 5 ＝ 30 張，每天賣 100 − 30 ＝ 70 張。每張賺 36 − 20 ＝ 16 元，利潤 ＝ 16 × 70 ＝ 1120 元。<br>(2) 設售價 x 元（x ≥ 30），賣出張數 ＝ 100 − 5(x − 30) ＝ 250 − 5x。利潤 P ＝ (x − 20)(250 − 5x) ＝ −5(x − 20)(x − 50) ＝ −5x<sup>2</sup> ＋ 350x − 5000 ＝ −5(x − 35)<sup>2</sup> ＋ 1125。這是開口向下的拋物線，x ＝ 35 時利潤最大，為 1125 元（每張賺 15 元 × 賣 75 張）。售價 36 元的利潤 1120 元小於 1125 元，所以小芸的說法不正確：售價提高時每張賺得多，但賣出的張數變少，利潤不一定增加。"
     },
     {
-      "stem": "如圖，ABCD 是正方形，E 點在 <u>BC</u> 上，F 點在 <u>CD</u> 上，且 <u>BE</u> ＝ <u>CF</u>。連接 <u>AE</u> 與 <u>BF</u>，兩線段交於 G 點。<br>(1) 請說明 <u>AE</u> ＝ <u>BF</u> 的理由。<br>(2) 請說明 <u>AE</u> ⊥ <u>BF</u> 的理由。",
+      "stem": "如圖，ABCD 是正方形，E 點在 <span class='seg'>BC</span> 上，F 點在 <span class='seg'>CD</span> 上，且 <span class='seg'>BE</span> ＝ <span class='seg'>CF</span>。連接 <span class='seg'>AE</span> 與 <span class='seg'>BF</span>，兩線段交於 G 點。<br>(1) 請說明 <span class='seg'>AE</span> ＝ <span class='seg'>BF</span> 的理由。<br>(2) 請說明 <span class='seg'>AE</span> ⊥ <span class='seg'>BF</span> 的理由。",
       "fig": "<svg viewBox=\"0 0 230 210\" width=\"230\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,20 30,180 190,180 190,20\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"20\" x2=\"90\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"180\" x2=\"190\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"82.6\" cy=\"160.3\" r=\"2\" fill=\"currentColor\"/><text x=\"16\" y=\"20\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"16\" y=\"194\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"194\" y=\"194\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"194\" y=\"20\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"86\" y=\"196\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"196\" y=\"124\" font-size=\"13\" fill=\"currentColor\">F</text><text x=\"66\" y=\"156\" font-size=\"12\" fill=\"currentColor\">G</text></svg>",
       "rubric": [
-        "3 分：(1) 用 SAS 正確說明 △ABE ≅ △BCF，得 AE ＝ BF；(2) 利用對應角相等與 ∠ABG ＋ ∠GBE ＝ 90° 推出 ∠BGE ＝ 90°（或 ∠AGB ＝ 90°），理由完整。",
+        "3 分：(1) 用 SAS 正確說明 △ABE <span class='cong'>≅</span> △BCF，得 <span class='seg'>AE</span> ＝ <span class='seg'>BF</span>；(2) 利用對應角相等與 ∠ABG ＋ ∠GBE ＝ 90° 推出 ∠BGE ＝ 90°（或 ∠AGB ＝ 90°），理由完整。",
         "2 分：(1) 全等說明正確，但 (2) 推理不完整或有跳步；或 (1) 少寫一個條件但 (2) 推理正確。",
-        "1 分：能指出 AB ＝ BC、∠ABE ＝ ∠BCF ＝ 90°、BE ＝ CF 其中部分條件，但無法完成全等或垂直的說明。",
+        "1 分：能指出 <span class='seg'>AB</span> ＝ <span class='seg'>BC</span>、∠ABE ＝ ∠BCF ＝ 90°、<span class='seg'>BE</span> ＝ <span class='seg'>CF</span> 其中部分條件，但無法完成全等或垂直的說明。",
         "0 分：空白、只寫結論，或理由錯誤（例如只說「看起來垂直」）。"
       ],
-      "sample": "(1) 在 △ABE 與 △BCF 中：AB ＝ BC（正方形四邊等長）；∠ABE ＝ ∠BCF ＝ 90°（正方形四角皆直角）；BE ＝ CF（已知）。由 SAS 全等，△ABE ≅ △BCF，所以 AE ＝ BF（對應邊相等）。<br>(2) 由 (1) 的全等，∠BAE ＝ ∠CBF（對應角相等）。在 △ABE 中，∠BAE ＋ ∠AEB ＝ 90°，所以 ∠CBF ＋ ∠AEB ＝ 90°，也就是在 △GBE 中 ∠GBE ＋ ∠GEB ＝ 90°。因此 ∠BGE ＝ 180° − 90° ＝ 90°，即 AE ⊥ BF。"
+      "sample": "(1) 在 △ABE 與 △BCF 中：<span class='seg'>AB</span> ＝ <span class='seg'>BC</span>（正方形四邊等長）；∠ABE ＝ ∠BCF ＝ 90°（正方形四角皆直角）；<span class='seg'>BE</span> ＝ <span class='seg'>CF</span>（已知）。由 SAS 全等，△ABE <span class='cong'>≅</span> △BCF，所以 <span class='seg'>AE</span> ＝ <span class='seg'>BF</span>（對應邊相等）。<br>(2) 由 (1) 的全等，∠BAE ＝ ∠CBF（對應角相等）。在 △ABE 中，∠BAE ＋ ∠AEB ＝ 90°，所以 ∠CBF ＋ ∠AEB ＝ 90°，也就是在 △GBE 中 ∠GBE ＋ ∠GEB ＝ 90°。因此 ∠BGE ＝ 180° − 90° ＝ 90°，即 <span class='seg'>AE</span> ⊥ <span class='seg'>BF</span>。"
     }
   ]
 });

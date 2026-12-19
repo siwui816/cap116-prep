@@ -6,7 +6,7 @@
   "passages": {
     "p1": {
       "title": "閱讀下文，回答第 20–21 題",
-      "html": "<p>小真取 20 mL 稀鹽酸放入燒杯，滴入 2 滴酚酞指示劑，再用滴定管逐次加入氫氧化鈉溶液，邊攪拌邊用 pH 計測量，記錄溶液 pH 值隨加入體積的變化如下圖（圖中虛線為 pH = 7）。實驗過程中她也發現燒杯摸起來微微變熱。</p><svg viewBox=\"0 0 300 192\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><line x1=\"40\" y1=\"160\" x2=\"285\" y2=\"160\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"160\" x2=\"40\" y2=\"15\" stroke=\"currentColor\"/><text x=\"8\" y=\"14\">pH</text><text x=\"28\" y=\"164\">0</text><text x=\"28\" y=\"144\">2</text><text x=\"28\" y=\"124\">4</text><text x=\"28\" y=\"104\">6</text><text x=\"28\" y=\"84\">8</text><text x=\"22\" y=\"64\">10</text><text x=\"22\" y=\"44\">12</text><text x=\"22\" y=\"24\">14</text><text x=\"37\" y=\"174\">0</text><text x=\"94\" y=\"174\">10</text><text x=\"154\" y=\"174\">20</text><text x=\"214\" y=\"174\">30</text><text x=\"274\" y=\"174\">40</text><text x=\"100\" y=\"189\">加入氫氧化鈉溶液體積（mL）</text><line x1=\"40\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.5\"/><polyline points=\"40,150 100,145 130,141 148,137 154,134 160,90 166,46 172,44 190,40 220,37 280,34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      "html": "<p>小真取 20 mL 稀鹽酸放入燒杯，滴入 2 滴酚酞指示劑，再用滴定管逐次加入氫氧化鈉溶液，邊攪拌邊用 pH 計測量，記錄溶液 pH 值隨加入體積的變化如下圖（圖中虛線為 pH = 7）。實驗過程中她也發現燒杯摸起來微微變熱。</p><svg viewBox=\"0 0 300 192\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><line x1=\"40\" y1=\"160\" x2=\"285\" y2=\"160\" stroke=\"currentColor\"/><line x1=\"40\" y1=\"160\" x2=\"40\" y2=\"15\" stroke=\"currentColor\"/><text x=\"46\" y=\"22\">pH</text><text x=\"28\" y=\"164\">0</text><text x=\"28\" y=\"144\">2</text><text x=\"28\" y=\"124\">4</text><text x=\"28\" y=\"104\">6</text><text x=\"28\" y=\"84\">8</text><text x=\"22\" y=\"64\">10</text><text x=\"22\" y=\"44\">12</text><text x=\"22\" y=\"24\">14</text><text x=\"37\" y=\"174\">0</text><text x=\"94\" y=\"174\">10</text><text x=\"154\" y=\"174\">20</text><text x=\"214\" y=\"174\">30</text><text x=\"274\" y=\"174\">40</text><text x=\"100\" y=\"189\">加入氫氧化鈉溶液體積（mL）</text><line x1=\"40\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.5\"/><polyline points=\"40,150 100,145 130,141 148,137 154,134 160,90 166,46 172,44 190,40 220,37 280,34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
     },
     "p2": {
       "title": "閱讀下文，回答第 43–44 題",
@@ -481,7 +481,7 @@
     },
     {
       "stem": "小傑家的延長線標示「110 V、最大 15 A」，相當於最多只能同時使用總功率 1650 W 的電器。下表為幾樣電器的功率。下列哪一組電器同時接在這條延長線上使用，不會超過負載？",
-      "fig": "<table><thead><tr><th>電器</th><th>電熱水壺</th><th>電暖器</th><th>吹風機</th><th>筆記型電腦</th><th>電風扇</th></tr></thead><tbody><tr><td>功率（W）</td><td>1500</td><td>1200</td><td>1000</td><td>65</td><td>45</td></tr></tbody></table>",
+      "fig": "<table><thead><tr><th>電器</th><th>功率（W）</th></tr></thead><tbody><tr><td>電熱水壺</td><td>1500</td></tr><tr><td>電暖器</td><td>1200</td></tr><tr><td>吹風機</td><td>1000</td></tr><tr><td>筆記型電腦</td><td>65</td></tr><tr><td>電風扇</td><td>45</td></tr></tbody></table>",
       "options": [
         "電熱水壺、筆記型電腦、電風扇",
         "電暖器、吹風機",
@@ -562,7 +562,7 @@
     },
     {
       "stem": "下圖為某河流彎曲處（曲流）的俯視圖，甲、乙兩點分別位於彎道的外側與內側河岸。下列敘述何者正確？",
-      "fig": "<svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><path d=\"M20,35 L150,35 A65,65 0 0 1 150,165 L20,165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,65 L150,65 A35,35 0 0 1 150,135 L20,135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"50\" x2=\"87\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"95,50 87,46 87,54\"/><line x1=\"95\" y1=\"150\" x2=\"58\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"50,150 58,154 58,146\"/><text x=\"60\" y=\"44\">水流</text><circle cx=\"215\" cy=\"100\" r=\"3\"/><text x=\"222\" y=\"104\">甲</text><circle cx=\"185\" cy=\"100\" r=\"3\"/><text x=\"166\" y=\"104\">乙</text></svg>",
+      "fig": "<svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><path d=\"M20,35 L150,35 A65,65 0 0 1 150,165 L20,165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M20,65 L150,65 A35,35 0 0 1 150,135 L20,135\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"50\" x2=\"87\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"95,50 87,46 87,54\"/><line x1=\"95\" y1=\"150\" x2=\"58\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"50,150 58,154 58,146\"/><text x=\"26\" y=\"54\">水流</text><circle cx=\"215\" cy=\"100\" r=\"3\"/><text x=\"222\" y=\"104\">甲</text><circle cx=\"185\" cy=\"100\" r=\"3\"/><text x=\"166\" y=\"104\">乙</text></svg>",
       "options": [
         "甲處流速較慢，以堆積作用為主；乙處流速較快，以侵蝕作用為主",
         "甲、乙兩處流速相同，都以侵蝕作用為主",
@@ -576,7 +576,7 @@
     },
     {
       "stem": "下圖為某時刻地面天氣圖的一部分，曲線為等壓線（單位：百帕），「低」為低氣壓中心。下列敘述何者正確？",
-      "fig": "<svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><circle cx=\"90\" cy=\"100\" r=\"20\" fill=\"none\" stroke=\"currentColor\"/><text x=\"78\" y=\"92\">1000</text><circle cx=\"100\" cy=\"100\" r=\"45\" fill=\"none\" stroke=\"currentColor\"/><text x=\"88\" y=\"67\">1004</text><circle cx=\"110\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"currentColor\"/><text x=\"98\" y=\"42\">1008</text><circle cx=\"120\" cy=\"100\" r=\"95\" fill=\"none\" stroke=\"currentColor\"/><text x=\"108\" y=\"17\">1012</text><text x=\"84\" y=\"110\">低</text><circle cx=\"48\" cy=\"100\" r=\"2.5\"/><text x=\"40\" y=\"117\">甲</text><circle cx=\"162\" cy=\"100\" r=\"2.5\"/><text x=\"165\" y=\"96\">乙</text><text x=\"228\" y=\"190\">單位：百帕</text></svg>",
+      "fig": "<svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><circle cx=\"90\" cy=\"100\" r=\"20\" fill=\"none\" stroke=\"currentColor\"/><text x=\"78\" y=\"92\">1000</text><circle cx=\"100\" cy=\"100\" r=\"45\" fill=\"none\" stroke=\"currentColor\"/><text x=\"88\" y=\"67\">1004</text><circle cx=\"110\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"currentColor\"/><text x=\"98\" y=\"42\">1008</text><circle cx=\"120\" cy=\"100\" r=\"95\" fill=\"none\" stroke=\"currentColor\"/><text x=\"108\" y=\"17\">1012</text><text x=\"84\" y=\"110\">低</text><circle cx=\"48\" cy=\"100\" r=\"2.5\"/><text x=\"42.5\" y=\"94\">甲</text><circle cx=\"162\" cy=\"100\" r=\"2.5\"/><text x=\"165\" y=\"96\">乙</text><text x=\"228\" y=\"190\">單位：百帕</text></svg>",
       "options": [
         "乙地離低氣壓中心較遠，所以風力比甲地強",
         "低氣壓中心附近盛行下沉氣流，天氣多晴朗",
@@ -618,7 +618,7 @@
     },
     {
       "stem": "夏季颱風位在臺灣東北方海面時，常吹西南風越過中央山脈，使臺東出現高溫乾燥的「焚風」。下圖為某次焚風發生時，空氣越過山脈的路徑及甲、乙、丙三處的氣溫。下列解釋何者最合理？",
-      "fig": "<svg viewBox=\"0 0 300 172\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><polygon points=\"40,150 150,30 260,150\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"0\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\"/><polyline points=\"10,140 30,140 148,16\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><line x1=\"152\" y1=\"16\" x2=\"262\" y2=\"132\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><polygon points=\"270,140 258,135 265,128\"/><ellipse cx=\"85\" cy=\"72\" rx=\"20\" ry=\"9\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"78\" y1=\"83\" x2=\"74\" y2=\"95\" stroke=\"currentColor\"/><line x1=\"88\" y1=\"83\" x2=\"84\" y2=\"95\" stroke=\"currentColor\"/><line x1=\"98\" y1=\"83\" x2=\"94\" y2=\"95\" stroke=\"currentColor\"/><text x=\"2\" y=\"116\">甲 28 °C</text><text x=\"160\" y=\"22\">乙 11 °C</text><text x=\"230\" y=\"166\">丙 36 °C</text><text x=\"118\" y=\"125\">中央山脈</text><text x=\"4\" y=\"166\">西</text><text x=\"287\" y=\"166\">東</text></svg>",
+      "fig": "<svg viewBox=\"0 0 300 172\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"11\" fill=\"currentColor\"><polygon points=\"40,150 150,30 260,150\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"0\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\"/><polyline points=\"10,140 30,140 148,16\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><line x1=\"152\" y1=\"16\" x2=\"262\" y2=\"132\" stroke=\"currentColor\" stroke-dasharray=\"5 3\"/><polygon points=\"270,140 258,135 265,128\"/><ellipse cx=\"85\" cy=\"72\" rx=\"20\" ry=\"9\" fill=\"none\" stroke=\"currentColor\"/><line x1=\"78\" y1=\"83\" x2=\"74\" y2=\"95\" stroke=\"currentColor\"/><line x1=\"88\" y1=\"83\" x2=\"84\" y2=\"95\" stroke=\"currentColor\"/><line x1=\"98\" y1=\"83\" x2=\"94\" y2=\"95\" stroke=\"currentColor\"/><text x=\"2\" y=\"116\">甲 28 °C</text><text x=\"166\" y=\"18\">乙 11 °C</text><text x=\"230\" y=\"166\">丙 36 °C</text><text x=\"118\" y=\"125\">中央山脈</text><text x=\"4\" y=\"166\">西</text><text x=\"287\" y=\"166\">東</text></svg>",
       "options": [
         "空氣沿背風坡上升時膨脹而增溫，所以東部特別炎熱",
         "空氣在迎風坡下沉，因此西側山坡容易成雲降雨",
@@ -646,7 +646,7 @@
     },
     {
       "stem": "下表為四個城市在 12 月採用的時區。某天臺北時間晚上 8 時，小芸要和住在倫敦的朋友視訊。此時倫敦的時間與原因，下列何者正確？",
-      "fig": "<table><thead><tr><th>城市</th><th>臺北</th><th>東京</th><th>倫敦</th><th>紐約</th></tr></thead><tbody><tr><td>時區</td><td>UTC＋8</td><td>UTC＋9</td><td>UTC＋0</td><td>UTC−5</td></tr></tbody></table>",
+      "fig": "<table><thead><tr><th>城市</th><th>時區</th></tr></thead><tbody><tr><td>臺北</td><td>UTC＋8</td></tr><tr><td>東京</td><td>UTC＋9</td></tr><tr><td>倫敦</td><td>UTC＋0</td></tr><tr><td>紐約</td><td>UTC−5</td></tr></tbody></table>",
       "options": [
         "當天中午 12 時；地球由東向西自轉，位於西方的倫敦較早天亮",
         "隔天凌晨 4 時；地球由西向東自轉，位於東方的臺北較早天亮",
@@ -660,7 +660,7 @@
     },
     {
       "stem": "科學家在某海洋中洋脊兩側鑽取海底岩石，測定其年齡，結果如下表。根據資料，下列推論何者最合理？",
-      "fig": "<table><thead><tr><th>與中洋脊的距離</th><th>西 100 km</th><th>西 50 km</th><th>0</th><th>東 50 km</th><th>東 100 km</th></tr></thead><tbody><tr><td>岩石年齡（百萬年）</td><td>4.0</td><td>2.0</td><td>0</td><td>2.0</td><td>4.0</td></tr></tbody></table>",
+      "fig": "<table><thead><tr><th>與中洋脊的距離（km）</th><th>岩石年齡（百萬年）</th></tr></thead><tbody><tr><td>西 100</td><td>4.0</td></tr><tr><td>西 50</td><td>2.0</td></tr><tr><td>0</td><td>0</td></tr><tr><td>東 50</td><td>2.0</td></tr><tr><td>東 100</td><td>4.0</td></tr></tbody></table>",
       "options": [
         "中洋脊是張裂性板塊交界，新的海洋地殼在此生成並向兩側移動",
         "離中洋脊越遠的岩石越年輕，表示地殼由兩側往中洋脊移動",
@@ -687,7 +687,7 @@
     },
     {
       "stem": "下表為太陽系部分行星與太陽的平均距離及公轉週期（1 天文單位為地球到太陽的平均距離）。根據表格，下列推論何者最合理？",
-      "fig": "<table><thead><tr><th>行星</th><th>水星</th><th>地球</th><th>火星</th><th>木星</th><th>土星</th></tr></thead><tbody><tr><td>與太陽距離（天文單位）</td><td>0.4</td><td>1.0</td><td>1.5</td><td>5.2</td><td>9.6</td></tr><tr><td>公轉週期（年）</td><td>0.24</td><td>1.0</td><td>1.9</td><td>11.9</td><td>29.5</td></tr></tbody></table>",
+      "fig": "<table><thead><tr><th>行星</th><th>與太陽距離<br>（天文單位）</th><th>公轉週期<br>（年）</th></tr></thead><tbody><tr><td>水星</td><td>0.4</td><td>0.24</td></tr><tr><td>地球</td><td>1.0</td><td>1.0</td></tr><tr><td>火星</td><td>1.5</td><td>1.9</td></tr><tr><td>木星</td><td>5.2</td><td>11.9</td></tr><tr><td>土星</td><td>9.6</td><td>29.5</td></tr></tbody></table>",
       "options": [
         "行星的公轉週期與距離成正比，距離 2 倍時週期也是 2 倍",
         "離太陽越遠的行星，繞太陽公轉一圈所需的時間越長",

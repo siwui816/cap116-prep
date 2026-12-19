@@ -184,7 +184,7 @@
     },
     {
       "part": "reading",
-      "stem": "There ______ some milk in the bottle. You can drink it.",
+      "stem": "There ______ a lot of water on the floor. Be careful!",
       "options": [
         "are",
         "be",
@@ -194,7 +194,7 @@
       "answer": 3,
       "topic": "文法字彙單題",
       "level": "中",
-      "explain": "milk 是不可數名詞，There is/are 句型要看後面的名詞：不可數名詞用 is。are 用在複數名詞；be 是原形，前面沒有助動詞不能用；表示「有」的 There 句型不用 have。"
+      "explain": "water 是不可數名詞，There is/are 句型要看後面的名詞：不可數名詞就算前面有 a lot of 也用 is。are 用在複數名詞；be 是原形，前面沒有助動詞不能用；表示「有」的 There 句型不用 have。"
     },
     {
       "part": "reading",
@@ -295,7 +295,7 @@
       "answer": 1,
       "topic": "短文閱讀",
       "level": "中",
-      "explain": "前面說「一開始覺得有點煩」，後面說「然後我想起一件事」，之後就耐心教奶奶，語氣轉折用 but。so 表結果、because 表原因、or 表選擇都不通。"
+      "explain": "前面說「一開始覺得有點無聊」，後面說「然後我想起一件事」，之後就耐心教奶奶，語氣轉折用 but。so 表結果、because 表原因、or 表選擇都不通。"
     },
     {
       "part": "reading",
@@ -497,7 +497,7 @@
       "passage": "p6",
       "stem": "第 32 題空格應填入？",
       "options": [
-        "because",
+        "or",
         "if",
         "so",
         "while"
@@ -505,7 +505,7 @@
       "answer": 3,
       "topic": "短文閱讀",
       "level": "中",
-      "explain": "我和爸爸搭帳篷「的同時」媽媽正在煮晚餐，while 常搭配進行式表示同時發生。because、so 是因果，if 是條件，語意都不通。"
+      "explain": "我和爸爸搭帳篷「的同時」媽媽正在煮晚餐，while 常搭配進行式表示同時發生。if 是「如果」，or 是「或者」，so 是「所以」，放進來語意都不通。"
     },
     {
       "part": "reading",
@@ -674,7 +674,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 1 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "The boy is riding a bike, and his little sister is sitting behind him.",
       "options": [
         "(圖) 男孩牽著腳踏車走路，妹妹走在旁邊",
@@ -688,7 +688,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 2 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "There are three apples and two bananas on the table, but there isn't any milk.",
       "options": [
         "(圖) 桌上有三顆蘋果、兩根香蕉，沒有牛奶",
@@ -702,7 +702,7 @@
     },
     {
       "part": "listening",
-      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片。",
+      "stem": "聽力第 3 題：請選出與所聽到內容相符的圖片（選項以文字說明圖中畫面）。",
       "listen": "Mr. Wang is taller than Mr. Lee, but Mr. Lee is heavier.",
       "options": [
         "(圖) 王先生比李先生矮，也比較胖",
@@ -829,7 +829,7 @@
     {
       "part": "listening",
       "stem": "聽力第 12 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Dad, can you drive me to the library? M: Sorry, I'm busy right now. Why don't you ride your bike? W: It has a flat tire. M: Then take the bus. It stops right in front of the library. W: OK, I will. Question: How will the girl go to the library?",
+      "listen": "W: Dad, can you drive me to the library?\nM: Sorry, I'm busy right now. Why don't you ride your bike?\nW: It has a flat tire.\nM: Then take the bus. It stops right in front of the library.\nW: OK, I will.\nQuestion: How will the girl go to the library?",
       "options": [
         "By bus.",
         "By bike.",
@@ -843,7 +843,7 @@
     {
       "part": "listening",
       "stem": "聽力第 13 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Let's meet at the MRT station at ten. W: Ten is too early. I have a piano lesson until ten thirty. M: How about eleven, then? W: Perfect. See you there. Question: What time will they meet?",
+      "listen": "M: Let's meet at the MRT station at ten.\nW: Ten is too early. I have a piano lesson until ten thirty.\nM: How about eleven, then?\nW: Perfect. See you there.\nQuestion: What time will they meet?",
       "options": [
         "At ten.",
         "At ten thirty.",
@@ -857,7 +857,7 @@
     {
       "part": "listening",
       "stem": "聽力第 14 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Hello, I'd like to order a pizza. M: Sure. What size? W: Large, please. And two Cokes. M: Anything else? W: Oh, and a salad. No, wait. Forget the salad. Question: What did the woman order?",
+      "listen": "W: Hello, I'd like to order a pizza.\nM: Sure. What size?\nW: Large, please. And two Cokes.\nM: Anything else?\nW: Oh, and a salad. No, wait. Forget the salad.\nQuestion: What did the woman order?",
       "options": [
         "A large pizza, two Cokes, and a salad.",
         "A large pizza and two Cokes.",
@@ -871,7 +871,7 @@
     {
       "part": "listening",
       "stem": "聽力第 15 題：請聆聽廣播與問題，選出最適當的答案。",
-      "listen": "M: Good afternoon, students. Because of the typhoon, there will be no school tomorrow. We will have the English test next Monday instead. Please stay home and stay safe. Question: When is the English test now?",
+      "listen": "M: Good afternoon, students. Because of the typhoon, there will be no school tomorrow. We will have the English test next Monday instead. Please stay home and stay safe.\nQuestion: When is the English test now?",
       "options": [
         "Next Monday.",
         "Tomorrow.",
@@ -885,7 +885,7 @@
     {
       "part": "listening",
       "stem": "聽力第 16 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Did you enjoy the movie? W: The story was boring, but the music was wonderful. M: Really? I loved the story. W: Well, I almost fell asleep in the middle. Question: What did the woman like about the movie?",
+      "listen": "M: Did you enjoy the movie?\nW: The story was boring, but the music was wonderful.\nM: Really? I loved the story.\nW: Well, I almost fell asleep in the middle.\nQuestion: What did the woman like about the movie?",
       "options": [
         "The music.",
         "The story.",
@@ -899,7 +899,7 @@
     {
       "part": "listening",
       "stem": "聽力第 17 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Excuse me, how much is this T-shirt? M: It's three hundred dollars. But if you buy two, they're five hundred dollars. W: Great. I'll take two, one for me and one for my sister. Question: How much will the woman pay?",
+      "listen": "W: Excuse me, how much is this T-shirt?\nM: It's three hundred dollars. But if you buy two, they're five hundred dollars.\nW: Great. I'll take two, one for me and one for my sister.\nQuestion: How much will the woman pay?",
       "options": [
         "Three hundred dollars.",
         "Six hundred dollars.",
@@ -913,7 +913,7 @@
     {
       "part": "listening",
       "stem": "聽力第 18 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "M: Grandma, why are you wearing two watches? W: One shows Taiwan time, and the other shows New York time. Your uncle lives there, you know. M: Oh, so you know when to call him! W: Exactly. Question: Why does Grandma wear two watches?",
+      "listen": "M: Grandma, why are you wearing two watches?\nW: One shows Taiwan time, and the other shows New York time. Your uncle lives there, you know.\nM: Oh, so you know when to call him!\nW: Exactly.\nQuestion: Why does Grandma wear two watches?",
       "options": [
         "She likes collecting watches.",
         "She wants to know the time in New York.",
@@ -927,7 +927,7 @@
     {
       "part": "listening",
       "stem": "聽力第 19 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Tom, you were absent yesterday. Were you sick? M: No. My grandpa was in the hospital, so I went to see him with my parents. W: Oh, I'm sorry. Is he better now? M: Yes. He's going home today. Question: Why was Tom absent yesterday?",
+      "listen": "W: Tom, you were absent yesterday. Were you sick?\nM: No. My grandpa was in the hospital, so I went to see him with my parents.\nW: Oh, I'm sorry. Is he better now?\nM: Yes. He's going home today.\nQuestion: Why was Tom absent yesterday?",
       "options": [
         "He was sick.",
         "He went home early.",
@@ -941,7 +941,7 @@
     {
       "part": "listening",
       "stem": "聽力第 20 題：請聆聽廣播與問題，選出最適當的答案。",
-      "listen": "M: Attention, Class 801. Tomorrow we are going to the zoo. Please be at the school gate by seven forty. Bring your lunch and some water, but don't bring any snacks for the animals. You can't feed the animals. Question: What should the students NOT bring tomorrow?",
+      "listen": "M: Attention, Class 801. Tomorrow we are going to the zoo. Please be at the school gate by seven forty. Bring your lunch and some water, but don't bring any snacks for the animals. You can't feed the animals.\nQuestion: What should the students NOT bring tomorrow?",
       "options": [
         "Food for the animals.",
         "Water.",
@@ -955,7 +955,7 @@
     {
       "part": "listening",
       "stem": "聽力第 21 題：請聆聽對話與問題，選出最適當的答案。",
-      "listen": "W: Mom's birthday is next Sunday. I want to give her something special. Any ideas? M: How about a scarf? W: She already has too many scarves. M: Then what about a birthday cake? W: Dad already ordered one. I think I'll make her a card and cook dinner for her. M: She'll love that. Question: What will the girl do for her mom's birthday?",
+      "listen": "W: Mom's birthday is next Sunday. I want to give her something special. Any ideas?\nM: How about a scarf?\nW: She already has too many scarves.\nM: Then what about a birthday cake?\nW: Dad already ordered one. I think I'll make her a card and cook dinner for her.\nM: She'll love that.\nQuestion: What will the girl do for her mom's birthday?",
       "options": [
         "Buy her a scarf.",
         "Make a card and cook dinner.",

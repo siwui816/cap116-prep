@@ -156,7 +156,7 @@
     },
     {
       "stem": "如圖，ABDC 是一個「鏢形」的凹四邊形，D 點在 △ABC 的內部。已知 ∠A ＝ 30°、∠ABD ＝ 40°、∠ACD ＝ 35°，則圖中標示「?」的 ∠BDC 是多少度？（圖形僅為示意）",
-      "fig": "<svg viewBox=\"0 0 250 200\" width=\"250\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"25,100 225,40 165,100 225,165\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"225\" y1=\"40\" x2=\"225\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"10\" y=\"104\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"229\" y=\"38\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"229\" y=\"176\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"148\" y=\"104\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"48\" y=\"104\" font-size=\"11\" fill=\"currentColor\">30°</text><text x=\"196\" y=\"62\" font-size=\"11\" fill=\"currentColor\">40°</text><text x=\"196\" y=\"150\" font-size=\"11\" fill=\"currentColor\">35°</text><text x=\"176\" y=\"104\" font-size=\"12\" fill=\"currentColor\">?</text></svg>",
+      "fig": "<svg viewBox=\"0 0 260 190\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"25,100 220.4,51.3 185,100 233.4,159.8\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"220.4\" y1=\"51.3\" x2=\"233.4\" y2=\"159.8\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"10\" y=\"104\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"224\" y=\"48\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"238\" y=\"168\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"170\" y=\"104\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"62\" y=\"104.5\" font-size=\"11\" fill=\"currentColor\">30°</text><text x=\"178\" y=\"76\" font-size=\"11\" fill=\"currentColor\">40°</text><text x=\"187\" y=\"141\" font-size=\"11\" fill=\"currentColor\">35°</text><text x=\"197\" y=\"105\" font-size=\"12\" fill=\"currentColor\">?</text></svg>",
       "options": [
         "75°",
         "105°",
@@ -166,7 +166,7 @@
       "answer": 1,
       "topic": "幾何",
       "level": "中",
-      "explain": "延長 <u>BD</u> 交 <u>AC</u> 於 E。由外角定理：∠BEC ＝ ∠A ＋ ∠ABE ＝ 30° ＋ 40° ＝ 70°；∠BDC ＝ ∠DEC ＋ ∠ECD ＝ 70° ＋ 35° ＝ 105°。口訣：鏢形的「凹進去那個角的外側」＝ 三個尖角相加。(A) 75° 是 180° − 105°；(C) 255° 是 360° − 105°，是凹四邊形在 D 的內角（大於 180°），不是圖中標示的角。"
+      "explain": "延長 <span class='seg'>BD</span> 交 <span class='seg'>AC</span> 於 E。由外角定理：∠BEC ＝ ∠A ＋ ∠ABE ＝ 30° ＋ 40° ＝ 70°；∠BDC ＝ ∠DEC ＋ ∠ECD ＝ 70° ＋ 35° ＝ 105°。口訣：鏢形的「凹進去那個角的外側」＝ 三個尖角相加。(A) 75° 是 180° − 105°；(C) 255° 是 360° − 105°，是凹四邊形在 D 的內角（大於 180°），不是圖中標示的角。"
     },
     {
       "stem": "若 a ＝ √45 − √20，則 a 的值介於下列哪兩個連續整數之間？",
@@ -183,7 +183,7 @@
     },
     {
       "stem": "下圖是某手搖飲料店一週（星期一到星期日）每天賣出的「招牌奶茶」杯數長條圖。關於這 7 天杯數的平均數、中位數、眾數，下列敘述何者正確？",
-      "fig": "<svg viewBox=\"0 0 260 190\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"4\" y=\"22\" font-size=\"10\" fill=\"currentColor\">杯數</text><line x1=\"35\" y1=\"160\" x2=\"255\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"35\" y1=\"30\" x2=\"35\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.2\"/><g stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"3 3\" opacity=\"0.5\"><line x1=\"35\" y1=\"135\" x2=\"255\" y2=\"135\"/><line x1=\"35\" y1=\"110\" x2=\"255\" y2=\"110\"/><line x1=\"35\" y1=\"85\" x2=\"255\" y2=\"85\"/><line x1=\"35\" y1=\"60\" x2=\"255\" y2=\"60\"/><line x1=\"35\" y1=\"35\" x2=\"255\" y2=\"35\"/></g><g font-size=\"9\" fill=\"currentColor\" text-anchor=\"end\"><text x=\"31\" y=\"163\">0</text><text x=\"31\" y=\"138\">50</text><text x=\"31\" y=\"113\">100</text><text x=\"31\" y=\"88\">150</text><text x=\"31\" y=\"63\">200</text><text x=\"31\" y=\"38\">250</text></g><g fill=\"currentColor\" opacity=\"0.35\"><rect x=\"45\" y=\"100\" width=\"20\" height=\"60\"/><rect x=\"75\" y=\"85\" width=\"20\" height=\"75\"/><rect x=\"105\" y=\"115\" width=\"20\" height=\"45\"/><rect x=\"135\" y=\"85\" width=\"20\" height=\"75\"/><rect x=\"165\" y=\"70\" width=\"20\" height=\"90\"/><rect x=\"195\" y=\"40\" width=\"20\" height=\"120\"/><rect x=\"225\" y=\"65\" width=\"20\" height=\"95\"/></g><g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"96\">120</text><text x=\"85\" y=\"81\">150</text><text x=\"115\" y=\"111\">90</text><text x=\"145\" y=\"81\">150</text><text x=\"175\" y=\"66\">180</text><text x=\"205\" y=\"36\">240</text><text x=\"235\" y=\"61\">190</text></g><g font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"176\">一</text><text x=\"85\" y=\"176\">二</text><text x=\"115\" y=\"176\">三</text><text x=\"145\" y=\"176\">四</text><text x=\"175\" y=\"176\">五</text><text x=\"205\" y=\"176\">六</text><text x=\"235\" y=\"176\">日</text></g></svg>",
+      "fig": "<svg viewBox=\"0 0 260 190\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"4\" y=\"22\" font-size=\"10\" fill=\"currentColor\">杯數</text><line x1=\"35\" y1=\"160\" x2=\"255\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"35\" y1=\"30\" x2=\"35\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.2\"/><g stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"3 3\" opacity=\"0.5\"><line x1=\"35\" y1=\"135\" x2=\"255\" y2=\"135\"/><line x1=\"35\" y1=\"110\" x2=\"105\" y2=\"110\"/><line x1=\"125\" y1=\"110\" x2=\"255\" y2=\"110\"/><line x1=\"35\" y1=\"85\" x2=\"255\" y2=\"85\"/><line x1=\"35\" y1=\"60\" x2=\"164\" y2=\"60\"/><line x1=\"186\" y1=\"60\" x2=\"224\" y2=\"60\"/><line x1=\"246\" y1=\"60\" x2=\"255\" y2=\"60\"/><line x1=\"35\" y1=\"35\" x2=\"194\" y2=\"35\"/><line x1=\"216\" y1=\"35\" x2=\"255\" y2=\"35\"/></g><g font-size=\"9\" fill=\"currentColor\" text-anchor=\"end\"><text x=\"31\" y=\"163\">0</text><text x=\"31\" y=\"138\">50</text><text x=\"31\" y=\"113\">100</text><text x=\"31\" y=\"88\">150</text><text x=\"31\" y=\"63\">200</text><text x=\"31\" y=\"38\">250</text></g><g fill=\"currentColor\" opacity=\"0.35\"><rect x=\"45\" y=\"100\" width=\"20\" height=\"60\"/><rect x=\"75\" y=\"85\" width=\"20\" height=\"75\"/><rect x=\"105\" y=\"115\" width=\"20\" height=\"45\"/><rect x=\"135\" y=\"85\" width=\"20\" height=\"75\"/><rect x=\"165\" y=\"70\" width=\"20\" height=\"90\"/><rect x=\"195\" y=\"40\" width=\"20\" height=\"120\"/><rect x=\"225\" y=\"65\" width=\"20\" height=\"95\"/></g><g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"96\">120</text><text x=\"85\" y=\"81\">150</text><text x=\"115\" y=\"111\">90</text><text x=\"145\" y=\"81\">150</text><text x=\"175\" y=\"66\">180</text><text x=\"205\" y=\"36\">240</text><text x=\"235\" y=\"61\">190</text></g><g font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"176\">一</text><text x=\"85\" y=\"176\">二</text><text x=\"115\" y=\"176\">三</text><text x=\"145\" y=\"176\">四</text><text x=\"175\" y=\"176\">五</text><text x=\"205\" y=\"176\">六</text><text x=\"235\" y=\"176\">日</text></g></svg>",
       "options": [
         "平均數 ＝ 中位數 ＞ 眾數",
         "中位數 ＞ 平均數 ＞ 眾數",
@@ -206,20 +206,20 @@
       "answer": 2,
       "topic": "幾何",
       "level": "中",
-      "explain": "水平差 4 − (−2) ＝ 6，鉛直差 3 − (−5) ＝ 8。由畢氏定理，<u>AB</u> ＝ √(6<sup>2</sup> ＋ 8<sup>2</sup>) ＝ √100 ＝ 10 單位，實際距離 ＝ 10 × 50 ＝ 500 公尺。(A) 700 是把 6 ＋ 8 ＝ 14 直接相加（那是沿著格線走的路程，不是直線距離）。"
+      "explain": "水平差 4 − (−2) ＝ 6，鉛直差 3 − (−5) ＝ 8。由畢氏定理，<span class='seg'>AB</span> ＝ √(6<sup>2</sup> ＋ 8<sup>2</sup>) ＝ √100 ＝ 10 單位，實際距離 ＝ 10 × 50 ＝ 500 公尺。(A) 700 是把 6 ＋ 8 ＝ 14 直接相加（那是沿著格線走的路程，不是直線距離）。"
     },
     {
-      "stem": "△ABC 與 △DEF 中，已知下列各組條件。哪一組條件<b>不能</b>保證 △ABC ≅ △DEF？",
+      "stem": "△ABC 與 △DEF 中，已知下列各組條件。哪一組條件<b>不能</b>保證 △ABC <span class='cong'>≅</span> △DEF？",
       "options": [
-        "<u>AB</u> ＝ <u>DE</u>、<u>AC</u> ＝ <u>DF</u>、∠B ＝ ∠E",
-        "<u>AB</u> ＝ <u>DE</u>、∠A ＝ ∠D、<u>AC</u> ＝ <u>DF</u>",
-        "∠A ＝ ∠D、∠B ＝ ∠E、<u>BC</u> ＝ <u>EF</u>",
-        "<u>AB</u> ＝ <u>DE</u>、<u>BC</u> ＝ <u>EF</u>、<u>CA</u> ＝ <u>FD</u>"
+        "<span class='seg'>AB</span> ＝ <span class='seg'>DE</span>、<span class='seg'>AC</span> ＝ <span class='seg'>DF</span>、∠B ＝ ∠E",
+        "<span class='seg'>AB</span> ＝ <span class='seg'>DE</span>、∠A ＝ ∠D、<span class='seg'>AC</span> ＝ <span class='seg'>DF</span>",
+        "∠A ＝ ∠D、∠B ＝ ∠E、<span class='seg'>BC</span> ＝ <span class='seg'>EF</span>",
+        "<span class='seg'>AB</span> ＝ <span class='seg'>DE</span>、<span class='seg'>BC</span> ＝ <span class='seg'>EF</span>、<span class='seg'>CA</span> ＝ <span class='seg'>FD</span>"
       ],
       "answer": 0,
       "topic": "幾何",
       "level": "中",
-      "explain": "(B) 是 SAS（角夾在兩邊中間）、(C) 是 AAS、(D) 是 SSS，都能判定全等。(A) 的 ∠B 不是 <u>AB</u> 與 <u>AC</u> 的夾角，屬於 SSA，可能畫出兩種不同形狀的三角形，所以不能保證全等。記法：兩邊一角的「角」一定要夾在兩邊中間（SAS）才行，SSA 不能用。"
+      "explain": "(B) 是 SAS（角夾在兩邊中間）、(C) 是 AAS、(D) 是 SSS，都能判定全等。(A) 的 ∠B 不是 <span class='seg'>AB</span> 與 <span class='seg'>AC</span> 的夾角，屬於 SSA，可能畫出兩種不同形狀的三角形，所以不能保證全等。記法：兩邊一角的「角」一定要夾在兩邊中間（SAS）才行，SSA 不能用。"
     },
     {
       "stem": "一塊長方形菜園的面積是 (2x<sup>2</sup> ＋ 7x − 15) 平方公尺，其中一邊長是 (x ＋ 5) 公尺。這塊菜園的周長是多少公尺？",
@@ -261,7 +261,7 @@
       "explain": "15 分鐘燒掉 26 − 20 ＝ 6 公分，每分鐘燒 0.4 公分。原長 ＝ 26 ＋ 0.4 × 10 ＝ 30 公分，所以 y ＝ 30 − 0.4x。令 y ＝ 0，x ＝ 75 分鐘。(A) 65 是從第 10 分鐘的 26 公分算起 26 ÷ 0.4 ＝ 65，忘了再加前面的 10 分鐘。"
     },
     {
-      "stem": "如圖，ABCD 為平行四邊形，<u>AB</u> ＝ 6、<u>AD</u> ＝ 10。∠BAD 的角平分線交 <u>BC</u> 於 E 點，則 <u>EC</u> 的長為何？",
+      "stem": "如圖，ABCD 為平行四邊形，<span class='seg'>AB</span> ＝ 6、<span class='seg'>AD</span> ＝ 10。∠BAD 的角平分線交 <span class='seg'>BC</span> 於 E 點，則 <span class='seg'>EC</span> 的長為何？",
       "fig": "<svg viewBox=\"0 0 260 150\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"60,25 240,25 200,125 20,125\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"25\" x2=\"128\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"52\" y=\"18\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"242\" y=\"18\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"8\" y=\"139\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"204\" y=\"139\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"124\" y=\"141\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"28\" y=\"78\" font-size=\"11\" fill=\"currentColor\">6</text><text x=\"145\" y=\"18\" font-size=\"11\" fill=\"currentColor\">10</text></svg>",
       "options": [
         "4",
@@ -272,11 +272,11 @@
       "answer": 0,
       "topic": "幾何",
       "level": "中",
-      "explain": "<u>AD</u> ∥ <u>BC</u>，所以 ∠DAE ＝ ∠AEB（內錯角）。又 ∠DAE ＝ ∠BAE（角平分線），得 ∠BAE ＝ ∠AEB，△ABE 是等腰三角形，<u>BE</u> ＝ <u>AB</u> ＝ 6。<u>BC</u> ＝ <u>AD</u> ＝ 10，<u>EC</u> ＝ 10 − 6 ＝ 4。(B) 6 是 <u>BE</u> 的長；(C) 5 是誤以為 E 是 <u>BC</u> 中點。"
+      "explain": "<span class='seg'>AD</span> ∥ <span class='seg'>BC</span>，所以 ∠DAE ＝ ∠AEB（內錯角）。又 ∠DAE ＝ ∠BAE（角平分線），得 ∠BAE ＝ ∠AEB，△ABE 是等腰三角形，<span class='seg'>BE</span> ＝ <span class='seg'>AB</span> ＝ 6。<span class='seg'>BC</span> ＝ <span class='seg'>AD</span> ＝ 10，<span class='seg'>EC</span> ＝ 10 − 6 ＝ 4。(B) 6 是 <span class='seg'>BE</span> 的長；(C) 5 是誤以為 E 是 <span class='seg'>BC</span> 中點。"
     },
     {
-      "stem": "如圖，△ABC 中，<u>AB</u> ＝ 10、<u>AC</u> ＝ 6。小安用尺規作 <u>BC</u> 的中垂線，交 <u>AB</u> 於 D 點，再連接 <u>DC</u>。△ADC 的周長是多少？",
-      "fig": "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"194,55.5 30,170 230,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"185\" x2=\"130\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"100.2\" x2=\"230\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"130,160 140,160 140,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165\" x2=\"78\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"182\" y1=\"165\" x2=\"182\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"100.2\" r=\"2\" fill=\"currentColor\"/><text x=\"196\" y=\"50\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"14\" y=\"182\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"236\" y=\"182\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"114\" y=\"98\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"134\" y=\"190\" font-size=\"11\" fill=\"currentColor\">M</text></svg>",
+      "stem": "如圖，△ABC 中，<span class='seg'>AB</span> ＝ 10、<span class='seg'>AC</span> ＝ 6。小安用尺規作 <span class='seg'>BC</span> 的中垂線，交 <span class='seg'>AB</span> 於 D 點，再連接 <span class='seg'>DC</span>。△ADC 的周長是多少？",
+      "fig": "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"194,55.5 30,170 230,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"185\" x2=\"130\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"100.2\" x2=\"230\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"130,160 140,160 140,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165\" x2=\"78\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"182\" y1=\"165\" x2=\"182\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"100.2\" r=\"2\" fill=\"currentColor\"/><text x=\"196\" y=\"50\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"14\" y=\"182\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"236\" y=\"182\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"114\" y=\"98\" font-size=\"13\" fill=\"currentColor\">D</text></svg>",
       "options": [
         "26",
         "16",
@@ -286,7 +286,7 @@
       "answer": 1,
       "topic": "幾何",
       "level": "難",
-      "explain": "中垂線上任一點到線段兩端等距，所以 <u>DB</u> ＝ <u>DC</u>。△ADC 周長 ＝ <u>AD</u> ＋ <u>DC</u> ＋ <u>AC</u> ＝ <u>AD</u> ＋ <u>DB</u> ＋ <u>AC</u> ＝ <u>AB</u> ＋ <u>AC</u> ＝ 10 ＋ 6 ＝ 16。不需要知道 <u>BC</u> 多長，這就是尺規作圖題的「偷吃步」：把 <u>DC</u> 換成 <u>DB</u>。"
+      "explain": "中垂線上任一點到線段兩端等距，所以 <span class='seg'>DB</span> ＝ <span class='seg'>DC</span>。△ADC 周長 ＝ <span class='seg'>AD</span> ＋ <span class='seg'>DC</span> ＋ <span class='seg'>AC</span> ＝ <span class='seg'>AD</span> ＋ <span class='seg'>DB</span> ＋ <span class='seg'>AC</span> ＝ <span class='seg'>AB</span> ＋ <span class='seg'>AC</span> ＝ 10 ＋ 6 ＝ 16。不需要知道 <span class='seg'>BC</span> 多長，這就是尺規作圖題的「偷吃步」：把 <span class='seg'>DC</span> 換成 <span class='seg'>DB</span>。"
     },
     {
       "stem": "坐標平面上，直線 y ＝ 2x − 4、直線 y ＝ −x ＋ 5 與 x 軸圍成一個三角形。這個三角形的面積是多少？",
@@ -355,15 +355,15 @@
       "sample": "(1) 9<sup>2</sup> − 7<sup>2</sup> ＝ 81 − 49 ＝ 32 ＝ 8 × 4；15<sup>2</sup> − 13<sup>2</sup> ＝ 225 − 169 ＝ 56 ＝ 8 × 7。<br>(2) (2n ＋ 1)<sup>2</sup> − (2n − 1)<sup>2</sup> ＝ [(2n ＋ 1) ＋ (2n − 1)][(2n ＋ 1) − (2n − 1)] ＝ 4n × 2 ＝ 8n（平方差公式）。也可以展開：(4n<sup>2</sup> ＋ 4n ＋ 1) − (4n<sup>2</sup> − 4n ＋ 1) ＝ 8n。因為 n 是正整數，8n 一定是 8 的倍數，所以任兩個連續奇數的平方差都是 8 的倍數。（只舉幾個例子不算證明，因為例子再多也檢查不完所有的奇數。）"
     },
     {
-      "stem": "如圖，ABCD 是平行四邊形，對角線 <u>AC</u> 與 <u>BD</u> 交於 O 點。過 O 點畫一條直線，分別交 <u>AD</u> 於 E 點、交 <u>BC</u> 於 F 點。<br>(1) 請說明 △AOE ≅ △COF 的理由，並由此說明 <u>OE</u> ＝ <u>OF</u>。<br>(2) 若平行四邊形 ABCD 的面積是 48，請求出四邊形 ABFE 的面積，並說明理由。",
-      "fig": "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"60,25 240,25 200,170 20,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"25\" x2=\"200\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"20\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"100\" y1=\"25\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"97.5\" r=\"2\" fill=\"currentColor\"/><text x=\"52\" y=\"18\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"242\" y=\"18\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"6\" y=\"184\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"204\" y=\"184\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"96\" y=\"18\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"156\" y=\"186\" font-size=\"13\" fill=\"currentColor\">F</text><text x=\"137\" y=\"102\" font-size=\"12\" fill=\"currentColor\">O</text></svg>",
+      "stem": "如圖，ABCD 是平行四邊形，對角線 <span class='seg'>AC</span> 與 <span class='seg'>BD</span> 交於 O 點。過 O 點畫一條直線，分別交 <span class='seg'>AD</span> 於 E 點、交 <span class='seg'>BC</span> 於 F 點。<br>(1) 請說明 △AOE <span class='cong'>≅</span> △COF 的理由，並由此說明 <span class='seg'>OE</span> ＝ <span class='seg'>OF</span>。<br>(2) 若平行四邊形 ABCD 的面積是 48，請求出四邊形 ABFE 的面積，並說明理由。",
+      "fig": "<svg viewBox=\"0 0 260 195\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"60,25 240,25 200,170 20,170\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"25\" x2=\"200\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"20\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"100\" y1=\"25\" x2=\"160\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"97.5\" r=\"2\" fill=\"currentColor\"/><text x=\"52\" y=\"18\" font-size=\"13\" fill=\"currentColor\">A</text><text x=\"242\" y=\"18\" font-size=\"13\" fill=\"currentColor\">D</text><text x=\"6\" y=\"184\" font-size=\"13\" fill=\"currentColor\">B</text><text x=\"204\" y=\"184\" font-size=\"13\" fill=\"currentColor\">C</text><text x=\"96\" y=\"18\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"156\" y=\"186\" font-size=\"13\" fill=\"currentColor\">F</text><text x=\"142\" y=\"101.5\" font-size=\"12\" fill=\"currentColor\">O</text></svg>",
       "rubric": [
-        "3 分：(1) 正確寫出 OA ＝ OC（對角線互相平分）、∠OAE ＝ ∠OCF（內錯角）、∠AOE ＝ ∠COF（對頂角），以 ASA 說明全等，得 OE ＝ OF；(2) 正確說明四邊形 ABFE 的面積 ＝ △ABC 面積 ＝ 24。",
+        "3 分：(1) 正確寫出 <span class='seg'>OA</span> ＝ <span class='seg'>OC</span>（對角線互相平分）、∠OAE ＝ ∠OCF（內錯角）、∠AOE ＝ ∠COF（對頂角），以 ASA 說明全等，得 <span class='seg'>OE</span> ＝ <span class='seg'>OF</span>；(2) 正確說明四邊形 ABFE 的面積 ＝ △ABC 面積 ＝ 24。",
         "2 分：(1) 全等說明正確，(2) 答案 24 但理由不完整；或 (2) 完全正確而 (1) 少一個條件或理由。",
-        "1 分：能寫出部分正確條件（如 OA ＝ OC、內錯角相等），但無法完成全等說明，(2) 也不完整。",
+        "1 分：能寫出部分正確條件（如 <span class='seg'>OA</span> ＝ <span class='seg'>OC</span>、內錯角相等），但無法完成全等說明，(2) 也不完整。",
         "0 分：空白、只寫答案，或理由錯誤（例如「量起來一樣長」）。"
       ],
-      "sample": "(1) 在 △AOE 與 △COF 中：<u>OA</u> ＝ <u>OC</u>（平行四邊形對角線互相平分）；<u>AD</u> ∥ <u>BC</u>，所以 ∠OAE ＝ ∠OCF（內錯角相等）；∠AOE ＝ ∠COF（對頂角相等）。由 ASA 全等，△AOE ≅ △COF，所以 <u>OE</u> ＝ <u>OF</u>（對應邊相等）。<br>(2) 四邊形 ABFE ＝ △ABC − △COF ＋ △AOE（把 △ABC 中的 △COF 剪下，補上 △AOE）。由 (1) 兩者全等、面積相等，所以四邊形 ABFE 的面積 ＝ △ABC 的面積 ＝ 48 ÷ 2 ＝ 24（對角線 <u>AC</u> 把平行四邊形分成兩個全等三角形）。"
+      "sample": "(1) 在 △AOE 與 △COF 中：<span class='seg'>OA</span> ＝ <span class='seg'>OC</span>（平行四邊形對角線互相平分）；<span class='seg'>AD</span> ∥ <span class='seg'>BC</span>，所以 ∠OAE ＝ ∠OCF（內錯角相等）；∠AOE ＝ ∠COF（對頂角相等）。由 ASA 全等，△AOE <span class='cong'>≅</span> △COF，所以 <span class='seg'>OE</span> ＝ <span class='seg'>OF</span>（對應邊相等）。<br>(2) 四邊形 ABFE ＝ △ABC − △COF ＋ △AOE（把 △ABC 中的 △COF 剪下，補上 △AOE）。由 (1) 兩者全等、面積相等，所以四邊形 ABFE 的面積 ＝ △ABC 的面積 ＝ 48 ÷ 2 ＝ 24（對角線 <span class='seg'>AC</span> 把平行四邊形分成兩個全等三角形）。"
     }
   ]
 });
