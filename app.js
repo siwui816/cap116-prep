@@ -439,9 +439,10 @@ function notes(s, box) {
       <ul>${(n.points || []).map(p => `<li>${p}</li>`).join('')}</ul>
       ${n.mnemonic ? `<div class="mn"><small>口訣</small>${n.mnemonic}</div>` : ''}
       ${n.trap ? `<div class="trap"><small>會考陷阱</small>${n.trap}</div>` : ''}
-      ${n.joke ? `<div class="joke"><small>老師碎碎念</small>${n.joke}</div>` : ''}
+      ${n.joke ? `<div class="joke"><small>老師碎碎念</small>${n.joke.replace(/^老師碎碎念[：:]\s*/, '')}</div>` : ''}
       <label class="readme noprint"><input type="checkbox" data-read="${i}" ${state._read?.[s.id]?.[i] ? 'checked' : ''}> 讀完了</label>
     </article>`).join('')}</div></div></section>`;
+  tidyZhuyin(box);
   const rd = () => { const r = state._read?.[s.id] || {}, n = Object.values(r).filter(Boolean).length, t = (s.notes || []).length; box.querySelector('#rc').textContent = n; box.querySelector('#rb').style.width = n / Math.max(1, t) * 100 + '%'; };
   rd();
   box.addEventListener('change', e => { const i = e.target.dataset.read; if (i == null) return; const r = ((state._read ||= {})[s.id] ||= {}); const was = !!r[i]; r[i] = e.target.checked; if (e.target.checked && !was) touch('read'); else save(); rd(); });
@@ -563,6 +564,7 @@ function examView(s, box) {
     box.querySelectorAll('#qs .passage').forEach(p => p.hidden = on);
   });
   tidyTables(box);
+  tidyZhuyin(box);
   clearInterval(timerId);
   if (!done && st.timed) {
     const tick = () => {
@@ -574,6 +576,17 @@ function examView(s, box) {
     };
     tick(); timerId = setInterval(tick, 1000);
   }
+}
+
+/* 注音不要在中間斷行，例如「ㄐㄧˋ」被拆成兩行 */
+function tidyZhuyin(box) {
+  const w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), hits = [];
+  while (w.nextNode()) if (/[ㄅ-ㄩ]/.test(w.currentNode.data) && !w.currentNode.parentElement.closest('svg,textarea,script,style')) hits.push(w.currentNode);
+  hits.forEach(n => {
+    const s = document.createElement('span');
+    s.innerHTML = esc(n.data).replace(/˙?[ㄅ-ㄩ]+[ˊˇˋ˙]?/g, m => `<span style="white-space:nowrap">${m}</span>`);
+    n.replaceWith(...s.childNodes);
+  });
 }
 
 /* 手機上表格第一欄的短詞（代號、項目、週五）不要拆成直排；會讓表格超出畫面的話就維持原樣 */

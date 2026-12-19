@@ -121,14 +121,14 @@
       "topic": "易錯字音：長得像不代表念一樣",
       "hook": "國字界最常見的詐騙集團，就是「長得很像但念法不同」的那一群。",
       "points": [
-        "<b>酗</b>酒（ㄒㄩˋ）／<b>栩</b>栩如生（ㄒㄩˇ）：同音不同調，聲調也算分。",
-        "<b>恪</b>守（ㄎㄜˋ）、<b>贍</b>養（ㄕㄢˋ）、<b>湍</b>急（ㄊㄨㄢ）、<b>揣</b>測（ㄔㄨㄞˇ）：都不是念半邊。",
-        "多音字看詞義：一<b>曝</b>十寒（ㄆㄨˋ）、自怨自<b>艾</b>（ㄧˋ）、<b>莞</b>爾一笑（ㄨㄢˇ）、呱呱墜地（ㄍㄨ）。",
-        "<b>綻</b>放、<b>棧</b>道都念 ㄓㄢˋ；<b>瞻</b>仰卻是 ㄓㄢ，一聲之差，天壤之別。"
+        "<b>酗</b>酒（<span style='white-space:nowrap'>ㄒㄩˋ</span>）／<b>栩</b>栩如生（<span style='white-space:nowrap'>ㄒㄩˇ</span>）：同音不同調，聲調也算分。",
+        "<b>恪</b>守（<span style='white-space:nowrap'>ㄎㄜˋ</span>）、<b>贍</b>養（<span style='white-space:nowrap'>ㄕㄢˋ</span>）、<b>湍</b>急（<span style='white-space:nowrap'>ㄊㄨㄢ</span>）、<b>揣</b>測（<span style='white-space:nowrap'>ㄔㄨㄞˇ</span>）：都不是念半邊。",
+        "多音字看詞義：自怨自<b>艾</b>（<span style='white-space:nowrap'>ㄧˋ</span>）、<b>莞</b>爾一笑（<span style='white-space:nowrap'>ㄨㄢˇ</span>）、<b>呱</b>呱墜地（<span style='white-space:nowrap'>ㄍㄨ</span>）。一<b>曝</b>十寒念 <span style='white-space:nowrap'>ㄆㄨˋ</span>，別念成「爆」。",
+        "<b>綻</b>放、<b>棧</b>道都念 <span style='white-space:nowrap'>ㄓㄢˋ</span>；<b>瞻</b>仰卻是 <span style='white-space:nowrap'>ㄓㄢ</span>，一聲之差，天壤之別。"
       ],
       "mnemonic": "有邊讀邊，沒邊讀中間，會考專門抓你這招",
       "trap": "題目常問「讀音相同」，記得連聲調一起比對，不是只看注音符號。",
-      "joke": "老師碎碎念：你念「自怨自ㄞˋ」的時候，艾草都哭了，它說它在這裡念 ㄧˋ，是「治理、改正」的意思。"
+      "joke": "老師碎碎念：你念「自怨自<span style='white-space:nowrap'>ㄞˋ</span>」的時候，艾草都哭了，它說它在這裡念 <span style='white-space:nowrap'>ㄧˋ</span>，是「治理、改正」的意思。"
     },
     {
       "topic": "易錯字形：成語不是你想寫就能寫",
@@ -140,7 +140,7 @@
         "諱莫如<b>深</b>、一<b>籌</b>莫展、委<b>曲</b>求全、甘<b>拜</b>下風"
       ],
       "mnemonic": "按部就班找部門，再接再厲去磨刀，墨守成規靠墨子",
-      "trap": "選項常用「同音字」掉包，例如「按步就班」「不加思索」，讀起來完全一樣，看起來差很多。",
+      "trap": "選項常用「同音字」掉包，例如「按步就班」「一愁莫展」，讀起來完全一樣，看起來差很多。",
       "joke": "老師碎碎念：寫「再接再勵」的同學，你不是在比賽，是在發獎狀。"
     },
     {
@@ -215,7 +215,7 @@
         "寓言題先問：<b>事件是什麼？結果是什麼？作者想諷刺誰？</b>"
       ],
       "mnemonic": "圈人名、切對話、找通同、問寓意",
-      "trap": "114 年一題取材宋代張鎡《仕學規範》的文言議論文題，答對率只有三成，是全卷鑑別度最高的題目。",
+      "trap": "114 年一題取材宋代張鎡《仕學規範》的文言議論文題，答對率只有三成，有解題老師評為當年最具鑑別度的題目。",
       "joke": "老師碎碎念：讀文言文要像看韓劇，一定要記得誰是誰的誰，不然第十集你會以為男主角跟自己的爸爸吵架。"
     },
     {
@@ -236,7 +236,7 @@
     {
       "topic": "作家與作品：古代文壇名人錄",
       "fig": "<svg viewBox='0 0 340 222' width='340' xmlns='http://www.w3.org/2000/svg'><text x='334' y='20' font-size='13' text-anchor='end' style='fill:var(--mute)'>時間往這走</text><line x1='10' y1='50' x2='326' y2='50' style='stroke:var(--ink);stroke-width:2'/><path d='M326 45 l8 5 l-8 5' style='fill:var(--ink);stroke:var(--ink);stroke-width:1;stroke-linecap:round;stroke-linejoin:round'/><rect x='17' y='38' width='56' height='24' rx='12' style='fill:var(--yellowsoft);stroke:var(--yellow);stroke-width:1.5'/><text x='45' y='55' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>春秋</text><rect x='132' y='38' width='56' height='24' rx='12' style='fill:var(--yellowsoft);stroke:var(--yellow);stroke-width:1.5'/><text x='160' y='55' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>唐</text><rect x='247' y='38' width='56' height='24' rx='12' style='fill:var(--yellowsoft);stroke:var(--yellow);stroke-width:1.5'/><text x='275' y='55' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>北宋</text><text x='45' y='92' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>孔子</text><text x='45' y='114' font-size='13' text-anchor='middle' style='fill:var(--ink)'>《論語》</text><text x='45' y='134' font-size='13' text-anchor='middle' style='fill:var(--mute)'>弟子記錄</text><text x='160' y='92' font-size='13' text-anchor='middle' style='fill:var(--ink)'>詩仙 李白</text><text x='160' y='114' font-size='13' text-anchor='middle' style='fill:var(--ink)'>詩聖 杜甫</text><text x='160' y='136' font-size='13' text-anchor='middle' style='fill:var(--ink)'>詩佛 王維</text><text x='160' y='168' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>韓愈 柳宗元</text><text x='275' y='92' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>歐陽脩</text><text x='241' y='118' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>蘇洵</text><text x='241' y='136' font-size='13' text-anchor='middle' style='fill:var(--mute)'>爸</text><text x='275' y='118' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>蘇軾</text><text x='275' y='136' font-size='13' text-anchor='middle' style='fill:var(--mute)'>哥</text><text x='309' y='118' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>蘇轍</text><text x='309' y='136' font-size='13' text-anchor='middle' style='fill:var(--mute)'>弟</text><text x='275' y='168' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>王安石 曾鞏</text><rect x='14' y='186' width='312' height='28' rx='14' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><text x='170' y='205' font-size='13' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>紅字＝唐宋古文八大家：唐 2 位、宋 6 位</text></svg>",
-      "figcap": "八大家一桌坐不下？蘇家三人包了半桌：爸爸蘇洵、哥哥蘇軾、弟弟蘇轍。",
+      "figcap": "八大家一桌坐不下？蘇家三人就占了三席：爸爸蘇洵、哥哥蘇軾、弟弟蘇轍。",
       "hook": "記作家不用背到吐，把他們當成有外號的同學就好。",
       "points": [
         "<b>詩仙</b>李白、<b>詩聖</b>杜甫、<b>詩佛</b>王維（詩中有畫，畫中有詩）。",
@@ -265,8 +265,8 @@
     },
     {
       "topic": "對聯：上仄下平的雙人舞",
-      "fig": "<svg viewBox='0 0 340 260' width='340' xmlns='http://www.w3.org/2000/svg'><rect x='120' y='20' width='100' height='26' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><text x='170' y='38' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>橫批</text><rect x='124' y='60' width='92' height='154' rx='2' style='fill:var(--yellowsoft);stroke:var(--yellow);stroke-width:2'/><line x1='170' y1='60' x2='170' y2='214' style='stroke:var(--yellow);stroke-width:2'/><circle cx='162' cy='140' r='3' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.5'/><circle cx='178' cy='140' r='3' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.5'/><rect x='232' y='54' width='26' height='140' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><rect x='82' y='54' width='26' height='140' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><text x='245' y='70' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>天</text><text x='245' y='89' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>增</text><text x='245' y='108' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>歲</text><text x='245' y='127' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>月</text><text x='245' y='146' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>人</text><text x='245' y='165' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>增</text><circle cx='245' cy='179' r='9' style='fill:var(--red);stroke:var(--red);stroke-width:1.5'/><text x='245' y='184' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--redsoft)'>壽</text><text x='95' y='70' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>春</text><text x='95' y='89' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>滿</text><text x='95' y='108' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>乾</text><text x='95' y='127' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>坤</text><text x='95' y='146' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>福</text><text x='95' y='165' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>滿</text><circle cx='95' cy='179' r='9' style='fill:var(--blue);stroke:var(--blue);stroke-width:1.5'/><text x='95' y='184' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--bluesoft)'>門</text><text x='298' y='90' font-size='16' text-anchor='middle' font-weight='700' style='fill:var(--red)'>上聯</text><text x='298' y='128' font-size='13' text-anchor='middle' style='fill:var(--ink)'>末字「壽」</text><text x='298' y='148' font-size='13' text-anchor='middle' style='fill:var(--red)'>四聲＝仄</text><text x='42' y='90' font-size='16' text-anchor='middle' font-weight='700' style='fill:var(--blue)'>下聯</text><text x='42' y='128' font-size='13' text-anchor='middle' style='fill:var(--ink)'>末字「門」</text><text x='42' y='148' font-size='13' text-anchor='middle' style='fill:var(--blue)'>二聲＝平</text><circle cx='170' cy='232' r='11' style='fill:var(--greensoft);stroke:var(--green);stroke-width:1.5'/><path d='M156 258 Q170 238 184 258' style='fill:var(--greensoft);stroke:var(--green);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round'/><text x='194' y='236' font-size='13' text-anchor='start' style='fill:var(--mute)'>你在這，面對大門</text><text x='194' y='254' font-size='13' text-anchor='start' style='fill:var(--mute)'>右手邊貼上聯</text></svg>",
-      "figcap": "面對大門：右手上聯、左手下聯。上聯最後一字念起來往下掉（仄），下聯最後一字穩穩收（平）。",
+      "fig": "<svg viewBox='0 0 340 260' width='340' xmlns='http://www.w3.org/2000/svg'><rect x='120' y='20' width='100' height='26' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><text x='170' y='38' font-size='14' text-anchor='middle' font-weight='700' style='fill:var(--red)'>橫批</text><rect x='124' y='60' width='92' height='154' rx='2' style='fill:var(--yellowsoft);stroke:var(--yellow);stroke-width:2'/><line x1='170' y1='60' x2='170' y2='214' style='stroke:var(--yellow);stroke-width:2'/><circle cx='162' cy='140' r='3' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.5'/><circle cx='178' cy='140' r='3' style='fill:var(--ink);stroke:var(--ink);stroke-width:1.5'/><rect x='232' y='54' width='26' height='140' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><rect x='82' y='54' width='26' height='140' rx='3' style='fill:var(--redsoft);stroke:var(--red);stroke-width:1.5'/><text x='245' y='70' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>天</text><text x='245' y='89' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>增</text><text x='245' y='108' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>歲</text><text x='245' y='127' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>月</text><text x='245' y='146' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>人</text><text x='245' y='165' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>增</text><rect x='235' y='169' width='20' height='20' rx='4' style='fill:var(--red)'/><text x='245' y='184' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--redsoft)'>壽</text><text x='95' y='70' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>春</text><text x='95' y='89' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>滿</text><text x='95' y='108' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>乾</text><text x='95' y='127' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>坤</text><text x='95' y='146' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>福</text><text x='95' y='165' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--ink)'>滿</text><rect x='85' y='169' width='20' height='20' rx='4' style='fill:var(--blue)'/><text x='95' y='184' font-size='15' text-anchor='middle' font-weight='700' style='fill:var(--bluesoft)'>門</text><text x='298' y='90' font-size='16' text-anchor='middle' font-weight='700' style='fill:var(--red)'>上聯</text><text x='298' y='128' font-size='13' text-anchor='middle' style='fill:var(--ink)'>末字「壽」</text><text x='298' y='148' font-size='13' text-anchor='middle' style='fill:var(--red)'>四聲＝仄</text><text x='42' y='90' font-size='16' text-anchor='middle' font-weight='700' style='fill:var(--blue)'>下聯</text><text x='42' y='128' font-size='13' text-anchor='middle' style='fill:var(--ink)'>末字「門」</text><text x='42' y='148' font-size='13' text-anchor='middle' style='fill:var(--blue)'>二聲＝平</text><circle cx='170' cy='232' r='11' style='fill:var(--greensoft);stroke:var(--green);stroke-width:1.5'/><path d='M156 258 Q170 238 184 258' style='fill:var(--greensoft);stroke:var(--green);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round'/><text x='194' y='236' font-size='13' text-anchor='start' style='fill:var(--mute)'>你在這，面對大門</text><text x='194' y='254' font-size='13' text-anchor='start' style='fill:var(--mute)'>右手邊貼上聯</text></svg>",
+      "figcap": "面對大門：右手上聯、左手下聯。圖中上聯收在「壽」（四聲，仄），下聯收在「門」（二聲，平）。",
       "hook": "對聯就是兩個人跳雙人舞，步數一樣、動作相對，最後一個收尾姿勢不同。",
       "points": [
         "上下聯<b>字數相等、詞性相對、句式相同</b>。",
@@ -287,7 +287,7 @@
         "先看<b>標題、單位、時間、樣本</b>，再看數字。",
         "注意<b>條件句</b>：「額滿為止」「全程參與者」「已有人預約者不得續借」，陷阱都藏在這裡。",
         "<b>以偏概全</b>：一個班的調查，不能推論成「全國國中生」。",
-        "<b>因果不等於相關</b>：數據只說「比較多」，沒說「為什麼」。"
+        "<b>相關不等於因果</b>：數據只說「比較多」，沒說「為什麼」。"
       ],
       "mnemonic": "看標題、看單位、看條件、看樣本",
       "trap": "選項常把「數據顯示的事」偷換成「數據沒說的原因」。",
@@ -370,13 +370,13 @@
       "options": [
         "他做事一向按步就班，從不急躁",
         "比賽勝負已分，再爭辯也是徒勞無功",
-        "面對突來的提問，她不加思索地回答",
+        "突然被點名上臺，她一時不知所錯",
         "新店開幕，門口人潮川流不習"
       ],
       "answer": 1,
       "topic": "字音字形",
       "level": "易",
-      "explain": "(B) 正確。(A)「按步就班」應為「按部就班」。(C)「不加思索」應為「不假思索」，假是憑藉。(D)「川流不習」應為「川流不息」。"
+      "explain": "(B) 正確。(A)「按步就班」應為「按部就班」。(C)「不知所錯」應為「不知所措」，措是安置、處理，指慌張得不知道該怎麼辦。(D)「川流不習」應為「川流不息」。"
     },
     {
       "stem": "下列文句「」中的詞語，何者用字<b>正確</b>？",

@@ -2,7 +2,7 @@
 --bg:light-dark(#ffffff,#121417);--paper:light-dark(#fff5f6,#1c1f24);--ink:light-dark(#16181d,#eceef2);--mute:light-dark(#5b606b,#a3a9b4);
 --red:light-dark(#d32f4c,#ff6b81);--redsoft:light-dark(#fde3e8,#3a1f26);--line:light-dark(#f2b8c3,#5a2f39);
 --deep:light-dark(#1b2a41,#e6ecf5);--deepbg:light-dark(#1b2a41,#0b0f16);--ok:light-dark(#1f7a4d,#5fd39a);--okbg:light-dark(#e2f4ea,#16302a);
---pencil:light-dark(#22252b,#f2f3f5);--blue:light-dark(#2f6fd6,#7aa8ff);--bluesoft:light-dark(#e3edfc,#1d2a40);--yellow:light-dark(#f2b705,#ffd24d);--yellowsoft:light-dark(#fff3c4,#3a3216);--green:light-dark(#2e9b5a,#6fd69a);--greensoft:light-dark(#e2f4ea,#16302a);--hand:"LXGW WenKai TC","Kaiti TC","STKaiti",serif}
+--pencil:light-dark(#22252b,#f2f3f5);--blue:light-dark(#2f6fd6,#7aa8ff);--bluesoft:light-dark(#e3edfc,#1d2a40);--yellow:light-dark(#f2b705,#ffd24d);--yellowsoft:light-dark(#fff3c4,#3a3216);--green:light-dark(#2e9b5a,#6fd69a);--greensoft:light-dark(#e2f4ea,#16302a);--hand:"Iansui","Kaiti TC","STKaiti",serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -218,7 +218,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 .cheerpics.n2 img+img{margin-left:-14px;transform:rotate(4deg)}
 .cheerpics.n2 img:first-child{transform:rotate(-4deg)}
 .cheertext{display:flex;flex-direction:column;flex:1;min-width:0}
-.cheertext b{font-family:"LXGW WenKai TC",var(--font,inherit);font-size:clamp(22px,4vw,30px);color:var(--red);line-height:1.2}
+.cheertext b{font-family:"Iansui",var(--font,inherit);font-size:clamp(22px,4vw,30px);color:var(--red);line-height:1.2}
 .cheerhand{width:72px;height:72px;flex:none;overflow:visible}
 .cheerhand.sm{width:52px;height:52px}
 .flyhearts path{transform-box:fill-box;transform-origin:center;animation:heartfly 2.4s ease-in-out infinite}
@@ -231,7 +231,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 .cheerpics.big.n1 img{width:min(240px,62vw);height:min(260px,66vw)}
 .popwords{position:relative;margin-top:-30px;display:inline-flex;flex-direction:column;align-items:center;background:var(--red);color:#fff;border-radius:16px;padding:8px 22px;transform:rotate(-2deg);box-shadow:0 6px 16px #0003}
 .cheerpop .popwords:first-child{margin-top:8px}
-.popwords b{font-family:"LXGW WenKai TC",var(--font,inherit);font-size:clamp(28px,7vw,38px);line-height:1.15}
+.popwords b{font-family:"Iansui",var(--font,inherit);font-size:clamp(28px,7vw,38px);line-height:1.15}
 .popwords span{font-size:18px}
 .pophand{position:absolute;right:4px;bottom:-6px;width:84px;height:84px}
 .burst{position:absolute;inset:0;pointer-events:none}
